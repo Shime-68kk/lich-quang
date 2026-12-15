@@ -150,10 +150,6 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
                 ds = cur.isoformat()
                 if cur.weekday() in thus and ds not in nghi:
                     if (not tu_ngay or ds >= tu_ngay) and (not den_ngay or ds <= den_ngay):
-                        # Skip placeholder Nhật Minh on 2026-12-15 if Portal is paused & Quốc Trung booked
-                        if ds == "2026-12-15" and "Nhật Minh" in ten:
-                            cur += timedelta(days=1)
-                            continue
                         occurrences.append({
                             "date": ds,
                             "start": f"{hour:02d}:{minute:02d}",
