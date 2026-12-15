@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lịch Quang">
+<link rel="manifest" href="manifest.json">
+<title>Lịch Dạy & Thi — Quang</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --border: #334155;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --day: #38bdf8;
+    --thi: #f43f5e;
+    --viec: #f59e0b;
+    --ok: #22c55e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 16px 14px 48px;
+    max-width: 560px;
+    margin: 0 auto;
+    line-height: 1.45;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  h1 { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; }
+  .updated { font-size: 12px; color: var(--muted); }
+  .btn-sub {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+  }
+  .btn-sub:active { opacity: 0.85; }
+  .alert-exam {
+    background: rgba(244, 63, 94, 0.16);
+    border: 1px solid rgba(244, 63, 94, 0.55);
+    border-radius: 12px;
+    padding: 11px 13px;
+    margin-bottom: 14px;
+    font-size: 14px;
+  }
+  .alert-exam strong { color: #fda4af; }
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    background: var(--card);
+    padding: 4px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+  }
+  .tab {
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 13px;
+    padding: 8px 6px;
+    border-radius: 9px;
+    cursor: pointer;
+  }
+  .tab.active {
+    background: #334155;
+    color: #fff;
+  }
+  .day-group { margin-bottom: 16px; }
+  .day-header {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .day-header.is-today { color: var(--day); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--day);
+    border-radius: 12px;
+    padding: 11px 13px;
+    margin-bottom: 8px;
+  }
+  .card.thi { border-left-color: var(--thi); background: rgba(244, 63, 94, 0.08); }
+  .card.viec { border-left-color: var(--viec); }
+  .card.past { opacity: 0.48; }
+  .row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .time {
+    font-size: 15px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    color: var(--day);
+    white-space: nowrap;
+  }
+  .badge.thi { background: rgba(244, 63, 94, 0.2); color: #fda4af; }
+  .badge.viec { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+  .title { font-size: 15px; font-weight: 600; margin-top: 3px; }
+  .meta { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+  .empty {
+    text-align: center;
+    color: var(--muted);
+    padding: 28px 12px;
+    background: var(--card);
+    border-radius: 12px;
+    font-size: 14px;
+  }
+  footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  footer a { color: var(--day); text-decoration: none; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Lịch Dạy &amp; Thi</h1>
+      <div class="updated">Đồng bộ: 11:31 · 15/12/2026</div>
+    </div>
+  </header>
+
+  <a class="btn-sub" href="webcal://shime-68kk.github.io/lich-quang/lich.ics">🔔 Đăng ký Lịch iPhone (tự báo chuông)</a>
+
+  <div id="exam-banner"></div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="today">Hôm nay</button>
+    <button class="tab" data-tab="week">7 ngày tới</button>
+    <button class="tab" data-tab="exams">Lịch thi</button>
+  </div>
+
+  <div id="content"></div>
+
+  <footer>
+    Ghim trang này ra màn hình chính iPhone để xem 1 chạm ·
+    <a href="https://shime-68kk.github.io/lich-quang/lich.ics">Tải file .ics</a>
+  </footer>
+
+<script>
+const EVENTS = [{"date": "2026-12-15", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2026-12-15", "start": "18:30", "end": "20:00", "dur": 90, "title": "Dạy Quốc Trung (T3, 17 Tố Hữu)", "cat": "day", "loc": "17 Tố Hữu, Thanh Xuân", "note": "18:30–20:00 (1,5 tiếng, chị Thu Hiền chốt 14/12)"}, {"date": "2026-12-15", "start": "20:30", "end": "21:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "20:30–21:30"}, {"date": "2026-12-16", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2026-12-16", "start": "19:00", "end": "21:00", "dur": 120, "title": "Dạy Vy (em của Long)", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": ""}, {"date": "2026-12-17", "start": "17:30", "end": "19:15", "dur": 105, "title": "Dạy Quốc Trung (T5, 17 Tố Hữu)", "cat": "day", "loc": "17 Tố Hữu, Thanh Xuân", "note": "17:30–19:15 (nếu Trung về sớm hơn thì vào sớm hơn)"}, {"date": "2026-12-17", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2026-12-18", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2026-12-18", "start": "19:30", "end": "20:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "19:30–20:30"}, {"date": "2026-12-19", "start": "15:30", "end": "17:00", "dur": 90, "title": "THI Lý thuyết mạch (phòng 703-A2)", "cat": "thi", "loc": "Phòng 703-A2, PTIT", "note": ""}, {"date": "2026-12-20", "start": "09:00", "end": "10:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "09:00–10:30 (1,5h)"}, {"date": "2026-12-21", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2026-12-21", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2026-12-21", "start": "20:00", "end": "20:30", "dur": 30, "title": "Báo nghỉ buổi Trà Giang T4 23/12 trên LMS + nhắn Vận Hành Giáo Viên (anh thi Điện tử số 15:30)", "cat": "viec", "loc": "", "note": "Phải báo trước ≥12h; đây là lần nghỉ 1/tháng của tháng 12"}, {"date": "2026-12-22", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2026-12-22", "start": "19:00", "end": "20:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "19:00–20:30 (1,5h)"}, {"date": "2026-12-22", "start": "20:30", "end": "21:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "20:30–21:30"}, {"date": "2026-12-23", "start": "15:30", "end": "17:00", "dur": 90, "title": "THI Điện tử số (phòng 302-A2)", "cat": "thi", "loc": "Phòng 302-A2, PTIT", "note": ""}, {"date": "2026-12-23", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2026-12-23", "start": "19:00", "end": "21:00", "dur": 120, "title": "Dạy Vy (em của Long)", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": ""}, {"date": "2026-12-24", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2026-12-25", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2026-12-25", "start": "19:30", "end": "20:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "19:30–20:30"}, {"date": "2026-12-26", "start": "17:30", "end": "19:00", "dur": 90, "title": "THI Vật lý 2 (phòng 501-A3)", "cat": "thi", "loc": "Phòng 501-A3, PTIT", "note": ""}, {"date": "2026-12-27", "start": "09:00", "end": "10:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "09:00–10:30 (1,5h)"}, {"date": "2026-12-28", "start": "10:00", "end": "11:30", "dur": 90, "title": "THI Tín hiệu và Hệ thống (phòng 403-A2)", "cat": "thi", "loc": "Phòng 403-A2, PTIT", "note": ""}, {"date": "2026-12-28", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2026-12-28", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2026-12-29", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2026-12-29", "start": "19:00", "end": "20:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "19:00–20:30 (1,5h)"}, {"date": "2026-12-29", "start": "20:30", "end": "21:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "20:30–21:30"}, {"date": "2026-12-30", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2026-12-30", "start": "19:00", "end": "21:00", "dur": 120, "title": "Dạy Vy (em của Long)", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": ""}, {"date": "2026-12-31", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2027-01-01", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2027-01-01", "start": "19:30", "end": "20:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "19:30–20:30"}, {"date": "2027-01-02", "start": "09:00", "end": "10:00", "dur": 60, "title": "Lương 1Study: xem bảng tạm tính tháng 12 trên LMS (lọc tháng 12)", "cat": "viec", "loc": "", "note": "Khớp số buổi? Lớp nào còn Chờ review? Sổ: ~/Desktop/Di-day/bang-luong/S1-SO-LUONG"}, {"date": "2027-01-03", "start": "09:00", "end": "10:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "09:00–10:30 (1,5h)"}, {"date": "2027-01-04", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2027-01-04", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2027-01-05", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2027-01-05", "start": "19:00", "end": "20:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "19:00–20:30 (1,5h)"}, {"date": "2027-01-05", "start": "20:30", "end": "21:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "20:30–21:30"}, {"date": "2027-01-06", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2027-01-06", "start": "19:00", "end": "21:00", "dur": 120, "title": "Dạy Vy (em của Long)", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": ""}, {"date": "2027-01-07", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2027-01-08", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2027-01-08", "start": "19:30", "end": "20:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "19:30–20:30"}, {"date": "2027-01-09", "start": "09:00", "end": "10:00", "dur": 60, "title": "Xoá khung 1Study T5 18:00–19:00 trên LMS (HK2 T5 học PTIT đến 18:50)", "cat": "viec", "loc": "", "note": "learning"}, {"date": "2027-01-10", "start": "09:00", "end": "10:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "09:00–10:30 (1,5h)"}, {"date": "2027-01-11", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2027-01-11", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2027-01-12", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2027-01-12", "start": "19:00", "end": "20:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "19:00–20:30 (1,5h)"}, {"date": "2027-01-12", "start": "20:30", "end": "21:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "20:30–21:30"}, {"date": "2027-01-13", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2027-01-13", "start": "19:00", "end": "21:00", "dur": 120, "title": "Dạy Vy (em của Long)", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": ""}, {"date": "2027-01-14", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2027-01-15", "start": "09:00", "end": "10:00", "dur": 60, "title": "Lương 1Study: phiếu lương T12 (về 10–15/01) — so từng dòng, khiếu nại nếu lệch", "cat": "viec", "loc": "", "note": "Thưởng demo/tái tục chỉ hiện trong Phiếu lương"}, {"date": "2027-01-15", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2027-01-15", "start": "19:30", "end": "20:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "19:30–20:30"}, {"date": "2027-01-17", "start": "09:00", "end": "10:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "09:00–10:30 (1,5h)"}, {"date": "2027-01-18", "start": "17:30", "end": "18:30", "dur": 60, "title": "Dạy Trà Giang (1Study Toán 5 NC)", "cat": "day", "loc": "Online (1Study)", "note": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12"}, {"date": "2027-01-18", "start": "19:30", "end": "21:30", "dur": 120, "title": "Dạy Long", "cat": "day", "loc": "Mỗ Lao, Hà Đông", "note": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30"}, {"date": "2027-01-18", "start": "20:00", "end": "21:00", "dur": 60, "title": "Lương 1Study: kiểm tra Techcombank đợt 1 (60% lương T12)", "cat": "viec", "loc": "", "note": "Chưa về = dấu hiệu đỏ, báo Claude"}, {"date": "2027-01-19", "start": "16:00", "end": "18:00", "dur": 120, "title": "Dạy An Nguyên (T3 + T6 chiều)", "cat": "day", "loc": "Kim Văn, Kim Lũ", "note": "16:00–18:00, chị Sương đổi lịch 08/12"}, {"date": "2027-01-19", "start": "19:00", "end": "20:30", "dur": 90, "title": "Dạy Nhật Minh (FUNiX Toán 9 NC)", "cat": "day", "loc": "Online (Zoom)", "note": "19:00–20:30 (1,5h)"}, {"date": "2027-01-19", "start": "20:30", "end": "21:30", "dur": 60, "title": "Dạy Tiến Đoàn (1Study Toán 10)", "cat": "day", "loc": "Online (1Study)", "note": "20:30–21:30"}, {"date": "2027-01-28", "start": "20:00", "end": "21:00", "dur": 60, "title": "Lương 1Study: kiểm tra Techcombank đợt 2 (40% lương T12)", "cat": "viec", "loc": "", "note": "Sổ: ~/Desktop/Di-day/bang-luong/S1-SO-LUONG"}];
+const THU = ["Chủ nhật", "Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7"];
+
+function vnNow() {
+  const now = new Date();
+  const utc = now.getTime() + now.getTimezoneOffset() * 60000;
+  return new Date(utc + 7 * 3600000);
+}
+
+function fmtDateISO(d) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function fmtDateVN(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const dt = new Date(y, m - 1, d);
+  return `${THU[dt.getDay()]}, ${String(d).padStart(2,"0")}/${String(m).padStart(2,"0")}`;
+}
+
+function daysDiff(isoA, isoB) {
+  const a = new Date(isoA + "T00:00:00");
+  const b = new Date(isoB + "T00:00:00");
+  return Math.round((b - a) / 86400000);
+}
+
+function esc(s) {
+  return (s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+function renderCard(ev, todayISO, nowHHMM) {
+  const isPast = ev.date < todayISO || (ev.date === todayISO && ev.end < nowHHMM);
+  const badgeLabel = ev.cat === "thi" ? "Lịch thi" : (ev.cat === "viec" ? "Việc" : (ev.loc || "Dạy"));
+  return `
+    <div class="card ${ev.cat} ${isPast ? "past" : ""}">
+      <div class="row-top">
+        <span class="time">${ev.start} – ${ev.end}</span>
+        <span class="badge ${ev.cat}">${esc(badgeLabel)}</span>
+      </div>
+      <div class="title">${esc(ev.title)}</div>
+      ${ev.note ? `<div class="meta">${esc(ev.note)}</div>` : ""}
+    </div>
+  `;
+}
+
+function renderBanner(todayISO) {
+  const banner = document.getElementById("exam-banner");
+  const upcoming = EVENTS.filter(e => e.cat === "thi" && daysDiff(todayISO, e.date) >= 0 && daysDiff(todayISO, e.date) <= 1);
+  if (!upcoming.length) { banner.innerHTML = ""; return; }
+  banner.innerHTML = upcoming.map(e => {
+    const diff = daysDiff(todayISO, e.date);
+    const prefix = diff === 0 ? "HÔM NAY THI" : "MAI THI";
+    return `<div class="alert-exam"><strong>⚠️ ${prefix} (${e.start}):</strong> ${esc(e.title)}</div>`;
+  }).join("");
+}
+
+function render(tab) {
+  const now = vnNow();
+  const todayISO = fmtDateISO(now);
+  const nowHHMM = String(now.getHours()).padStart(2,"0") + ":" + String(now.getMinutes()).padStart(2,"0");
+  renderBanner(todayISO);
+
+  const box = document.getElementById("content");
+  if (tab === "today") {
+    const list = EVENTS.filter(e => e.date === todayISO);
+    if (!list.length) {
+      box.innerHTML = `<div class="empty">Hôm nay (${fmtDateVN(todayISO)}) không có lịch dạy hay lịch thi.</div>`;
+      return;
+    }
+    box.innerHTML = `
+      <div class="day-group">
+        <div class="day-header is-today"><span>Hôm nay · ${fmtDateVN(todayISO)}</span><span>${list.length} mục</span></div>
+        ${list.map(e => renderCard(e, todayISO, nowHHMM)).join("")}
+      </div>
+    `;
+    return;
+  }
+
+  if (tab === "week") {
+    const list = EVENTS.filter(e => {
+      const diff = daysDiff(todayISO, e.date);
+      return diff >= 0 && diff <= 6;
+    });
+    if (!list.length) {
+      box.innerHTML = `<div class="empty">7 ngày tới chưa có lịch nào.</div>`;
+      return;
+    }
+    const groups = {};
+    for (const e of list) (groups[e.date] = groups[e.date] || []).push(e);
+    box.innerHTML = Object.keys(groups).sort().map(d => {
+      const isT = d === todayISO;
+      return `
+        <div class="day-group">
+          <div class="day-header ${isT ? "is-today" : ""}">
+            <span>${isT ? "Hôm nay · " : ""}${fmtDateVN(d)}</span>
+            <span>${groups[d].length} mục</span>
+          </div>
+          ${groups[d].map(e => renderCard(e, todayISO, nowHHMM)).join("")}
+        </div>
+      `;
+    }).join("");
+    return;
+  }
+
+  if (tab === "exams") {
+    const exams = EVENTS.filter(e => e.cat === "thi" && e.date >= todayISO);
+    if (!exams.length) {
+      box.innerHTML = `<div class="empty">Không có lịch thi sắp tới.</div>`;
+      return;
+    }
+    box.innerHTML = exams.map(e => {
+      const diff = daysDiff(todayISO, e.date);
+      const tag = diff === 0 ? "Hôm nay" : (diff === 1 ? "Ngày mai" : `Còn ${diff} ngày`);
+      return `
+        <div class="card thi">
+          <div class="row-top">
+            <span class="time">${fmtDateVN(e.date)} · ${e.start}</span>
+            <span class="badge thi">${tag}</span>
+          </div>
+          <div class="title">${esc(e.title)}</div>
+          <div class="meta">Nhắc tự động trên iPhone: 08:00 ngày hôm trước &amp; trước 1 tiếng</div>
+        </div>
+      `;
+    }).join("");
+  }
+}
+
+document.querySelectorAll(".tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    render(btn.dataset.tab);
+  });
+});
+
+render("today");
+</script>
+</body>
+</html>
