@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện Lý 10 – mức 3</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#566074;--line:#d6dbe6;--pick:#2f5bd3;--pick-bg:#e8eefc;--ok:#1d8a4a;--ok-bg:#e3f5ea;--bad:#c62828;--bad-bg:#fdecec}
+@media(prefers-color-scheme:dark){:root{--bg:#14171f;--card:#1e2230;--ink:#eef1f7;--muted:#aab3c5;--line:#38405a;--pick:#7ea2ff;--pick-bg:#25304f;--ok:#5fd08d;--ok-bg:#173826;--bad:#ff7b7b;--bad-bg:#3d1c1c}}
+*{box-sizing:border-box}html{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px 14px 60px}
+h1{font-size:1.3rem;margin:.1em 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted)}
+#gio{font-weight:800;color:var(--pick)}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.sk{font-size:.75rem;padding:4px 9px;border-radius:20px;border:2px solid var(--line);color:var(--muted)}
+.sk.vung{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
+.sk.dang{border-color:var(--bad);color:var(--bad);background:var(--bad-bg)}
+.cau{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px}
+.cau.dung{border-color:var(--ok)}.cau.sai{border-color:var(--bad)}
+.de{margin:0 0 .7em}.tag{font-size:.75rem;color:var(--muted)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:.6em;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:56px;cursor:pointer;text-align:left}
+.opt:hover{border-color:var(--pick)}
+.opt b{width:1.8em;height:1.8em;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);flex:none}
+.opt.ld{border-color:var(--ok);background:var(--ok-bg)}.opt.cs{border-color:var(--bad);background:var(--bad-bg)}
+.giai{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg);border-left:5px solid var(--ok)}
+.cau.sai .giai{border-left-color:var(--bad)}
+.bay{color:var(--muted);font-size:.9em}
+.nut{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 22px;min-height:54px;cursor:pointer;background:var(--pick);color:#fff;margin-top:12px}
+.xong{background:var(--card);border:2px solid var(--ok);border-radius:14px;padding:16px}
+.xong div{padding:4px 0;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Luyện Lý 10 – mức 3</h1>
+  <div class="top"><span id="tien">Đang tải…</span><span>⏱ <span id="gio">00:00</span></span></div>
+  <div class="bar" id="bar"></div>
+  <div id="khung"></div>
+</div>
+<script>
+{
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const f=x=>{let s=(Math.round(x*1e6)/1e6).toString();return s.replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,' ').replace(/,(\d*)/,(m,d)=>','+d.replace(/ /g,''));};
+const fmt=x=>{const t=(Math.round(x*1e6)/1e6).toString().split('.');return t[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(t[1]?','+t[1]:'');};
+const tron=x=>Math.round(x*1e6)/1e6;
+const r2=x=>Math.round(x*100)/100;
+const pick=a=>a[r(0,a.length-1)];
+/* mỗi dạng: sinh {de, dung, sai:[3 nhiễu], giai, bay, goiy} — Lý 10 KNTT mức 3 (câu phân loại, 3 bước trở lên; không moment, không ma sát) */
+const ap=(x,u)=>(Math.abs(x-r2(x))<1e-9?'':'≈ ')+fmt(r2(x))+' '+u;
+const DANG=[
+ {id:'gap2',ten:'Hai xe lệch giờ / đuổi nhau có gia tốc',gen(){
+   if(r(0,1)){let v1=pick([40,50,60]),v2=pick([40,50,60]);const D=pick([0.5,1]),t=pick([0.5,1,1.5,2]),L=v1*D+(v1+v2)*t,x=v1*(D+t);
+     return {de:`Lúc <b>7 giờ</b>, xe thứ nhất đi từ A về B với tốc độ <b>${v1} km/h</b>. Lúc <b>${D===1?'8 giờ':'7 giờ 30 phút'}</b>, xe thứ hai đi từ B về A với tốc độ <b>${v2} km/h</b>. Biết AB = <b>${fmt(L)} km</b>. Chỗ hai xe gặp nhau cách A:`,
+       dung:fmt(x)+' km',sai:[fmt(v1*t)+' km',ap(L*v1/(v1+v2),'km'),fmt(v2*t)+' km'],
+       goiy:'Tính quãng đường xe thứ nhất đã đi trước khi xe thứ hai xuất phát; phần còn lại hai xe cùng “ăn” với tốc độ (v₁ + v₂).',
+       giai:`Đến lúc xe 2 xuất phát, xe 1 đã đi ${v1}·${fmt(D)} = ${fmt(v1*D)} km, còn cách xe 2: ${fmt(L)} − ${fmt(v1*D)} = ${fmt(L-v1*D)} km. Thời gian đến lúc gặp: ${fmt(L-v1*D)} : ${v1+v2} = ${fmt(t)} h. Cách A: ${v1}·(${fmt(D)} + ${fmt(t)}) = <b>${fmt(x)} km</b>.`,
+       bay:'Bẫy: quên quãng đường xe 1 đi trước; coi như hai xe xuất phát cùng lúc.'};}
+   const kmh=pick([18,36,54]),u=kmh/3.6,a=pick([0.5,1,2,2.5]),x=2*u*u/a;
+   return {de:`Một xe máy chạy đều <b>${kmh} km/h</b> vừa đi qua A thì đúng lúc đó một ô tô bắt đầu rời A, chuyển động nhanh dần đều cùng chiều với gia tốc <b>${fmt(a)} m/s²</b>. Ô tô đuổi kịp xe máy tại chỗ cách A:`,
+     dung:fmt(tron(x))+' m',sai:[fmt(tron(u*u/a))+' m',fmt(tron(u*u/(2*a)))+' m',ap(2*kmh*kmh/a,'m')],
+     goiy:`Đổi ${kmh} km/h ra m/s. Viết vị trí hai xe theo t: x₁ = v·t, x₂ = ½·a·t². Đuổi kịp khi x₁ = x₂.`,
+     giai:`u = ${fmt(u)} m/s. ${fmt(u)}t = ½·${fmt(a)}·t² ⇒ t = 2·${fmt(u)} : ${fmt(a)} = ${fmt(tron(2*u/a))} s. Cách A: ${fmt(u)}·${fmt(tron(2*u/a))} = <b>${fmt(tron(x))} m</b>.`,
+     bay:`Bẫy: lấy lúc hai xe CÙNG VẬN TỐC (t = v/a = ${fmt(tron(u/a))} s) — lúc đó ô tô chưa đuổi kịp, mà là lúc hai xe cách nhau xa nhất.`};}},
+ {id:'roi2',ten:'Ném lên rồi rơi / thả 2 vật lệch Δt',gen(){
+   if(r(0,1)){const [v0,h0,t]=pick([[10,15,3],[10,40,4],[20,25,5],[5,10,2],[15,20,4],[20,60,6]]),H=h0+v0*v0/20;
+     return {de:`Từ độ cao <b>${h0} m</b> so với mặt đất, ném một vật <b>thẳng đứng lên trên</b> với vận tốc <b>${v0} m/s</b>. Lấy <b>g = 10 m/s²</b>, bỏ qua sức cản. Kể từ lúc ném, sau bao lâu vật chạm đất?`,
+       dung:fmt(t)+' s',sai:[fmt(2*v0/10)+' s',ap(Math.sqrt(2*h0/10),'s'),ap(v0/10+Math.sqrt(2*h0/10),'s')],
+       goiy:'Chia 2 giai đoạn: đi lên đến khi v = 0 (t₁ = v₀/g, lên thêm v₀²/2g), rồi rơi tự do từ độ cao cực đại xuống đất.',
+       giai:`Lên: t₁ = ${v0}/10 = ${fmt(v0/10)} s, lên thêm ${fmt(v0*v0/20)} m ⇒ độ cao cực đại ${fmt(H)} m. Rơi: t₂ = √(2·${fmt(H)}/10) = ${fmt(t-v0/10)} s. Tổng: <b>${t} s</b>.`,
+       bay:'Bẫy: 2v₀/g chỉ là lúc vật quay về CHỖ NÉM; quên giai đoạn bay lên; rơi từ h₀ thay vì từ độ cao cực đại.'};}
+   const D=pick([1,2]),t=r(D+2,6),d=10*D*t-5*D*D;
+   return {de:`Thả rơi tự do vật thứ nhất; sau đó <b>${D} s</b> thả vật thứ hai từ cùng chỗ. Lấy <b>g = 10 m/s²</b>. Khi vật thứ nhất đã rơi được <b>${t} s</b> (cả hai chưa chạm đất), khoảng cách giữa hai vật là:`,
+     dung:fmt(d)+' m',sai:[fmt(5*D*D)+' m',fmt(10*D*t)+' m',fmt(5*t*t)+' m'],
+     goiy:`Vật 1 rơi ${t} s, vật 2 mới rơi ${t-D} s. Tính quãng đường rơi của từng vật bằng ½gt² rồi trừ.`,
+     giai:`Vật 1: ½·10·${t}² = ${5*t*t} m. Vật 2: ½·10·${t-D}² = ${5*(t-D)*(t-D)} m. Khoảng cách: <b>${d} m</b>.`,
+     bay:`Bẫy: tưởng khoảng cách luôn bằng ½g·Δt² = ${5*D*D} m. Thật ra khoảng cách TĂNG dần theo thời gian.`};}},
+ {id:'nemgoc',ten:'Ném ngang: tìm v₀ ngược',gen(){
+   const t=r(1,4),h=5*t*t,vy=10*t,k=r(0,2);
+   if(k===0) return {de:`Một vật ném ngang từ độ cao <b>${h} m</b>. Khi chạm đất, vận tốc của vật hợp với phương ngang góc <b>45°</b>. Lấy <b>g = 10 m/s²</b>. Vận tốc ném v₀ là:`,
+     dung:fmt(vy)+' m/s',sai:[ap(vy*Math.SQRT2,'m/s'),ap(Math.sqrt(10*h),'m/s'),fmt(vy/2)+' m/s'],
+     goiy:'Tìm thời gian rơi, rồi v_y = g·t. Góc 45° nghĩa là tan45° = v_y : v₀ = 1.',
+     giai:`t = √(2·${h}/10) = ${t} s; v_y = ${vy} m/s. tan45° = v_y/v₀ = 1 ⇒ v₀ = <b>${vy} m/s</b>.`,
+     bay:'Bẫy: ra tốc độ chạm đất v₀√2 rồi chọn luôn; quên số 2 trong √(2gh).'};
+   if(k===1) return {de:`Một vật ném ngang từ độ cao <b>${h} m</b>. Khi chạm đất, vận tốc của vật hợp với phương ngang góc <b>60°</b>. Lấy <b>g = 10 m/s²</b>. Vận tốc ném v₀ là:`,
+     dung:ap(vy/Math.sqrt(3),'m/s'),sai:[ap(vy*Math.sqrt(3),'m/s'),fmt(vy/2)+' m/s',fmt(vy)+' m/s'],
+     goiy:'Tìm v_y = g·t trước. Góc với phương NGANG: tanα = v_y : v₀ (đứng chia ngang).',
+     giai:`t = ${t} s; v_y = ${vy} m/s. tan60° = v_y/v₀ = √3 ⇒ v₀ = ${vy}/√3 ≈ <b>${fmt(r2(vy/Math.sqrt(3)))} m/s</b>.`,
+     bay:'Bẫy: lật ngược tỉ số (v₀ = v_y·tanα); dùng cos/sin thay tan.'};
+   return {de:`Một vật ném ngang từ độ cao <b>${h} m</b> có <b>tầm xa đúng bằng độ cao</b> ném. Lấy <b>g = 10 m/s²</b>. Vận tốc ném v₀ là:`,
+     dung:fmt(5*t)+' m/s',sai:[fmt(h)+' m/s',fmt(vy)+' m/s',fmt(h*t)+' m/s'],
+     goiy:'Tầm xa L = v₀·t với t = √(2h/g). Cho L = h rồi giải ra v₀.',
+     giai:`t = √(2·${h}/10) = ${t} s. L = v₀·t = ${h} ⇒ v₀ = ${h} : ${t} = <b>${5*t} m/s</b>.`,
+     bay:'Bẫy: lấy v₀ = h (quên chia t); nhân thay vì chia.'};}},
+ {id:'xien',ten:'Lực kéo xiên góc → a → quãng đường',gen(){
+   let al,m,F;do{al=pick([60,30]);m=pick([2,4,5,10]);F=pick([10,20,40]);}while(F*(al===60?Math.sqrt(3)/2:0.5)>=m*10*0.8);const t=pick([2,4,5]);
+   const c=al===60?0.5:Math.sqrt(3)/2,s=al===60?Math.sqrt(3)/2:0.5,a=F*c/m,d=a*t*t/2;
+   return {de:`Vật <b>${m} kg</b> đang đứng yên trên mặt sàn nằm ngang. Kéo vật bằng lực <b>${F} N</b> hợp với phương ngang góc <b>${al}°</b>, vật vẫn trượt trên sàn; bỏ qua mọi lực cản. Quãng đường vật đi được sau <b>${t} s</b> là:`,
+     dung:ap(d,'m'),sai:[ap(F/m*t*t/2,'m'),ap(F*s/m*t*t/2,'m'),ap(F*c*t*t/2,'m')],
+     goiy:'Chỉ thành phần lực theo phương NGANG làm vật tăng tốc: F·cosα. Tìm a = F·cosα : m, rồi d = ½at².',
+     giai:`F_ngang = ${F}·cos${al}° ${al===60?'= '+fmt(F/2):'≈ '+fmt(r2(F*c))} N. a = F_ngang : ${m} ${al===60?'= '+fmt(tron(a)):'≈ '+fmt(r2(a))} m/s². d = ½·a·${t}² ${Math.abs(d-r2(d))<1e-9?'=':'≈'} <b>${fmt(r2(d))} m</b>.`,
+     bay:'Bẫy: dùng cả F (quên chiếu); dùng sin thay cos; quên chia khối lượng.'};}},
+ {id:'he3',ten:'Hệ 3 vật nối dây / kéo xiên',gen(){
+   if(r(0,1)){const m=[r(1,5),r(1,5),r(1,5)],a=r(1,3),M=m[0]+m[1]+m[2],F=M*a,day=r(1,2);
+     const dung=day===1?m[0]*a:(m[0]+m[1])*a;
+     return {de:`Ba vật <b>${m[0]} kg</b> (vật 1), <b>${m[1]} kg</b> (vật 2), <b>${m[2]} kg</b> (vật 3) nối liền nhau theo thứ tự 1 – 2 – 3 bằng dây nhẹ, đặt trên mặt ngang. Kéo <b>vật 3</b> bằng lực <b>${F} N</b> theo phương ngang, bỏ qua mọi lực cản. Lực căng dây nối <b>vật ${day} và vật ${day+1}</b> là:`,
+       dung:dung+' N',sai:[fmt(F)+' N',day===1?(m[0]+m[1])*a+' N':m[1]*a+' N',day===1?m[1]*a+' N':m[2]*a+' N'],
+       goiy:`Cả hệ cùng gia tốc a = F : (m₁ + m₂ + m₃). Dây giữa vật ${day} và ${day+1} phải kéo TẤT CẢ các vật phía sau nó.`,
+       giai:`a = ${F} : ${M} = ${a} m/s². Dây ${day}–${day+1} kéo ${day===1?'vật 1':'vật 1 và vật 2'}: T = ${day===1?m[0]:'('+m[0]+' + '+m[1]+')'}·${a} = <b>${dung} N</b>.`,
+       bay:'Bẫy: chỉ lấy khối lượng một vật kề dây; cho T = F.'};}
+   let m1,m2,ax,F;do{m1=r(1,5);m2=r(1,5);ax=pick([1,2]);F=2*(m1+m2)*ax;}while(m1===m2||F*Math.sqrt(3)/2>=m2*10*0.8);
+   return {de:`Vật 1 (<b>${m1} kg</b>) nối với vật 2 (<b>${m2} kg</b>) bằng dây nhẹ nằm ngang. Kéo <b>vật 2</b> bằng lực <b>${F} N</b> hợp với phương ngang góc <b>60°</b> (hai vật vẫn trượt trên mặt ngang), bỏ qua mọi lực cản. Lực căng dây nối là:`,
+     dung:m1*ax+' N',sai:[2*m1*ax+' N',m2*ax+' N',fmt(F/2)+' N'],
+     goiy:'Bước 1: chiếu lực lên phương ngang F·cos60°. Bước 2: a = F_ngang : (m₁ + m₂). Bước 3: dây chỉ kéo vật 1.',
+     giai:`F_ngang = ${F}·0,5 = ${F/2} N. a = ${F/2} : ${m1+m2} = ${ax} m/s². T = m₁·a = ${m1}·${ax} = <b>${m1*ax} N</b>.`,
+     bay:'Bẫy: quên chiếu (dùng cả F) nên ra gấp đôi; lấy khối lượng vật bị kéo.'};}},
+ {id:'nghieng',ten:'Mặt phẳng nghiêng không ma sát',gen(){
+   const [L,v]=pick([[10,10],[40,20],[90,30],[2.5,5],[22.5,15],[62.5,25]]),a=5;
+   if(r(0,1)) return {de:`Một vật được thả không vận tốc đầu từ đỉnh một mặt phẳng nghiêng dài <b>${fmt(L)} m</b>, nghiêng <b>30°</b> so với phương ngang, <b>không ma sát</b>. Lấy <b>g = 10 m/s²</b>. Tốc độ của vật ở chân dốc là:`,
+     dung:fmt(v)+' m/s',sai:[ap(Math.sqrt(2*10*L),'m/s'),ap(Math.sqrt(a*L),'m/s'),ap(Math.sqrt(2*10*Math.sqrt(3)/2*L),'m/s')],
+     goiy:'Thành phần trọng lực dọc dốc: P·sinα ⇒ a = g·sinα. Sau đó dùng v² = 2aL.',
+     giai:`a = 10·sin30° = 5 m/s². v² = 2·5·${fmt(L)} = ${fmt(10*L)} ⇒ v = <b>${v} m/s</b>.`,
+     bay:'Bẫy: dùng luôn a = g (quên sin); dùng cos thay sin; quên số 2.'};
+   const t=v/a;
+   return {de:`Một vật được thả không vận tốc đầu từ đỉnh một mặt phẳng nghiêng dài <b>${fmt(L)} m</b>, nghiêng <b>30°</b> so với phương ngang, <b>không ma sát</b>. Lấy <b>g = 10 m/s²</b>. Thời gian vật trượt hết dốc là:`,
+     dung:fmt(t)+' s',sai:[ap(Math.sqrt(2*L/10),'s'),ap(Math.sqrt(2*L/(10*Math.sqrt(3)/2)),'s'),ap(2*L/a,'s')],
+     goiy:'Gia tốc dọc dốc a = g·sinα. Vật xuất phát từ nghỉ: L = ½·a·t².',
+     giai:`a = 10·sin30° = 5 m/s². t = √(2L/a) = √(2·${fmt(L)}/5) = <b>${fmt(t)} s</b>.`,
+     bay:'Bẫy: dùng a = g (quên sin); dùng cos thay sin; quên lấy căn.'};}},
+ {id:'nguoc',ten:'Bài ngược: 2 khoảng thời gian liên tiếp',gen(){
+   const v0=r(1,5),a=pick([0.5,1,2]),T=pick([2,3,4]),s1=v0*T+a*T*T/2,s2=v0*T+3*a*T*T/2;
+   if(r(0,1)) return {de:`Một vật chuyển động thẳng nhanh dần đều. Trong <b>${T} s</b> đầu tiên đi được <b>${fmt(s1)} m</b>, trong <b>${T} s</b> tiếp theo đi được <b>${fmt(s2)} m</b>. Gia tốc của vật là:`,
+     dung:fmt(a)+' m/s²',sai:[ap((s2-s1)/T,'m/s²'),ap(2*(s2-s1)/(T*T),'m/s²'),ap((s2-s1)/(2*T*T),'m/s²')],
+     goiy:`Viết 2 phương trình: quãng đường ${T} s đầu và quãng đường ${2*T} s đầu (= tổng hai đoạn), ẩn là v₀ và a. Hoặc dùng Δs = a·T².`,
+     giai:`Δs = ${fmt(s2)} − ${fmt(s1)} = ${fmt(s2-s1)} m = a·${T}² ⇒ a = <b>${fmt(a)} m/s²</b>. (Kiểm tra: v₀ = ${v0} m/s.)`,
+     bay:'Bẫy: chia Δs cho T thay vì T²; thêm số 2 như công thức ½at².'};
+   return {de:`Một vật chuyển động thẳng nhanh dần đều. Trong <b>${T} s</b> đầu tiên đi được <b>${fmt(s1)} m</b>, trong <b>${T} s</b> tiếp theo đi được <b>${fmt(s2)} m</b>. Vận tốc đầu của vật là:`,
+     dung:fmt(v0)+' m/s',sai:[ap(s1/T,'m/s'),ap((s1+s2)/(2*T),'m/s'),ap(s2/T,'m/s')],
+     goiy:'Tìm gia tốc trước từ hiệu hai quãng đường (Δs = a·T²), rồi thay vào s₁ = v₀T + ½aT².',
+     giai:`a = (${fmt(s2)} − ${fmt(s1)}) : ${T}² = ${fmt(a)} m/s². ${fmt(s1)} = v₀·${T} + ½·${fmt(a)}·${T}² ⇒ v₀ = <b>${v0} m/s</b>.`,
+     bay:'Bẫy: lấy s₁ : T (đó là vận tốc trung bình, không phải v₀).'};}},
+ {id:'vt3',ten:'Đồ thị v–t nhiều đoạn: tốc độ TB',gen(){
+   const v1=pick([4,6,8,10]),v2=v1+pick([4,6,10]),t1=pick([2,4]),t2=pick([2,4,6]),t3=pick([4,6,10]),t4=pick([2,4]),T=t1+t2+t3+t4;
+   const d=v1*t1/2+(v1+v2)*t2/2+v2*t3+v2*t4/2,vtb=d/T;
+   return {de:`Một xe xuất phát từ nghỉ: tăng tốc đều lên <b>${v1} m/s</b> trong <b>${t1} s</b>; tăng tốc đều tiếp lên <b>${v2} m/s</b> trong <b>${t2} s</b>; chạy đều trong <b>${t3} s</b>; rồi hãm đều đến dừng trong <b>${t4} s</b>. Tốc độ trung bình trên cả hành trình là:`,
+     dung:ap(vtb,'m/s'),sai:[ap((v1/2+(v1+v2)/2+v2+v2/2)/4,'m/s'),ap(v2/2,'m/s'),ap((v1*t1+v2*(t2+t3+t4))/T,'m/s')],
+     goiy:'Vẽ đồ thị v–t; quãng đường từng đoạn = diện tích (tam giác, hình thang, chữ nhật, tam giác). Cộng lại rồi chia tổng thời gian.',
+     giai:`d = ½·${v1}·${t1} + ½·(${v1}+${v2})·${t2} + ${v2}·${t3} + ½·${v2}·${t4} = ${fmt(d)} m; T = ${T} s. v_tb = ${fmt(d)} : ${T} ${Math.abs(vtb-r2(vtb))<1e-9?'=':'≈'} <b>${fmt(r2(vtb))} m/s</b>.`,
+     bay:'Bẫy: lấy trung bình cộng vận tốc các đoạn (chỉ đúng khi các đoạn dài bằng nhau); coi đoạn tăng tốc như chạy đều.'};}},
+ {id:'thang',ten:'Thang máy: a → áp lực',gen(){
+   const m=pick([40,50,60]),v=pick([2,3,4]),t=pick([1,2]),a=v/t,len=r(0,1);
+   const N=len?m*(10+a):m*(10-a);
+   return {de:`Một người <b>${m} kg</b> đứng trong thang máy. Thang máy đi <b>lên</b> và ${len?`bắt đầu từ nghỉ, tăng tốc đều đến <b>${v} m/s</b> sau <b>${t} s</b>`:`đang chạy <b>${v} m/s</b> thì chậm dần đều và dừng sau <b>${t} s</b>`}. Lấy <b>g = 10 m/s²</b>. Lực sàn thang máy đẩy lên người trong giai đoạn đó là:`,
+     dung:fmt(N)+' N',sai:[fmt(m*10)+' N',fmt(len?m*(10-a):m*(10+a))+' N',fmt(m*a)+' N'],
+     goiy:'Tìm độ lớn gia tốc a = Δv : t trước, xét chiều của a (lên hay xuống), rồi viết N − P = m·a theo chiều dương hướng lên.',
+     giai:`a = ${v} : ${t} = ${fmt(a)} m/s², hướng ${len?'LÊN':'XUỐNG'}. N − ${m*10} = ${m}·(${len?'':'−'}${fmt(a)}) ⇒ N = <b>${fmt(N)} N</b>.`,
+     bay:`Bẫy: cho N = P = ${m*10} N; sai chiều gia tốc (${len?'tăng tốc đi lên thì a hướng lên':'đi lên mà chậm dần thì a hướng XUỐNG'}).`};}},
+ {id:'phanh2',ten:'Phanh có thời gian phản ứng',gen(){
+   const kmh=pick([36,54,72]),v=kmh/3.6,a=pick([2.5,5].filter(x=>(v*v/(2*x))%0.5===0)),tp=pick([0.5,1]),S=v*tp+v*v/(2*a),d0=Math.ceil(S/5)*5+pick([5,10]);
+   if(r(0,1)) return {de:`Ô tô chạy <b>${kmh} km/h</b>. Tài xế thấy vật cản, sau <b>${fmt(tp)} s</b> (thời gian phản xạ, xe vẫn chạy đều) mới đạp phanh; xe chậm dần đều với gia tốc có độ lớn <b>${fmt(a)} m/s²</b>. Tổng quãng đường từ lúc thấy vật cản đến lúc dừng là:`,
+     dung:fmt(tron(S))+' m',sai:[fmt(tron(v*v/(2*a)))+' m',ap(kmh*tp+v*v/(2*a),'m'),fmt(tron(v*tp+v*v/a))+' m'],
+     goiy:`Đổi ${kmh} km/h ra m/s. Tách 2 đoạn: chạy đều trong thời gian phản xạ, rồi phanh đến dừng (v² − v₀² = 2ad).`,
+     giai:`v = ${fmt(v)} m/s. Phản xạ: ${fmt(v)}·${fmt(tp)} = ${fmt(v*tp)} m. Phanh: ${fmt(v)}² : (2·${fmt(a)}) = ${fmt(v*v/(2*a))} m. Tổng: <b>${fmt(tron(S))} m</b>.`,
+     bay:'Bẫy: quên đoạn phản xạ; nhân km/h với giây; quên số 2.'};
+   return {de:`Ô tô chạy <b>${kmh} km/h</b>, tài xế thấy vật cản cách xe <b>${d0} m</b>. Sau <b>${fmt(tp)} s</b> phản xạ (xe vẫn chạy đều) mới phanh, xe chậm dần đều với gia tốc có độ lớn <b>${fmt(a)} m/s²</b>. Khi dừng, xe còn cách vật cản:`,
+     dung:ap(d0-S,'m'),sai:[ap(d0-v*v/(2*a),'m'),ap(S,'m'),ap(d0-v*tp,'m')],
+     goiy:`Đổi ${kmh} km/h ra m/s; tính quãng đường phản xạ + quãng đường phanh, rồi lấy ${d0} m trừ đi.`,
+     giai:`Phản xạ ${fmt(v*tp)} m + phanh ${fmt(v*v/(2*a))} m = ${fmt(S)} m. Còn cách: ${d0} − ${fmt(S)} = <b>${fmt(r2(d0-S))} m</b>.`,
+     bay:'Bẫy: quên đoạn xe chạy trong thời gian phản xạ; trả lời tổng quãng đường thay vì khoảng còn cách.'};}}
+];
+const CHU='ABCD';
+const _q=new URLSearchParams(location.search).get('d');
+const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
+if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
+const YEU=(new URLSearchParams(location.search).get('yeu')||'').split(',');
+const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
+const _P=new URLSearchParams(location.search),SO=+(_P.get('so')||0);
+const KT=+(_P.get('kiemtra')||0)||(SO?1:0);
+let goiyCon=+(_P.get('goiy')||(SO?3:0));
+let hang=SO?(()=>{const a=[];while(a.length<SO){a.push(...DANG.map(d=>d.id).sort(()=>Math.random()-.5))}return a.slice(0,SO)})():KT?[].concat(...Array(KT).fill(0).map(()=>DANG.map(d=>d.id))).sort(()=>Math.random()-.5):[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const TONG=hang.length;
+const log=[];let bd=Date.now(),cur=null,daTL=false;
+const $=i=>document.getElementById(i);
+setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
+ const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=KT?`${SO?'Bài '+SO+' câu':'Bài kiểm tra'} · câu ${Math.min(log.length+1,TONG)}/${TONG}`:`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+const KENH='lx-ifhx3';
+function bao(t){try{fetch('https://luyen-ket-qua.luongquang060804.workers.dev/'+KENH,{method:'POST',body:t,keepalive:true}).catch(()=>{})}catch(e){}}
+function luu(){try{localStorage.setItem('long-luyen-kho3',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
+function moi(){
+ veBar();
+ if(!hang.length){ketThuc();return;}
+ const id=hang.shift(),D=DANG.find(d=>d.id===id);let q,ok=false;
+ for(let t=0;t<30&&!ok;t++){q=D.gen();const all=[q.dung,...q.sai];ok=new Set(all).size===4;}
+ const opts=[q.dung,...q.sai.slice(0,3)].sort(()=>Math.random()-.5);
+ cur={id,q,opts,d:opts.indexOf(q.dung)};daTL=false;
+ $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${D.ten}</div><p class="de">${q.de}</p>${goiyCon>0||(_P.get('goiy')||SO)?`<button class="opt" id="bgy" style="min-height:44px;margin:0 0 10px;font-size:.85rem" ${goiyCon>0?'':'disabled'}>💡 Gợi ý (còn ${goiyCon} lần)</button><div id="gy"></div>`:''}<div class="opts">${opts.map((o,j)=>`<button class="opt" data-j="${j}"><b>${CHU[j]}</b><span>${o}</span></button>`).join('')}</div><div id="sau"></div></div>`;
+}
+$('khung').addEventListener('click',e=>{
+ if(e.target.closest('#tiep')){moi();return;}
+ if(e.target.closest('#bgy')){if(daTL||goiyCon<=0||cur.gy)return;goiyCon--;cur.gy=1;$('gy').innerHTML=`<div class="giai" style="margin:0 0 10px">💡 ${cur.q.goiy||'Đọc lại đề, gạch chân đại lượng đã cho và đơn vị. Đổi hết về đơn vị chuẩn (m, s, kg) rồi chọn công thức có đủ các đại lượng đó.'}</div>`;const b=$('bgy');b.textContent=`💡 Đã dùng gợi ý (còn ${goiyCon} lần)`;b.disabled=true;bao(`${document.title} | GỢI Ý | ${cur.id} | còn ${goiyCon}`);return;}
+ const b=e.target.closest('.opt');if(!b||daTL)return;daTL=true;
+ const j=+b.dataset.j,dung=j===cur.d,s=st[cur.id];s.lan++;
+ document.querySelectorAll('.opt').forEach(x=>{const k=+x.dataset.j;if(k===cur.d)x.classList.add('ld');else if(k===j)x.classList.add('cs');});
+ $('cau').classList.add(dung?'dung':'sai');
+ if(KT){if(dung)s.chuoi++;else s.sai++;}
+ else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
+ else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
+ log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung,gy:!!cur.gy,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
+ luu();veBar();
+ bao(`${document.title} | ${dung?'ĐÚNG':'SAI'}${cur.gy?' (có gợi ý)':''} | ${cur.id} | ${log[log.length-1].de} | chọn ${cur.opts[j]} | đáp án ${cur.q.dung}`);
+ $('sau').innerHTML=`<div class="giai">${dung?'Đúng rồi! ':'Chưa đúng. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung&&!KT?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
+});
+function ketThuc(){
+ if(KT){const s=(Date.now()-bd)/1000|0;luu();const dg=log.filter(x=>x.ok).length;
+  const yeu=DANG.filter(d=>st[d.id].sai).map(d=>d.id);
+  bao(`${document.title} | KIỂM TRA XONG | đúng ${dg}/${log.length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
+  const link=location.pathname+(yeu.length?'?d='+yeu.join(',')+'&yeu='+yeu.join(','):'?yeu=all');
+  const sai=log.filter(x=>!x.ok);
+  $('khung').innerHTML=`<div class="xong"><h2>Em làm đúng ${dg}/${log.length} câu</h2><p>${s/60|0} phút ${s%60} giây</p>${DANG.map(d=>`<div>${d.ten}: ${st[d.id].sai?'sai '+st[d.id].sai:'đúng hết'}</div>`).join('')}${sai.length?'<h3>Các câu sai</h3>'+sai.map((x,i)=>`<div class="cau sai" style="margin:12px 0"><p class="de"><b>Câu sai ${i+1}.</b> ${x.deH||x.de}</p><div class="opt cs" style="cursor:default">Em chọn: ${x.chon}</div><div class="opt ld" style="cursor:default;margin-top:8px">Đáp án đúng: <b>${x.dung}</b></div><div class="giai">${x.giai||''}<div class="bay">${x.bay||''}</div></div></div>`).join(''):''}<a class="nut" style="display:inline-block;text-decoration:none" href="${link}">${yeu.length?'Luyện xoáy các dạng sai':'Luyện thêm'}</a></div>`;
+  return;}
+ const s=(Date.now()-bd)/1000|0;luu();
+ bao(`${document.title} | XONG | ${log.length} câu, đúng ${log.filter(x=>x.ok).length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
+ $('khung').innerHTML=`<div class="xong"><h2>Xong! Em đã vững cả ${DANG.length} dạng 🎉</h2><p>${log.length} câu · ${s/60|0} phút ${s%60} giây · đúng ${log.filter(x=>x.ok).length}/${log.length}</p>${DANG.map(d=>`<div>${d.ten}: sai ${st[d.id].sai} lần</div>`).join('')}<button class="nut" onclick="location.reload()">Luyện lại từ đầu</button></div>`;
+}
+moi();
+}
+</script>
+</body>
+</html>
