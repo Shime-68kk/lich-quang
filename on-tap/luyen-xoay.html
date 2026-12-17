@@ -126,7 +126,7 @@ $('khung').addEventListener('click',e=>{
  if(KT){if(dung)s.chuoi++;else s.sai++;}
  else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
  else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
- log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung});
+ log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
  luu();veBar();
  bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.id} | ${log[log.length-1].de} | chọn ${cur.opts[j]} | đáp án ${cur.q.dung}`);
  if(KT){setTimeout(moi,250);return;}
@@ -138,7 +138,7 @@ function ketThuc(){
   bao(`${document.title} | KIỂM TRA XONG | đúng ${dg}/${log.length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
   const link=location.pathname+(yeu.length?'?d='+yeu.join(',')+'&yeu='+yeu.join(','):'?yeu=all');
   const sai=log.filter(x=>!x.ok);
-  $('khung').innerHTML=`<div class="xong"><h2>Em làm đúng ${dg}/${log.length} câu</h2><p>${s/60|0} phút ${s%60} giây</p>${DANG.map(d=>`<div>${d.ten}: ${st[d.id].sai?'sai '+st[d.id].sai:'đúng hết'}</div>`).join('')}${sai.length?'<h3>Các câu sai</h3>'+sai.map(x=>`<div>${x.de}<br>Em chọn: ${x.chon} · Đáp án: <b>${x.dung}</b></div>`).join(''):''}<a class="nut" style="display:inline-block;text-decoration:none" href="${link}">${yeu.length?'Luyện xoáy các dạng sai':'Luyện thêm'}</a></div>`;
+  $('khung').innerHTML=`<div class="xong"><h2>Em làm đúng ${dg}/${log.length} câu</h2><p>${s/60|0} phút ${s%60} giây</p>${DANG.map(d=>`<div>${d.ten}: ${st[d.id].sai?'sai '+st[d.id].sai:'đúng hết'}</div>`).join('')}${sai.length?'<h3>Các câu sai</h3>'+sai.map((x,i)=>`<div class="cau sai" style="margin:12px 0"><p class="de"><b>Câu sai ${i+1}.</b> ${x.deH||x.de}</p><div class="opt cs" style="cursor:default">Em chọn: ${x.chon}</div><div class="opt ld" style="cursor:default;margin-top:8px">Đáp án đúng: <b>${x.dung}</b></div><div class="giai">${x.giai||''}<div class="bay">${x.bay||''}</div></div></div>`).join(''):''}<a class="nut" style="display:inline-block;text-decoration:none" href="${link}">${yeu.length?'Luyện xoáy các dạng sai':'Luyện thêm'}</a></div>`;
   return;}
  const s=(Date.now()-bd)/1000|0;luu();
  bao(`${document.title} | XONG | ${log.length} câu, đúng ${log.filter(x=>x.ok).length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
