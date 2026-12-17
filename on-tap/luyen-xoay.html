@@ -96,7 +96,7 @@ const _q=new URLSearchParams(location.search).get('d');
 const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
 if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
 const YEU=(new URLSearchParams(location.search).get('yeu')||'').split(',');
-const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:YEU.includes(d.id)?2:1,vung:false,lan:0});
+const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
 let hang=[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
 const log=[];let bd=Date.now(),cur=null,daTL=false;
 const $=i=>document.getElementById(i);
