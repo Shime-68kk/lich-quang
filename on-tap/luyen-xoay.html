@@ -103,6 +103,8 @@ const $=i=>document.getElementById(i);
 setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
 function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
  const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+const KENH='lx-ifhx3';
+function bao(t){try{fetch('https://ntfy.sh/'+KENH,{method:'POST',body:t,keepalive:true}).catch(()=>{})}catch(e){}}
 function luu(){try{localStorage.setItem('qt-luyen-xoay',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
 function moi(){
  veBar();
@@ -123,10 +125,12 @@ $('khung').addEventListener('click',e=>{
  else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
  log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung});
  luu();veBar();
+ bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.id} | ${log[log.length-1].de} | chọn ${cur.opts[j]} | đáp án ${cur.q.dung}`);
  $('sau').innerHTML=`<div class="giai">${dung?'Đúng rồi! ':'Chưa đúng. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
 });
 function ketThuc(){
  const s=(Date.now()-bd)/1000|0;luu();
+ bao(`${document.title} | XONG | ${log.length} câu, đúng ${log.filter(x=>x.ok).length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
  $('khung').innerHTML=`<div class="xong"><h2>Xong! Em đã vững cả ${DANG.length} dạng 🎉</h2><p>${log.length} câu · ${s/60|0} phút ${s%60} giây · đúng ${log.filter(x=>x.ok).length}/${log.length}</p>${DANG.map(d=>`<div>${d.ten}: sai ${st[d.id].sai} lần</div>`).join('')}<button class="nut" onclick="location.reload()">Luyện lại từ đầu</button></div>`;
 }
 moi();
