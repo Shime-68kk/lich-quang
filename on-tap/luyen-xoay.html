@@ -97,12 +97,14 @@ const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
 if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
 const YEU=(new URLSearchParams(location.search).get('yeu')||'').split(',');
 const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
-let hang=[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const KT=+(new URLSearchParams(location.search).get('kiemtra')||0);
+let hang=KT?[].concat(...Array(KT).fill(0).map(()=>DANG.map(d=>d.id))).sort(()=>Math.random()-.5):[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const TONG=hang.length;
 const log=[];let bd=Date.now(),cur=null,daTL=false;
 const $=i=>document.getElementById(i);
 setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
 function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
- const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+ const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=KT?`Bài kiểm tra · câu ${Math.min(log.length+1,TONG)}/${TONG}`:`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
 const KENH='lx-ifhx3';
 function bao(t){try{fetch('https://ntfy.sh/'+KENH,{method:'POST',body:t,keepalive:true}).catch(()=>{})}catch(e){}}
 function luu(){try{localStorage.setItem('qt-luyen-xoay',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
@@ -119,16 +121,25 @@ $('khung').addEventListener('click',e=>{
  if(e.target.closest('#tiep')){moi();return;}
  const b=e.target.closest('.opt');if(!b||daTL)return;daTL=true;
  const j=+b.dataset.j,dung=j===cur.d,s=st[cur.id];s.lan++;
- document.querySelectorAll('.opt').forEach(x=>{const k=+x.dataset.j;if(k===cur.d)x.classList.add('ld');else if(k===j)x.classList.add('cs');});
- $('cau').classList.add(dung?'dung':'sai');
- if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
+ if(!KT)document.querySelectorAll('.opt').forEach(x=>{const k=+x.dataset.j;if(k===cur.d)x.classList.add('ld');else if(k===j)x.classList.add('cs');});
+ if(!KT)$('cau').classList.add(dung?'dung':'sai'); else b.style.outline='3px solid var(--pick)';
+ if(KT){if(dung)s.chuoi++;else s.sai++;}
+ else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
  else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
  log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung});
  luu();veBar();
  bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.id} | ${log[log.length-1].de} | chọn ${cur.opts[j]} | đáp án ${cur.q.dung}`);
+ if(KT){setTimeout(moi,250);return;}
  $('sau').innerHTML=`<div class="giai">${dung?'Đúng rồi! ':'Chưa đúng. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
 });
 function ketThuc(){
+ if(KT){const s=(Date.now()-bd)/1000|0;luu();const dg=log.filter(x=>x.ok).length;
+  const yeu=DANG.filter(d=>st[d.id].sai).map(d=>d.id);
+  bao(`${document.title} | KIỂM TRA XONG | đúng ${dg}/${log.length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
+  const link=location.pathname+(yeu.length?'?d='+yeu.join(',')+'&yeu='+yeu.join(','):'?yeu=all');
+  const sai=log.filter(x=>!x.ok);
+  $('khung').innerHTML=`<div class="xong"><h2>Em làm đúng ${dg}/${log.length} câu</h2><p>${s/60|0} phút ${s%60} giây</p>${DANG.map(d=>`<div>${d.ten}: ${st[d.id].sai?'sai '+st[d.id].sai:'đúng hết'}</div>`).join('')}${sai.length?'<h3>Các câu sai</h3>'+sai.map(x=>`<div>${x.de}<br>Em chọn: ${x.chon} · Đáp án: <b>${x.dung}</b></div>`).join(''):''}<a class="nut" style="display:inline-block;text-decoration:none" href="${link}">${yeu.length?'Luyện xoáy các dạng sai':'Luyện thêm'}</a></div>`;
+  return;}
  const s=(Date.now()-bd)/1000|0;luu();
  bao(`${document.title} | XONG | ${log.length} câu, đúng ${log.filter(x=>x.ok).length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
  $('khung').innerHTML=`<div class="xong"><h2>Xong! Em đã vững cả ${DANG.length} dạng 🎉</h2><p>${log.length} câu · ${s/60|0} phút ${s%60} giây · đúng ${log.filter(x=>x.ok).length}/${log.length}</p>${DANG.map(d=>`<div>${d.ten}: sai ${st[d.id].sai} lần</div>`).join('')}<button class="nut" onclick="location.reload()">Luyện lại từ đầu</button></div>`;
