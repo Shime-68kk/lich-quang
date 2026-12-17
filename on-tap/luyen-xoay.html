@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện xoáy – Toán 5</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#566074;--line:#d6dbe6;--pick:#2f5bd3;--pick-bg:#e8eefc;--ok:#1d8a4a;--ok-bg:#e3f5ea;--bad:#c62828;--bad-bg:#fdecec}
+@media(prefers-color-scheme:dark){:root{--bg:#14171f;--card:#1e2230;--ink:#eef1f7;--muted:#aab3c5;--line:#38405a;--pick:#7ea2ff;--pick-bg:#25304f;--ok:#5fd08d;--ok-bg:#173826;--bad:#ff7b7b;--bad-bg:#3d1c1c}}
+*{box-sizing:border-box}html{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px 14px 60px}
+h1{font-size:1.3rem;margin:.1em 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted)}
+#gio{font-weight:800;color:var(--pick)}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.sk{font-size:.75rem;padding:4px 9px;border-radius:20px;border:2px solid var(--line);color:var(--muted)}
+.sk.vung{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
+.sk.dang{border-color:var(--bad);color:var(--bad);background:var(--bad-bg)}
+.cau{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px}
+.cau.dung{border-color:var(--ok)}.cau.sai{border-color:var(--bad)}
+.de{margin:0 0 .7em}.tag{font-size:.75rem;color:var(--muted)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:.6em;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:56px;cursor:pointer;text-align:left}
+.opt:hover{border-color:var(--pick)}
+.opt b{width:1.8em;height:1.8em;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);flex:none}
+.opt.ld{border-color:var(--ok);background:var(--ok-bg)}.opt.cs{border-color:var(--bad);background:var(--bad-bg)}
+.giai{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg);border-left:5px solid var(--ok)}
+.cau.sai .giai{border-left-color:var(--bad)}
+.bay{color:var(--muted);font-size:.9em}
+.nut{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 22px;min-height:54px;cursor:pointer;background:var(--pick);color:#fff;margin-top:12px}
+.xong{background:var(--card);border:2px solid var(--ok);border-radius:14px;padding:16px}
+.xong div{padding:4px 0;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Luyện xoáy – Toán 5</h1>
+  <div class="top"><span id="tien">Đã vững 0/6 dạng</span><span>⏱ <span id="gio">00:00</span></span></div>
+  <div class="bar" id="bar"></div>
+  <div id="khung"></div>
+</div>
+<script>
+{
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const f=x=>{let s=(Math.round(x*1e6)/1e6).toString();return s.replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,' ').replace(/,(\d*)/,(m,d)=>','+d.replace(/ /g,''));};
+const fmt=x=>{const t=(Math.round(x*1e6)/1e6).toString().split('.');return t[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(t[1]?','+t[1]:'');};
+const tron=x=>Math.round(x*1e6)/1e6;
+/* mỗi dạng: sinh {de, dung, sai:[3 nhiễu], giai, bay} */
+const DANG=[
+ {id:'hang',ten:'Hàng phần mười / trăm / nghìn',gen(){
+   const a=r(11,99),d=r(1,9),h=r(0,2),ten=['phần mười','phần trăm','phần nghìn'][h];
+   const v=[a+d/10,a+d/100,a+d/1000];
+   return {de:`Số thập phân gồm <b>${a} đơn vị, ${d} ${ten}</b> viết là:`,dung:fmt(v[h]),sai:[...v.filter((_,i)=>i!==h).map(fmt),fmt(tron(d+a/100))],
+   giai:`${d} ${ten} → chữ số ${d} đứng ở vị trí thứ ${h+1} sau dấu phẩy → <b>${fmt(v[h])}</b>.`,bay:'Đếm vị trí sau dấu phẩy: mười = 1, trăm = 2, nghìn = 3.'};}},
+ {id:'dt',ten:'Đổi đơn vị diện tích',gen(){
+   const a=r(2,9),b=r(1,9),k=r(0,1);
+   if(k){return {de:`Số thích hợp điền vào chỗ chấm: <b>${a} m² ${b} dm² = …… m²</b>`,dung:fmt(a+b/100),sai:[fmt(a+b/10),fmt(a+b/1000),fmt(a*10+b)],
+     giai:`1 m² = <b>100</b> dm² nên ${b} dm² = ${fmt(b/100)} m² → <b>${fmt(a+b/100)} m²</b>.`,bay:'Đơn vị diện tích hơn kém nhau 100 lần, không phải 10.'};}
+   const c=r(2,9),e=r(11,95);return {de:`Số thích hợp điền vào chỗ chấm: <b>${c} dm² ${e} cm² = …… dm²</b>`,dung:fmt(c+e/100),sai:[fmt(c+e/10),fmt(c+e/1000),fmt(c*100+e)],
+     giai:`1 dm² = <b>100</b> cm² nên ${e} cm² = ${fmt(e/100)} dm² → <b>${fmt(c+e/100)} dm²</b>.`,bay:'Đơn vị diện tích hơn kém nhau 100 lần.'};}},
+ {id:'chia',ten:'Chia cho 0,25 / 0,5 / 0,2',gen(){
+   const [d,k]=[[0.25,4],[0.5,2],[0.2,5]][r(0,2)],x=tron(r(12,98)/10);
+   return {de:`Kết quả của phép tính <b>${fmt(x)} : ${fmt(d)}</b> là:`,dung:fmt(x*k),sai:[fmt(tron(x*k/10)),fmt(tron(x*d)),fmt(tron(x*k*10))],
+   giai:`Chia cho ${fmt(d)} cũng là nhân với ${k}: ${fmt(x)} × ${k} = <b>${fmt(x*k)}</b>.`,bay:'Ước lượng trước: chia cho số bé hơn 1 thì kết quả LỚN hơn số bị chia.'};}},
+ {id:'tg',ten:'Diện tích tam giác (đổi đơn vị, chia 2)',gen(){
+   const a=r(12,36)/10,b=r(10,30),A=Math.round(a*10);
+   return {de:`Tam giác vuông có hai cạnh góc vuông dài <b>${fmt(a)} dm</b> và <b>${b} cm</b>. Diện tích là:`,dung:fmt(A*b/2)+' cm²',sai:[fmt(A*b)+' cm²',fmt(tron(a*b/2))+' cm²',fmt(A*b*5)+' cm²'],
+   giai:`Đổi ${fmt(a)} dm = ${A} cm. Diện tích = ${A} × ${b} : 2 = <b>${fmt(A*b/2)} cm²</b>.`,bay:'Hai bẫy: chưa đổi cùng đơn vị, và quên chia 2.'};}},
+ {id:'tron',ten:'Hình tròn: diện tích hay chu vi',gen(){
+   const d=r(2,9)*2/10+ (r(0,1)?0:1),R=tron(d/2),hoiS=r(0,1);
+   const S=tron(R*R*3.14),C=tron(d*3.14),S2=tron(d*d*3.14),C2=tron(R*3.14);
+   return hoiS?{de:`Hình tròn có <b>đường kính ${fmt(d)} m</b>. <b>Diện tích</b> hình tròn là:`,dung:fmt(S)+' m²',sai:[fmt(C)+' m²',fmt(S2)+' m²',fmt(C2)+' m²'],
+     giai:`Bán kính = ${fmt(d)} : 2 = ${fmt(R)} m. Diện tích = r × r × 3,14 = ${fmt(R)} × ${fmt(R)} × 3,14 = <b>${fmt(S)} m²</b>.`,bay:'Diện tích dùng BÁN KÍNH nhân bán kính. Chu vi mới là d × 3,14.'}
+    :{de:`Hình tròn có <b>bán kính ${fmt(R)} m</b>. <b>Chu vi</b> hình tròn là:`,dung:fmt(C)+' m',sai:[fmt(S)+' m',fmt(C2)+' m',fmt(tron(C*2))+' m'],
+     giai:`Chu vi = r × 2 × 3,14 = ${fmt(R)} × 2 × 3,14 = <b>${fmt(C)} m</b>.`,bay:'Chu vi = r × 2 × 3,14 (hoặc d × 3,14). Diện tích mới là r × r × 3,14.'};}},
+ {id:'phay',ten:'Nhân, cộng số thập phân (dấu phẩy)',gen(){
+   const n=r(3,9),w=r(5,9)/10,v=r(11,19)/10,t=tron(n*w);
+   return {de:`Can chứa <b>${n} l</b> dầu, mỗi lít nặng <b>${fmt(w)} kg</b>, vỏ can nặng <b>${fmt(v)} kg</b>. <b>Cả can dầu</b> nặng:`,dung:fmt(tron(t+v))+' kg',sai:[fmt(t)+' kg',fmt(tron((t+v)*10))+' kg',fmt(tron(t+v/10))+' kg'],
+   giai:`Dầu: ${n} × ${fmt(w)} = ${fmt(t)} kg. Cả can: ${fmt(t)} + ${fmt(v)} = <b>${fmt(tron(t+v))} kg</b>.`,bay:'Ước lượng: mấy lít dầu chỉ nặng vài kg, không thể ra mấy chục kg. Đọc kĩ “cả can” là cộng vỏ.'};}}
+];
+const CHU='ABCD';
+const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:1,vung:false,lan:0});
+let hang=[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const log=[];let bd=Date.now(),cur=null,daTL=false;
+const $=i=>document.getElementById(i);
+setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
+ const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+function luu(){try{localStorage.setItem('qt-luyen-xoay',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
+function moi(){
+ veBar();
+ if(!hang.length){ketThuc();return;}
+ const id=hang.shift(),D=DANG.find(d=>d.id===id);let q,ok=false;
+ for(let t=0;t<30&&!ok;t++){q=D.gen();const all=[q.dung,...q.sai];ok=new Set(all).size===4;}
+ const opts=[q.dung,...q.sai.slice(0,3)].sort(()=>Math.random()-.5);
+ cur={id,q,opts,d:opts.indexOf(q.dung)};daTL=false;
+ $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${D.ten}</div><p class="de">${q.de}</p><div class="opts">${opts.map((o,j)=>`<button class="opt" data-j="${j}"><b>${CHU[j]}</b><span>${o}</span></button>`).join('')}</div><div id="sau"></div></div>`;
+}
+$('khung').addEventListener('click',e=>{
+ if(e.target.closest('#tiep')){moi();return;}
+ const b=e.target.closest('.opt');if(!b||daTL)return;daTL=true;
+ const j=+b.dataset.j,dung=j===cur.d,s=st[cur.id];s.lan++;
+ document.querySelectorAll('.opt').forEach(x=>{const k=+x.dataset.j;if(k===cur.d)x.classList.add('ld');else if(k===j)x.classList.add('cs');});
+ $('cau').classList.add(dung?'dung':'sai');
+ if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
+ else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
+ log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung});
+ luu();veBar();
+ $('sau').innerHTML=`<div class="giai">${dung?'Đúng rồi! ':'Chưa đúng. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
+});
+function ketThuc(){
+ const s=(Date.now()-bd)/1000|0;luu();
+ $('khung').innerHTML=`<div class="xong"><h2>Xong! Em đã vững cả ${DANG.length} dạng 🎉</h2><p>${log.length} câu · ${s/60|0} phút ${s%60} giây · đúng ${log.filter(x=>x.ok).length}/${log.length}</p>${DANG.map(d=>`<div>${d.ten}: sai ${st[d.id].sai} lần</div>`).join('')}<button class="nut" onclick="location.reload()">Luyện lại từ đầu</button></div>`;
+}
+moi();
+}
+</script>
+</body>
+</html>
