@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8 câu trắc nghiệm luyện thêm – Toán 5</title>
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#fff; --ink:#1d2433; --muted:#566074; --line:#d6dbe6;
+    --pick:#2f5bd3; --pick-bg:#e8eefc; --ok:#1d8a4a; --ok-bg:#e3f5ea; --bad:#c62828; --bad-bg:#fdecec;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14171f; --card:#1e2230; --ink:#eef1f7; --muted:#aab3c5; --line:#38405a;
+      --pick:#7ea2ff; --pick-bg:#25304f; --ok:#5fd08d; --ok-bg:#173826; --bad:#ff7b7b; --bad-bg:#3d1c1c;
+    }
+  }
+  *{box-sizing:border-box}
+  html{font-size:20px}
+  @media (min-width:900px){ html{font-size:22px} }
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:860px;margin:0 auto;padding:18px 14px 80px}
+  h1{font-size:1.45rem;margin:.2em 0 .1em}
+  .sub{color:var(--muted);margin:0 0 1em}
+  .cau{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 16px 14px;margin:0 0 16px}
+  .cau.sai{border-color:var(--bad)}
+  .cau.dung{border-color:var(--ok)}
+  .de{margin:0 0 .6em}
+  .so{display:inline-block;margin-right:.35em;font-weight:700;color:var(--pick)}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:560px){ .opts{grid-template-columns:1fr} }
+  .opt{display:flex;align-items:center;gap:.6em;width:100%;text-align:left;font:inherit;color:var(--ink);
+       background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:56px}
+  .opt:hover{border-color:var(--pick)}
+  .opt .chu{flex:none;width:1.8em;height:1.8em;border-radius:50%;display:grid;place-items:center;
+            font-weight:700;border:2px solid var(--line)}
+  .opt.chon{border-color:var(--pick);background:var(--pick-bg)}
+  .opt.chon .chu{background:var(--pick);border-color:var(--pick);color:#fff}
+  .opt.la-dung{border-color:var(--ok);background:var(--ok-bg)}
+  .opt.la-dung .chu{background:var(--ok);border-color:var(--ok);color:#fff}
+  .opt.chon-sai{border-color:var(--bad);background:var(--bad-bg)}
+  .opt.chon-sai .chu{background:var(--bad);border-color:var(--bad);color:#fff}
+  .khoa .opt{cursor:default}
+  .giai{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--bg);border-left:5px solid var(--ok)}
+  .cau.sai .giai{border-left-color:var(--bad)}
+  .khoa .giai{display:block}
+  .giai b.kq{color:var(--ok)}
+  .bay{color:var(--muted);font-size:.9em}
+  /* phân số viết bằng HTML/CSS */
+  .ps{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 .15em;line-height:1.1;font-size:.95em}
+  .ps>span:first-child{border-bottom:2px solid currentColor;padding:0 .2em}
+  .ps>span:last-child{padding:0 .2em}
+  .thanh{position:sticky;bottom:0;background:var(--bg);padding:12px 0 6px;border-top:2px solid var(--line);margin-top:8px}
+  .nut{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 22px;cursor:pointer;min-height:54px}
+  .nop{background:var(--pick);color:#fff}
+  .lai{background:var(--card);color:var(--ink);border:2px solid var(--line);margin-left:8px;display:none}
+  .khoa ~ .thanh .lai, .da-nop .lai{display:inline-block}
+  #bao{margin:.5em 0 0;font-weight:600}
+  #diem{display:none;background:var(--card);border:2px solid var(--pick);border-radius:14px;padding:14px 16px;margin:0 0 16px;font-size:1.15rem}
+  #diem b{font-size:1.5rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>8 câu trắc nghiệm luyện thêm</h1>
+  <p class="sub">Toán 5 – Học kì 1. Em đọc kĩ từng đề (gạch chân chữ <b>“không”</b>, đơn vị đo, dấu phẩy) rồi bấm chọn A, B, C hoặc D. Làm xong hết mới bấm <b>Nộp bài</b>. Không tính giờ.</p>
+
+  <div id="diem"></div>
+  <div id="ds"></div>
+
+  <div class="thanh" id="thanh">
+    <button class="nut nop" id="nop" type="button">Nộp bài</button>
+    <button class="nut lai" id="lai" type="button">Làm lại</button>
+    <div id="bao"></div>
+  </div>
+</div>
+
+<script>
+const PS = (t, m) => `<span class="ps"><span>${t}</span><span>${m}</span></span>`;
+
+const CAU = [
+  { de: 'Số thập phân gồm <b>bốn mươi lăm đơn vị, bảy phần trăm</b> viết là:',
+    opts: ['45,7', '45,007', '45,07', '4,507'], dung: 2,
+    giai: 'Bảy <b>phần trăm</b> → chữ số 7 đứng ở hàng phần trăm (thứ hai sau dấu phẩy), hàng phần mười là 0 → <b class="kq">45,07</b>.',
+    bay: 'Bẫy: 45,7 là bảy <i>phần mười</i>.' },
+
+  { de: 'Số thích hợp điền vào chỗ chấm: <b>4 m² 5 dm² = ……… m²</b>',
+    opts: ['4,5', '4,05', '45', '4,005'], dung: 1,
+    giai: '1 m² = <b>100</b> dm², nên 5 dm² = ' + PS(5,100) + ' m² = 0,05 m² → <b class="kq">4,05 m²</b>.',
+    bay: 'Bẫy: tưởng 1 m² = 10 dm² nên ra 4,5.' },
+
+  { de: 'Số nào sau đây <b>KHÔNG</b> bằng <b>0,6</b>?',
+    opts: ['0,60', PS(6,10), PS(3,5), '0,06'], dung: 3,
+    giai: '0,60 = 0,6; ' + PS(6,10) + ' = 0,6; ' + PS(3,5) + ' = ' + PS(6,10) + ' = 0,6. Còn 0,06 là sáu <i>phần trăm</i> → <b class="kq">0,06</b>.',
+    bay: 'Bẫy: đọc sót chữ “không” rồi chọn ngay 0,60.' },
+
+  { de: 'Kết quả của phép tính <b>8,6 : 0,25</b> là:',
+    opts: ['34,4', '3,44', '2,15', '344'], dung: 0,
+    giai: 'Chia cho 0,25 cũng là nhân với 4 (vì 1 : 0,25 = 4): 8,6 × 4 = <b class="kq">34,4</b>.',
+    bay: 'Bẫy: 2,15 là làm nhầm sang 8,6 × 0,25; 3,44 và 344 là đặt sai dấu phẩy.' },
+
+  { de: 'Một miếng bìa hình tam giác vuông có hai cạnh góc vuông dài <b>2,4 dm</b> và <b>18 cm</b>. Diện tích miếng bìa là:',
+    opts: ['432 cm²', '216 cm²', '21,6 cm²', '2 160 cm²'], dung: 1,
+    giai: 'Đổi 2,4 dm = 24 cm. Diện tích = 24 × 18 : 2 = <b class="kq">216 cm²</b>.',
+    bay: 'Bẫy: không đổi đơn vị (2,4 × 18 : 2 = 21,6) hoặc quên chia 2 (432).' },
+
+  { de: 'Một mặt bàn hình tròn có <b>đường kính 1,2 m</b>. Diện tích mặt bàn là:',
+    opts: ['3,768 m²', '4,5216 m²', '1,1304 m²', '1,884 m²'], dung: 2,
+    giai: 'Bán kính = 1,2 : 2 = 0,6 m. Diện tích = 0,6 × 0,6 × 3,14 = <b class="kq">1,1304 m²</b>.',
+    bay: 'Bẫy: lấy luôn đường kính làm bán kính (4,5216) hoặc tính nhầm chu vi (3,768).' },
+
+  { de: 'Một can nhựa chứa <b>5 l</b> dầu. Mỗi lít dầu nặng <b>0,8 kg</b>, vỏ can nặng <b>1,2 kg</b>. Hỏi <b>cả can dầu</b> nặng bao nhiêu ki-lô-gam?',
+    opts: ['4 kg', '2,8 kg', '52 kg', '5,2 kg'], dung: 3,
+    giai: 'Dầu nặng 5 × 0,8 = 4 kg. Cả can dầu: 4 + 1,2 = <b class="kq">5,2 kg</b>.',
+    bay: 'Bẫy: quên cộng vỏ can (4 kg) hoặc đặt sai dấu phẩy (52 kg).' },
+
+  { de: 'Một thửa ruộng hình thang có đáy lớn <b>26 m</b>, đáy bé <b>18 m</b>, chiều cao <b>15 m</b>. Cứ 100 m² thu được 60 kg thóc. Hỏi thửa ruộng thu được bao nhiêu <b>tạ</b> thóc?',
+    opts: ['1,98 tạ', '19,8 tạ', '3,96 tạ', '198 tạ'], dung: 0,
+    giai: 'Diện tích = (26 + 18) × 15 : 2 = 330 m². Thóc: 330 : 100 × 60 = 198 kg = <b class="kq">1,98 tạ</b> (1 tạ = 100 kg).',
+    bay: 'Bẫy: quên đổi kg sang tạ (198) hoặc quên chia 2 khi tính diện tích (3,96).' },
+];
+
+const CHU = ['A', 'B', 'C', 'D'];
+const chon = new Array(CAU.length).fill(-1);
+let daNop = false, canhBao = false;
+const ds = document.getElementById('ds');
+
+function ve(){
+  ds.innerHTML = CAU.map((c, i) => `
+    <div class="cau" id="c${i}">
+      <p class="de"><span class="so">Câu ${i + 1}.</span>${c.de}</p>
+      <div class="opts">
+        ${c.opts.map((o, j) => `<button type="button" class="opt" data-i="${i}" data-j="${j}"><span class="chu">${CHU[j]}</span><span>${o}</span></button>`).join('')}
+      </div>
+      <div class="giai">Đáp án đúng: <b>${CHU[c.dung]}</b>. ${c.giai}<div class="bay">${c.bay}</div></div>
+    </div>`).join('');
+}
+
+ds.addEventListener('click', e => {
+  const b = e.target.closest('.opt');
+  if (!b || daNop) return;
+  const i = +b.dataset.i, j = +b.dataset.j;
+  chon[i] = j;
+  document.querySelectorAll(`#c${i} .opt`).forEach(x => x.classList.toggle('chon', +x.dataset.j === j));
+  canhBao = false;
+  document.getElementById('bao').textContent = '';
+});
+
+document.getElementById('nop').addEventListener('click', () => {
+  if (daNop) return;
+  const thieu = chon.map((v, i) => v < 0 ? i + 1 : 0).filter(Boolean);
+  if (thieu.length && !canhBao){
+    canhBao = true;
+    document.getElementById('bao').textContent =
+      `Em còn ${thieu.length} câu chưa chọn (câu ${thieu.join(', ')}). Bấm “Nộp bài” lần nữa nếu vẫn muốn nộp.`;
+    return;
+  }
+  daNop = true;
+  let dung = 0;
+  CAU.forEach((c, i) => {
+    const el = document.getElementById(`c${i}`);
+    const ok = chon[i] === c.dung;
+    if (ok) dung++;
+    el.classList.add('khoa', ok ? 'dung' : 'sai');
+    el.querySelectorAll('.opt').forEach(x => {
+      const j = +x.dataset.j;
+      if (j === c.dung) x.classList.add('la-dung');
+      else if (j === chon[i]) x.classList.add('chon-sai');
+      x.classList.remove('chon');
+    });
+  });
+  const d = document.getElementById('diem');
+  const sai = CAU.map((c, i) => chon[i] === c.dung ? 0 : i + 1).filter(Boolean);
+  d.innerHTML = `Em làm đúng <b>${dung}/${CAU.length}</b> câu.` +
+    (sai.length ? ` Câu cần xem lại: ${sai.join(', ')} (viền đỏ). Đọc dòng giải ngay dưới mỗi câu nhé.` : ' Xuất sắc, không dính bẫy nào!');
+  d.style.display = 'block';
+  document.getElementById('bao').textContent = '';
+  document.getElementById('nop').style.display = 'none';
+  document.getElementById('lai').style.display = 'inline-block';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+document.getElementById('lai').addEventListener('click', () => {
+  daNop = false; canhBao = false; chon.fill(-1);
+  document.getElementById('diem').style.display = 'none';
+  document.getElementById('nop').style.display = '';
+  document.getElementById('lai').style.display = 'none';
+  ve();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+ve();
+</script>
+</body>
+</html>
