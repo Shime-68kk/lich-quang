@@ -59,6 +59,14 @@
   #bao{margin:.5em 0 0;font-weight:600}
   #diem{display:none;background:var(--card);border:2px solid var(--pick);border-radius:14px;padding:14px 16px;margin:0 0 16px;font-size:1.15rem}
   #diem b{font-size:1.5rem}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .chip{font:inherit;font-weight:700;font-size:.95rem;border-radius:10px;padding:8px 12px;min-height:48px;cursor:pointer;border:2px solid}
+  .chip.ok{color:var(--ok);background:var(--ok-bg);border-color:var(--ok)}
+  .chip.no{color:var(--bad);background:var(--bad-bg);border-color:var(--bad)}
+  .chip:hover{filter:brightness(1.08)}
+  .cau{scroll-margin-top:12px}
+  @keyframes nhay{0%,100%{box-shadow:none}30%,70%{box-shadow:0 0 0 6px var(--pick)}}
+  .cau.nhay{animation:nhay 1.2s ease 1}
 </style>
 </head>
 <body>
@@ -173,12 +181,24 @@ document.getElementById('nop').addEventListener('click', () => {
   const d = document.getElementById('diem');
   const sai = CAU.map((c, i) => chon[i] === c.dung ? 0 : i + 1).filter(Boolean);
   d.innerHTML = `Em làm đúng <b>${dung}/${CAU.length}</b> câu.` +
-    (sai.length ? ` Câu cần xem lại: ${sai.join(', ')} (viền đỏ). Đọc dòng giải ngay dưới mỗi câu nhé.` : ' Xuất sắc, không dính bẫy nào!');
+    (sai.length ? ' Bấm vào từng ô để xem lời giải câu đó.' : ' Xuất sắc, không dính bẫy nào! Bấm vào ô để xem lại lời giải.') +
+    `<div class="chips">${CAU.map((c, i) => {
+      const ok = chon[i] === c.dung;
+      return `<button type="button" class="chip ${ok ? 'ok' : 'no'}" data-toi="${i}">Câu ${i + 1} ${ok ? '✓' : '✗'}</button>`;
+    }).join('')}</div>`;
   d.style.display = 'block';
   document.getElementById('bao').textContent = '';
   document.getElementById('nop').style.display = 'none';
   document.getElementById('lai').style.display = 'inline-block';
   window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+document.getElementById('diem').addEventListener('click', e => {
+  const b = e.target.closest('.chip');
+  if (!b) return;
+  const el = document.getElementById('c' + b.dataset.toi);
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  el.classList.remove('nhay'); void el.offsetWidth; el.classList.add('nhay');
 });
 
 document.getElementById('lai').addEventListener('click', () => {
