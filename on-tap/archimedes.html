@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện xoáy Archimedes – Toán 5</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#566074;--line:#d6dbe6;--pick:#2f5bd3;--pick-bg:#e8eefc;--ok:#1d8a4a;--ok-bg:#e3f5ea;--bad:#c62828;--bad-bg:#fdecec}
+@media(prefers-color-scheme:dark){:root{--bg:#14171f;--card:#1e2230;--ink:#eef1f7;--muted:#aab3c5;--line:#38405a;--pick:#7ea2ff;--pick-bg:#25304f;--ok:#5fd08d;--ok-bg:#173826;--bad:#ff7b7b;--bad-bg:#3d1c1c}}
+*{box-sizing:border-box}html{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px 16px 60px}
+h1{font-size:1.3rem;margin:.1em 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted)}
+#gio{font-weight:800;color:var(--pick)}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.sk{font-size:.75rem;padding:4px 9px;border-radius:20px;border:2px solid var(--line);color:var(--muted)}
+.sk.vung{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
+.sk.dang{border-color:var(--bad);color:var(--bad);background:var(--bad-bg)}
+.cau{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px}
+.cau.dung{border-color:var(--ok)}.cau.sai{border-color:var(--bad)}
+.de{margin:0 0 .8em}.tag{font-size:.75rem;color:var(--muted)}
+.nhap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nhap input{font:inherit;font-size:1.1rem;width:11em;max-width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.nhap input:focus{outline:none;border-color:var(--pick)}
+.dv{font-weight:700}
+.giai{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg);border-left:5px solid var(--ok)}
+.cau.sai .giai{border-left-color:var(--bad)}
+.bay{color:var(--muted);font-size:.9em}
+.nut{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 22px;min-height:54px;cursor:pointer;background:var(--pick);color:#fff;margin-top:12px}
+.xong{background:var(--card);border:2px solid var(--ok);border-radius:14px;padding:16px}
+.xong div{padding:4px 0;border-top:1px solid var(--line)}
+.goi{font-size:.85rem;color:var(--muted);margin:.4em 0 0}
+@media(prefers-color-scheme:dark){.nut{color:#0d1530}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Luyện xoáy Archimedes – Toán 5</h1>
+  <div class="top"><span id="tien">Đang tải…</span><span>⏱ <span id="gio">00:00</span></span></div>
+  <div class="bar" id="bar"></div>
+  <div id="khung"></div>
+</div>
+<script>
+{
+/* Giống đề thật Archimedes: em TỰ GÕ đáp số (không có A/B/C/D). Gõ dấu phẩy hoặc dấu chấm đều được. */
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const tron=x=>Math.round(x*1e6)/1e6;
+const fmt=x=>{const t=tron(x).toString().split('.');return t[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(t[1]?','+t[1]:'');};
+const pick=a=>a[r(0,a.length-1)];
+/* mỗi dạng: gen() → {de, dap (số), dv (đơn vị ghi sau ô), giai, bay} */
+const DANG=[
+ {id:'hang',ten:'Hàng phần mười / trăm / nghìn',gen(){
+   const a=r(11,99),k=r(0,2);
+   if(k===0){const d=r(1,9),e=r(1,9);return {de:`Viết số thập phân gồm: <b>${a} đơn vị, ${d} phần trăm và ${e} phần nghìn</b>.`,dap:tron(a+d/100+e/1000),dv:'',
+     giai:`Kẻ 3 ô sau dấu phẩy: mười | trăm | nghìn → 0 | ${d} | ${e}. Đáp số <b>${fmt(a+d/100+e/1000)}</b>.`,bay:'Hàng phần mười không có thì phải viết số 0.'};}
+   if(k===1){const d=r(1,9);return {de:`Viết số thập phân gồm: <b>${a} đơn vị và ${d} phần trăm</b>.`,dap:tron(a+d/100),dv:'',
+     giai:`Phần trăm là chữ số thứ 2 sau dấu phẩy → <b>${fmt(a+d/100)}</b>.`,bay:`Viết ${a},${d} là ${d} phần MƯỜI, sai.`};}
+   const x=r(100,999),y=r(1,9)*100+r(1,9)*10+r(0,9),s=`${x},${y}`,c=String(y)[1];
+   return {de:`Chữ số <b>${c}</b> ở hàng phần trăm của số <b>${s}</b> có giá trị bằng bao nhiêu? (viết dạng số thập phân)`,dap:tron(+c/100),dv:'',
+     giai:`Chữ số ở hàng phần trăm có giá trị ${c}/100 = <b>${fmt(+c/100)}</b>.`,bay:'Đề hỏi GIÁ TRỊ: không trả lời "'+c+'".'};}},
+ {id:'dt',ten:'Đổi m² ↔ dm² ↔ cm²',gen(){
+   const k=r(0,2);
+   if(k===0){const a=r(2,9),b=r(1,9);return {de:`Điền số: <b>${a} m² ${b} dm² = …… m²</b>`,dap:tron(a+b/100),dv:'m²',
+     giai:`1 m² = 100 dm² → ${b} dm² = ${fmt(b/100)} m² → <b>${fmt(a+b/100)}</b>.`,bay:'Diện tích: hai đơn vị liền nhau hơn kém 100 lần, không phải 10.'};}
+   if(k===1){const v=tron(r(11,99)/10);return {de:`Điền số: <b>${fmt(v)} m² = …… dm²</b>`,dap:tron(v*100),dv:'dm²',
+     giai:`× 100: ${fmt(v)} × 100 = <b>${fmt(v*100)}</b> dm².`,bay:'Nhân 100, dời dấu phẩy sang phải HAI hàng.'};}
+   const c=r(2,9),e=r(11,95);return {de:`Điền số: <b>${c} dm² ${e} cm² = …… dm²</b>`,dap:tron(c+e/100),dv:'dm²',
+     giai:`1 dm² = 100 cm² → ${e} cm² = ${fmt(e/100)} dm² → <b>${fmt(c+e/100)}</b>.`,bay:'Đơn vị diện tích hơn kém 100 lần.'};}},
+ {id:'dai',ten:'Đổi m ↔ dm ↔ cm, tấn ↔ kg',gen(){
+   const k=r(0,3);
+   if(k===0){const a=r(2,9),b=r(1,9);return {de:`Điền số: <b>${a} m ${b} cm = …… m</b>`,dap:tron(a+b/100),dv:'m',
+     giai:`1 m = 100 cm → ${b} cm = ${fmt(b/100)} m → <b>${fmt(a+b/100)}</b>.`,bay:`Viết ${a},${b} là sai (đó là ${a} m ${b} dm).`};}
+   if(k===1){const v=tron(r(11,99)/10);return {de:`Điền số: <b>${fmt(v)} m = …… dm</b>`,dap:tron(v*10),dv:'dm',
+     giai:`1 m = 10 dm → ${fmt(v)} × 10 = <b>${fmt(v*10)}</b>.`,bay:'Độ dài: hai đơn vị liền nhau hơn kém 10 lần.'};}
+   if(k===2){const v=r(3,95);return {de:`Điền số: <b>${v} cm = …… dm</b>`,dap:tron(v/10),dv:'dm',
+     giai:`10 cm = 1 dm → ${v} : 10 = <b>${fmt(v/10)}</b>.`,bay:'Đổi sang đơn vị LỚN hơn thì chia.'};}
+   const t=r(2,9),h=r(1,9)*100,kg=r(11,90);return {de:`Điền số: <b>${t},${h/100} tấn ${kg} kg = …… tấn</b>`,dap:tron(t+h/1000+kg/1000),dv:'tấn',
+     giai:`${t},${h/100} tấn = ${t*1000+h} kg; cộng ${kg} kg = ${t*1000+h+kg} kg = <b>${fmt(t+h/1000+kg/1000)}</b> tấn.`,bay:'Đổi hết ra kg rồi mới đổi lại, đừng cộng thẳng.'};}},
+ {id:'phay',ten:'Dấu phẩy khi nhân, cộng, dời dấu phẩy',gen(){
+   const k=r(0,2);
+   if(k===0){const n=r(3,9),w=r(5,9)/10,v=r(11,19)/10,t=tron(n*w);
+     return {de:`Can chứa <b>${n} l</b> dầu, mỗi lít nặng <b>${fmt(w)} kg</b>, vỏ can nặng <b>${fmt(v)} kg</b>. <b>Cả can dầu</b> nặng bao nhiêu ki-lô-gam?`,dap:tron(t+v),dv:'kg',
+     giai:`Dầu: ${n} × ${fmt(w)} = ${fmt(t)} kg. Cả can: ${fmt(t)} + ${fmt(v)} = <b>${fmt(t+v)}</b> kg.`,bay:'Ước lượng: vài lít dầu chỉ nặng vài kg.'};}
+   if(k===1){const x=tron(r(12,98)/10),y=tron(r(11,99)/100);
+     return {de:`Tính: <b>${fmt(x)} + ${fmt(y)} × 10</b>`,dap:tron(x+y*10),dv:'',
+     giai:`Nhân trước: ${fmt(y)} × 10 = ${fmt(y*10)}; rồi ${fmt(x)} + ${fmt(y*10)} = <b>${fmt(x+y*10)}</b>.`,bay:'Nhân 10 dời dấu phẩy sang phải 1 hàng; nhân chia trước, cộng sau.'};}
+   const x=tron(r(12,95)/10);return {de:`Khi dời dấu phẩy của một số thập phân sang phải một hàng thì được số mới lớn hơn số cũ <b>${fmt(x*9)}</b>. Tìm số đó.`,dap:x,dv:'',
+     giai:`Số mới gấp 10 lần số cũ → hơn số cũ 9 lần số cũ. Số cũ = ${fmt(x*9)} : 9 = <b>${fmt(x)}</b>.`,bay:'Chia 9, không phải chia 10.'};}},
+ {id:'tg',ten:'Tam giác: đổi đơn vị + chia 2',gen(){
+   const k=r(0,1),a=r(12,36)/10,b=r(10,30),A=Math.round(a*10);
+   if(k===0)return {de:`Tam giác vuông có hai cạnh góc vuông dài <b>${fmt(a)} dm</b> và <b>${b} cm</b>. Diện tích là bao nhiêu xăng-ti-mét vuông?`,dap:A*b/2,dv:'cm²',
+     giai:`Đổi ${fmt(a)} dm = ${A} cm. Diện tích = ${A} × ${b} : 2 = <b>${fmt(A*b/2)}</b> cm².`,bay:'Hai bẫy: chưa đổi cùng đơn vị, và quên chia 2.'};
+   const d=r(2,9)*2/10+0.4,h=r(3,9)/10;return {de:`Tam giác có đáy <b>${fmt(d)} m</b>, chiều cao <b>${fmt(h*10)} dm</b>. Diện tích bằng bao nhiêu mét vuông?`,dap:tron(d*h/2),dv:'m²',
+     giai:`Đổi ${fmt(h*10)} dm = ${fmt(h)} m. Diện tích = ${fmt(d)} × ${fmt(h)} : 2 = <b>${fmt(d*h/2)}</b> m².`,bay:'Đổi dm → m chia 10; nhớ chia 2.'};}},
+ {id:'tron',ten:'Hình tròn: chu vi hay diện tích',gen(){
+   const R=r(2,9),hoiS=r(0,1),choD=r(0,1),d=2*R;
+   const cho=choD?`<b>đường kính ${d} cm</b>`:`<b>bán kính ${R} cm</b>`;
+   return hoiS?{de:`Hình tròn có ${cho}. Tính <b>diện tích</b> hình tròn.`,dap:tron(R*R*3.14),dv:'cm²',
+     giai:`${choD?`Bán kính = ${d} : 2 = ${R} cm. `:''}Diện tích = ${R} × ${R} × 3,14 = <b>${fmt(R*R*3.14)}</b> cm².`,bay:'Diện tích dùng BÁN KÍNH × bán kính × 3,14.'}
+    :{de:`Hình tròn có ${cho}. Tính <b>chu vi</b> hình tròn.`,dap:tron(d*3.14),dv:'cm',
+     giai:`Chu vi = d × 3,14 = ${d} × 3,14 = <b>${fmt(d*3.14)}</b> cm.`,bay:'Chu vi = đường kính × 3,14 (= r × 2 × 3,14).'};}},
+ {id:'docluot',ten:'Đọc kĩ câu hỏi (hơn bao nhiêu, thêm bao nhiêu)',gen(){
+   const k=r(0,2);
+   if(k===0){const N=pick([20,25,40,50]),p=pick([40,45,60,55,35]),nu=N*p/100;if(nu!==Math.round(nu))return this.gen();
+     const nam=N-nu,hon=Math.abs(nam-nu);return {de:`Lớp có <b>${N}</b> học sinh, số học sinh nữ chiếm <b>${p}%</b>. Hỏi số học sinh ${nam>=nu?'nam nhiều hơn nữ':'nữ nhiều hơn nam'} bao nhiêu bạn?`,dap:hon,dv:'bạn',
+     giai:`Nữ: ${N} : 100 × ${p} = ${nu}. Nam: ${N} − ${nu} = ${nam}. Hơn: <b>${hon}</b> bạn.`,bay:'Đề hỏi HƠN BAO NHIÊU, không hỏi số nam hay số nữ.'};}
+   if(k===1){const [n,d1,d2]=pick([[12,10,8],[6,10,4],[8,9,6],[10,6,4],[9,8,6],[15,8,6]]),can=n*d1/d2;
+     return {de:`Một đội <b>${n}</b> người làm xong một công việc trong <b>${d1} ngày</b>. Muốn xong trong <b>${d2} ngày</b> thì cần <b>thêm</b> bao nhiêu người? (sức làm như nhau)`,dap:can-n,dv:'người',
+     giai:`1 người làm hết ${n} × ${d1} = ${n*d1} ngày. Xong trong ${d2} ngày cần ${n*d1} : ${d2} = ${can} người. Thêm: ${can} − ${n} = <b>${can-n}</b> người.`,bay:'Đề hỏi THÊM bao nhiêu người.'};}
+   const v=r(12,40)*5000,p=pick([10,20,25]),lai=v*p/100;
+   return {de:`Một món hàng giá vốn <b>${fmt(v)} đồng</b>, bán lãi <b>${p}%</b> giá vốn. Hỏi <b>giá bán</b> là bao nhiêu đồng?`,dap:v+lai,dv:'đồng',
+     giai:`Lãi: ${fmt(v)} : 100 × ${p} = ${fmt(lai)}. Giá bán: ${fmt(v)} + ${fmt(lai)} = <b>${fmt(v+lai)}</b> đồng.`,bay:'Đề hỏi GIÁ BÁN, không hỏi tiền lãi.'};}},
+ {id:'nguoc',ten:'Bài hỏi ngược',gen(){
+   const k=r(0,2);
+   if(k===0){const a=r(4,16),h=r(3,12),S=a*h/2;return {de:`Tam giác có diện tích <b>${fmt(S)} cm²</b>, đáy <b>${a} cm</b>. Tính chiều cao.`,dap:h,dv:'cm',
+     giai:`Chiều cao = diện tích × 2 : đáy = ${fmt(S)} × 2 : ${a} = <b>${h}</b> cm.`,bay:'Nhớ NHÂN 2 trước khi chia.'};}
+   if(k===1){const a=r(8,20),b=r(3,a-2),h=r(4,12),S=(a+b)*h/2;return {de:`Hình thang có diện tích <b>${fmt(S)} cm²</b>, hai đáy dài <b>${a} cm</b> và <b>${b} cm</b>. Tính chiều cao.`,dap:h,dv:'cm',
+     giai:`Chiều cao = ${fmt(S)} × 2 : (${a} + ${b}) = <b>${h}</b> cm.`,bay:'Nhân 2, chia cho TỔNG hai đáy.'};}
+   const R=r(2,9);return {de:`Hình tròn có chu vi <b>${fmt(R*2*3.14)} cm</b>. Tính <b>bán kính</b>.`,dap:R,dv:'cm',
+     giai:`Đường kính = ${fmt(R*2*3.14)} : 3,14 = ${2*R} cm → bán kính = <b>${R}</b> cm.`,bay:'Chia 3,14 được ĐƯỜNG KÍNH; đề hỏi bán kính thì chia tiếp 2.'};}}
+];
+const _P=new URLSearchParams(location.search);
+const _q=_P.get('d');const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
+if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
+const YEU=(_P.get('yeu')||'').split(',');
+const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
+const SO=+(_P.get('so')||0),KT=SO?1:0;
+let hang=SO?(()=>{const a=[];while(a.length<SO)a.push(...DANG.map(d=>d.id).sort(()=>Math.random()-.5));return a.slice(0,SO)})():[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const TONG=hang.length,log=[];let bd=Date.now(),cur=null,daTL=false;
+const $=i=>document.getElementById(i);
+setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
+ const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=KT?`Bài ${SO} câu · câu ${Math.min(log.length+1,TONG)}/${TONG}`:`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+const KENH='lx-ifhx3';
+function bao(t){try{fetch('https://luyen-ket-qua.luongquang060804.workers.dev/'+KENH,{method:'POST',body:t,keepalive:true}).catch(()=>{})}catch(e){}}
+function luu(){try{localStorage.setItem('qt-luyen-archimedes',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
+function doc(s){s=String(s).trim().replace(/\s/g,'');if(!/^-?\d+([.,]\d+)?$/.test(s))return NaN;return parseFloat(s.replace(',','.'));}
+function moi(){
+ veBar();if(!hang.length){ketThuc();return;}
+ const id=hang.shift(),D=DANG.find(d=>d.id===id),q=D.gen();
+ cur={id,q};daTL=false;
+ $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${D.ten}</div><p class="de">${q.de}</p>
+ <form class="nhap" id="f"><input id="o" inputmode="decimal" autocomplete="off" placeholder="Đáp số" aria-label="Đáp số"><span class="dv">${q.dv}</span><button class="nut" style="margin:0">Nộp</button></form>
+ <p class="goi">Gõ số, dùng dấu phẩy cho phần thập phân (vd 5,08). Trước khi nộp: đề hỏi gì? đã đổi đơn vị chưa?</p><div id="sau"></div></div>`;
+ setTimeout(()=>{try{$('o').focus()}catch(e){}},50);
+}
+$('khung').addEventListener('submit',e=>{
+ e.preventDefault();if(daTL)return;
+ const g=doc($('o').value);if(isNaN(g)){$('o').style.borderColor='var(--bad)';return;}
+ daTL=true;const dung=Math.abs(g-cur.q.dap)<1e-6,s=st[cur.id];s.lan++;
+ $('o').disabled=true;$('cau').classList.add(dung?'dung':'sai');
+ if(KT){if(dung)s.chuoi++;else s.sai++;}
+ else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
+ else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
+ const de=cur.q.de.replace(/<[^>]+>/g,'');
+ log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de,chon:fmt(g),dung:fmt(cur.q.dap),ok:dung,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
+ luu();veBar();
+ bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.id} | ${de} | gõ ${fmt(g)} | đáp án ${fmt(cur.q.dap)}`);
+ $('sau').innerHTML=`<div class="giai">${dung?'Đúng. ':'Chưa đúng — em gõ '+fmt(g)+'. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung&&!KT?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
+ $('tiep').focus();
+});
+$('khung').addEventListener('click',e=>{if(e.target.closest('#tiep'))moi();});
+function ketThuc(){
+ const s=(Date.now()-bd)/1000|0,dg=log.filter(x=>x.ok).length;luu();
+ bao(`${document.title} | ${KT?'KIỂM TRA ':''}XONG | đúng ${dg}/${log.length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
+ const yeu=DANG.filter(d=>st[d.id].sai).map(d=>d.id),sai=log.filter(x=>!x.ok);
+ const link=location.pathname+(yeu.length?'?d='+yeu.join(',')+'&yeu='+yeu.join(','):'?yeu=all');
+ $('khung').innerHTML=`<div class="xong"><h2>${KT?`Em làm đúng ${dg}/${log.length} câu`:`Xong! Em đã vững cả ${DANG.length} dạng`}</h2><p>${s/60|0} phút ${s%60} giây</p>${DANG.map(d=>`<div>${d.ten}: ${st[d.id].sai?'sai '+st[d.id].sai:'đúng hết'}</div>`).join('')}
+ ${KT&&sai.length?'<h3>Các câu sai</h3>'+sai.map((x,i)=>`<div class="cau sai" style="margin:12px 0"><p class="de"><b>Câu sai ${i+1}.</b> ${x.deH}</p><div>Em gõ: ${x.chon} · Đáp án: <b>${x.dung}</b></div><div class="giai">${x.giai}<div class="bay">${x.bay}</div></div></div>`).join(''):''}
+ <a class="nut" style="display:inline-block;text-decoration:none" href="${KT&&yeu.length?link:location.pathname}">${KT&&yeu.length?'Luyện xoáy các dạng sai':'Luyện lại'}</a></div>`;
+}
+moi();
+}
+</script>
+</body>
+</html>
