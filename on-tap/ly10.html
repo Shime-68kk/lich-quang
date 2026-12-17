@@ -125,14 +125,16 @@ const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
 if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
 const YEU=(new URLSearchParams(location.search).get('yeu')||'').split(',');
 const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
-const KT=+(new URLSearchParams(location.search).get('kiemtra')||0);
-let hang=KT?[].concat(...Array(KT).fill(0).map(()=>DANG.map(d=>d.id))).sort(()=>Math.random()-.5):[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const _P=new URLSearchParams(location.search),SO=+(_P.get('so')||0);
+const KT=+(_P.get('kiemtra')||0)||(SO?1:0);
+let goiyCon=+(_P.get('goiy')||(SO?3:0));
+let hang=SO?(()=>{const a=[];while(a.length<SO){a.push(...DANG.map(d=>d.id).sort(()=>Math.random()-.5))}return a.slice(0,SO)})():KT?[].concat(...Array(KT).fill(0).map(()=>DANG.map(d=>d.id))).sort(()=>Math.random()-.5):[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
 const TONG=hang.length;
 const log=[];let bd=Date.now(),cur=null,daTL=false;
 const $=i=>document.getElementById(i);
 setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
 function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
- const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=KT?`Bài kiểm tra · câu ${Math.min(log.length+1,TONG)}/${TONG}`:`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+ const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=KT?`${SO?'Bài '+SO+' câu':'Bài kiểm tra'} · câu ${Math.min(log.length+1,TONG)}/${TONG}`:`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
 const KENH='lx-ifhx3';
 function bao(t){try{fetch('https://luyen-ket-qua.luongquang060804.workers.dev/'+KENH,{method:'POST',body:t,keepalive:true}).catch(()=>{})}catch(e){}}
 function luu(){try{localStorage.setItem('long-luyen-xoay',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
@@ -143,10 +145,11 @@ function moi(){
  for(let t=0;t<30&&!ok;t++){q=D.gen();const all=[q.dung,...q.sai];ok=new Set(all).size===4;}
  const opts=[q.dung,...q.sai.slice(0,3)].sort(()=>Math.random()-.5);
  cur={id,q,opts,d:opts.indexOf(q.dung)};daTL=false;
- $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${D.ten}</div><p class="de">${q.de}</p><div class="opts">${opts.map((o,j)=>`<button class="opt" data-j="${j}"><b>${CHU[j]}</b><span>${o}</span></button>`).join('')}</div><div id="sau"></div></div>`;
+ $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${D.ten}</div><p class="de">${q.de}</p>${goiyCon>0||(_P.get('goiy')||SO)?`<button class="opt" id="bgy" style="min-height:44px;margin:0 0 10px;font-size:.85rem" ${goiyCon>0?'':'disabled'}>💡 Gợi ý (còn ${goiyCon} lần)</button><div id="gy"></div>`:''}<div class="opts">${opts.map((o,j)=>`<button class="opt" data-j="${j}"><b>${CHU[j]}</b><span>${o}</span></button>`).join('')}</div><div id="sau"></div></div>`;
 }
 $('khung').addEventListener('click',e=>{
  if(e.target.closest('#tiep')){moi();return;}
+ if(e.target.closest('#bgy')){if(daTL||goiyCon<=0||cur.gy)return;goiyCon--;cur.gy=1;$('gy').innerHTML=`<div class="giai" style="margin:0 0 10px">💡 ${cur.q.goiy||'Đọc lại đề, gạch chân đại lượng đã cho và đơn vị. Đổi hết về đơn vị chuẩn (m, s, kg) rồi chọn công thức có đủ các đại lượng đó.'}</div>`;const b=$('bgy');b.textContent=`💡 Đã dùng gợi ý (còn ${goiyCon} lần)`;b.disabled=true;bao(`${document.title} | GỢI Ý | ${cur.id} | còn ${goiyCon}`);return;}
  const b=e.target.closest('.opt');if(!b||daTL)return;daTL=true;
  const j=+b.dataset.j,dung=j===cur.d,s=st[cur.id];s.lan++;
  document.querySelectorAll('.opt').forEach(x=>{const k=+x.dataset.j;if(k===cur.d)x.classList.add('ld');else if(k===j)x.classList.add('cs');});
@@ -154,9 +157,9 @@ $('khung').addEventListener('click',e=>{
  if(KT){if(dung)s.chuoi++;else s.sai++;}
  else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
  else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
- log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
+ log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de:cur.q.de.replace(/<[^>]+>/g,''),chon:cur.opts[j],dung:cur.q.dung,ok:dung,gy:!!cur.gy,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
  luu();veBar();
- bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.id} | ${log[log.length-1].de} | chọn ${cur.opts[j]} | đáp án ${cur.q.dung}`);
+ bao(`${document.title} | ${dung?'ĐÚNG':'SAI'}${cur.gy?' (có gợi ý)':''} | ${cur.id} | ${log[log.length-1].de} | chọn ${cur.opts[j]} | đáp án ${cur.q.dung}`);
  $('sau').innerHTML=`<div class="giai">${dung?'Đúng rồi! ':'Chưa đúng. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung&&!KT?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
 });
 function ketThuc(){
