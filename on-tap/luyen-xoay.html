@@ -37,7 +37,7 @@ h1{font-size:1.3rem;margin:.1em 0}
 <body>
 <div class="wrap">
   <h1>Luyện xoáy – Toán 5</h1>
-  <div class="top"><span id="tien">Đã vững 0/6 dạng</span><span>⏱ <span id="gio">00:00</span></span></div>
+  <div class="top"><span id="tien">Đang tải…</span><span>⏱ <span id="gio">00:00</span></span></div>
   <div class="bar" id="bar"></div>
   <div id="khung"></div>
 </div>
@@ -79,8 +79,22 @@ const DANG=[
    const n=r(3,9),w=r(5,9)/10,v=r(11,19)/10,t=tron(n*w);
    return {de:`Can chứa <b>${n} l</b> dầu, mỗi lít nặng <b>${fmt(w)} kg</b>, vỏ can nặng <b>${fmt(v)} kg</b>. <b>Cả can dầu</b> nặng:`,dung:fmt(tron(t+v))+' kg',sai:[fmt(t)+' kg',fmt(tron((t+v)*10))+' kg',fmt(tron(t+v/10))+' kg'],
    giai:`Dầu: ${n} × ${fmt(w)} = ${fmt(t)} kg. Cả can: ${fmt(t)} + ${fmt(v)} = <b>${fmt(tron(t+v))} kg</b>.`,bay:'Ước lượng: mấy lít dầu chỉ nặng vài kg, không thể ra mấy chục kg. Đọc kĩ “cả can” là cộng vỏ.'};}}
+, {id:'honso',ten:'Hỗn số → số thập phân',gen(){
+   const [n,m]=[[1,2],[1,4],[3,4],[1,5],[2,5],[3,5],[4,5],[1,8],[3,8],[9,20],[7,25]][r(0,10)],a=r(1,9);
+   const v=tron(a+n/m);
+   return {de:`Hỗn số <b>${a} ${n}/${m}</b> viết thành số thập phân là:`,dung:fmt(v),sai:[fmt(tron(a+n/10)),a+','+n+''+m,fmt(tron(a+n/m/10))],
+   giai:`${n}/${m} = ${n} : ${m} = ${fmt(tron(n/m))} nên ${a} ${n}/${m} = <b>${fmt(v)}</b>.`,bay:'Phải CHIA tử cho mẫu, không ghép tử và mẫu ra sau dấu phẩy.'};}},
+ {id:'tongti',ten:'Tổng – tỉ',gen(){
+   const [a,b]=[[1,2],[2,3],[3,4],[2,5],[3,5],[4,5],[1,3],[1,4]][r(0,7)],k=r(4,15),T=(a+b)*k,hoi2=r(0,1);
+   const dung=hoi2?b*k:a*k,khac=hoi2?a*k:b*k;
+   return {de:`Hai thùng có tất cả <b>${T} lít</b>. Thùng thứ nhất bằng <b>${a}/${b}</b> thùng thứ hai. Hỏi <b>thùng thứ ${hoi2?'hai':'nhất'}</b> có bao nhiêu lít?`,
+   dung:dung+' lít',sai:[khac+' lít',(dung+k)+' lít',T+' lít'],
+   giai:`Tổng số phần: ${a} + ${b} = ${a+b}. Một phần: ${T} : ${a+b} = ${k}. Thùng thứ ${hoi2?'hai':'nhất'}: ${k} × ${hoi2?b:a} = <b>${dung} lít</b>.`,bay:'Vẽ sơ đồ: thùng nhất ${a} phần, thùng hai ${b} phần. Đọc kĩ hỏi thùng NÀO.'.replace('${a}',a).replace('${b}',b)};}}
 ];
 const CHU='ABCD';
+const _q=new URLSearchParams(location.search).get('d');
+const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
+if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
 const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:1,vung:false,lan:0});
 let hang=[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
 const log=[];let bd=Date.now(),cur=null,daTL=false;
