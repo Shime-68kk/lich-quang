@@ -1,0 +1,3147 @@
+{
+ "cap_nhat": "2026-12-18T16:57+07:00",
+ "mui_gio": "Asia/Ho_Chi_Minh",
+ "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
+ "su_kien": [
+  {
+   "ngay": "2026-12-18",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-18",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-18",
+   "bat_dau": "20:30",
+   "ket_thuc": "22:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC — bù T3 15/12)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-19",
+   "bat_dau": "15:30",
+   "ket_thuc": "17:00",
+   "loai": "thi",
+   "nhan": "Thi: Lý thuyết mạch (phòng 703-A2)",
+   "tieu_de": "THI Lý thuyết mạch (phòng 703-A2)",
+   "dia_diem": "Phòng 703-A2, PTIT",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-19",
+   "bat_dau": "18:00",
+   "ket_thuc": "19:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (buổi thêm ôn thi 23/12)",
+   "dia_diem": "17 Tố Hữu",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-19",
+   "bat_dau": "20:00",
+   "ket_thuc": "22:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (bù T3 15/12)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-20",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-21",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-21",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-21",
+   "bat_dau": "18:40",
+   "ket_thuc": "19:10",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "Báo nghỉ buổi Trà Giang T4 23/12 trên LMS + nhắn Vận Hành Giáo Viên (anh thi Điện tử số 15:30)",
+   "dia_diem": "",
+   "ban": false
+  },
+  {
+   "ngay": "2026-12-21",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-22",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (bù 17/12)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-22",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-22",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-22",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-23",
+   "bat_dau": "15:30",
+   "ket_thuc": "17:00",
+   "loai": "thi",
+   "nhan": "Thi: Điện tử số (phòng 302-A2)",
+   "tieu_de": "THI Điện tử số (phòng 302-A2)",
+   "dia_diem": "Phòng 302-A2, PTIT",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-23",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-23",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-24",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB — bù T4 23/12)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-24",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-25",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-25",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-26",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-26",
+   "bat_dau": "17:30",
+   "ket_thuc": "19:00",
+   "loai": "thi",
+   "nhan": "Thi: Vật lý 2 (phòng 501-A3)",
+   "tieu_de": "THI Vật lý 2 (phòng 501-A3)",
+   "dia_diem": "Phòng 501-A3, PTIT",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-27",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-28",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:30",
+   "loai": "thi",
+   "nhan": "Thi: Tín hiệu và Hệ thống (phòng 403-A2)",
+   "tieu_de": "THI Tín hiệu và Hệ thống (phòng 403-A2)",
+   "dia_diem": "Phòng 403-A2, PTIT",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-28",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-28",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-28",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-29",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-29",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-29",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-30",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-30",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-30",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-31",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-01",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-01",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-02",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "Lương 1Study: xem bảng tạm tính tháng 12 trên LMS (lọc tháng 12)",
+   "dia_diem": "",
+   "ban": false
+  },
+  {
+   "ngay": "2027-01-02",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-03",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-04",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-04",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-04",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-05",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-05",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-05",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-06",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-06",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-06",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-07",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-08",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-08",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-09",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "Xoá khung 1Study T5 18:00–19:00 trên LMS (HK2 T5 học PTIT đến 18:50)",
+   "dia_diem": "",
+   "ban": false
+  },
+  {
+   "ngay": "2027-01-09",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-10",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-11",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-11",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-11",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-12",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-12",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-12",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-13",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-13",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-13",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-14",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-15",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "Lương 1Study: phiếu lương T12 (về 10–15/01) — so từng dòng, khiếu nại nếu lệch",
+   "dia_diem": "",
+   "ban": false
+  },
+  {
+   "ngay": "2027-01-15",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-15",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-16",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-17",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-18",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-18",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-18",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-18",
+   "bat_dau": "20:00",
+   "ket_thuc": "21:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "Lương 1Study: kiểm tra Techcombank đợt 1 (60% lương T12)",
+   "dia_diem": "",
+   "ban": false
+  },
+  {
+   "ngay": "2027-01-19",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-19",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-19",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-20",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-20",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-20",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-21",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-22",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-22",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-23",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-24",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-25",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-25",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-25",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-26",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-26",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-26",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-27",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-27",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-27",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-28",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-28",
+   "bat_dau": "20:00",
+   "ket_thuc": "21:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "Lương 1Study: kiểm tra Techcombank đợt 2 (40% lương T12)",
+   "dia_diem": "",
+   "ban": false
+  },
+  {
+   "ngay": "2027-01-29",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-29",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-30",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-31",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-01",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-01",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-01",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-02",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-02",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-02",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-03",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-03",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-03",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-04",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-05",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-05",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-06",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-07",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-08",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-08",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-08",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-09",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-09",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-09",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-10",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-10",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-10",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-11",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-12",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-12",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-13",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-14",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-15",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-15",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-15",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-16",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-16",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-16",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-17",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-17",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-17",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-18",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-19",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-19",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-20",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-21",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-22",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-22",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-22",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-23",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-23",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-23",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-24",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-24",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-24",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-25",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-26",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-26",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-27",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-28",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-01",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-01",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-01",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-02",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-02",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-02",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-03",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-03",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-03",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-04",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-05",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-05",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-06",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-07",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-08",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-08",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-08",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-09",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-09",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-09",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-10",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-10",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-10",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-11",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-12",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-12",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-13",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-14",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-15",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-15",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-15",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-16",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-16",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-16",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-17",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-17",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-17",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-18",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-19",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-19",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-20",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-21",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-22",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-22",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-22",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-23",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-23",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-23",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-24",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-24",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-24",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-25",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-26",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-26",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-27",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-28",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-29",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-29",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-29",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-30",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-30",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-30",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-31",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-31",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-31",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-01",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-02",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-02",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-03",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-04",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-05",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-05",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-05",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-06",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-06",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-06",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-07",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-07",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-07",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-08",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-09",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-09",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-10",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-11",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-12",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-12",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-12",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-13",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-13",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-13",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-14",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-14",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-14",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-15",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-16",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-16",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-17",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-18",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-19",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-19",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-19",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-20",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-20",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-20",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-21",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-21",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-21",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-22",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-23",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-23",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-24",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-25",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-26",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-26",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-26",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-27",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-27",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-27",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-28",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-28",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-28",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-29",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-30",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-30",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-01",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-02",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-03",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-03",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-03",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-04",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-04",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-04",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-05",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-05",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-05",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-06",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-07",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-07",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-08",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-09",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-10",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-10",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-10",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-11",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-11",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-11",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-12",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-12",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-12",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-13",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-14",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-14",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-15",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-16",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-17",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-17",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-17",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  }
+ ]
+}

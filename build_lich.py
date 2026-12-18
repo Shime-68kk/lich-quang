@@ -64,6 +64,17 @@ def parse_hhmm(s: str):
 
 
 def infer_duration_minutes(ev: dict) -> int:
+    st = parse_hhmm(ev.get("gio", ""))
+    kt = parse_hhmm(ev.get("ket_thuc", ""))
+    if st and kt:
+        d = (kt[0] * 60 + kt[1]) - (st[0] * 60 + st[1])
+        if d > 0:
+            return d
+    if st:
+        for m in re.finditer(r"(\d{1,2}):(\d{2})\s*[–-]\s*(\d{1,2}):(\d{2})", ev.get("ghi_chu", "")):
+            h1, m1, h2, m2 = map(int, m.groups())
+            if (h1, m1) == st and 0 < (h2 * 60 + m2) - (h1 * 60 + m1) <= 600:
+                return (h2 * 60 + m2) - (h1 * 60 + m1)
     loai = ev.get("loai", "")
     ten = ev.get("ten", "")
     ghi_chu = ev.get("ghi_chu", "")
@@ -135,6 +146,8 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
             cat = "thi"
         elif loai == "viec":
             cat = "viec"
+        elif loai in ("hoc", "hoc truong"):
+            cat = "hoc"
         else:
             continue
 
@@ -631,6 +644,37 @@ render("today");
 """
 
 
+NHAN = {"day": "Dạy học", "thi": "Thi", "hoc": "Đi học", "viec": "Việc"}
+
+
+def build_json(occurrences: list, now: datetime) -> dict:
+    """Dữ liệu lịch cho app khác đọc (vd. yeuLT/LPN). Mỗi việc một dòng, giờ VN, không gộp.
+    ban=False: chỉ là nhắc việc giấy tờ, không tính là bận."""
+    ds = []
+    for e in occurrences:
+        if e["cat"] == "day":
+            src = ((e.get("loc") or "") + " " + e["title"]).lower()
+            if re.search(r"online|zoom|1study|funix", src):
+                nhan = "Dạy học (online)"
+            elif e.get("loc"):
+                nhan = "Dạy học (offline)"
+            else:
+                nhan = "Dạy học"
+        elif e["cat"] in ("thi", "hoc"):
+            nhan = re.sub(r"^(THI|Thi|Học)\s*", "", e["title"]).strip()
+            nhan = f"{NHAN[e['cat']]}: {nhan}" if nhan else NHAN[e["cat"]]
+        else:
+            nhan = NHAN["viec"]
+        ds.append({
+            "ngay": e["date"], "bat_dau": e["start"], "ket_thuc": e["end"],
+            "loai": e["cat"], "nhan": nhan, "tieu_de": e["title"],
+            "dia_diem": e.get("loc", ""), "ban": e["cat"] != "viec",
+        })
+    return {"cap_nhat": now.isoformat(timespec="minutes"), "mui_gio": "Asia/Ho_Chi_Minh",
+            "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
+            "su_kien": ds}
+
+
 def main():
     with open(SOURCE_JSON, "r", encoding="utf-8") as f:
         raw = json.load(f)
@@ -638,7 +682,7 @@ def main():
 
     now = datetime.now(VN_TZ)
     today = now.date()
-    occurrences = expand_events(items, today, horizon_days=35)
+    occurrences = expand_events(items, today, horizon_days=150)
 
     html = build_html(occurrences, now)
     ics = build_ics(occurrences, now)
@@ -655,6 +699,8 @@ def main():
         f.write(html)
     with open(os.path.join(OUT_DIR, "lich.ics"), "w", encoding="utf-8", newline="") as f:
         f.write(ics)
+    with open(os.path.join(OUT_DIR, "lich.json"), "w", encoding="utf-8") as f:
+        json.dump(build_json(occurrences, now), f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT_DIR, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
