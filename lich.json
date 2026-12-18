@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-18T17:53+07:00",
+ "cap_nhat": "2026-12-18T22:10+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
  "su_kien": [
@@ -78,6 +78,17 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-20",
+   "bat_dau": "18:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (buổi thêm ôn thi 23/12)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "18:30–20:30 (2h, offline)",
    "ban": true
   },
   {
