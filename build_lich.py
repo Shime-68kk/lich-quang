@@ -668,7 +668,7 @@ def build_json(occurrences: list, now: datetime) -> dict:
         ds.append({
             "ngay": e["date"], "bat_dau": e["start"], "ket_thuc": e["end"],
             "loai": e["cat"], "nhan": nhan, "tieu_de": e["title"],
-            "dia_diem": e.get("loc", ""), "ban": e["cat"] != "viec",
+            "dia_diem": e.get("loc", ""), "ghi_chu": e.get("note", ""), "ban": e["cat"] != "viec",
         })
     return {"cap_nhat": now.isoformat(timespec="minutes"), "mui_gio": "Asia/Ho_Chi_Minh",
             "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
