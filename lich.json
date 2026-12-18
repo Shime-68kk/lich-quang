@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-18T16:57+07:00",
+ "cap_nhat": "2026-12-18T17:20+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
  "su_kien": [
@@ -595,6 +595,36 @@
   },
   {
    "ngay": "2027-01-12",
+   "bat_dau": "07:00",
+   "ket_thuc": "09:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-12",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-12",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-12",
    "bat_dau": "16:00",
    "ket_thuc": "18:00",
    "loai": "day",
@@ -655,6 +685,26 @@
   },
   {
    "ngay": "2027-01-14",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Tư tưởng Hồ Chí Minh (BAS1122)",
+   "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-14",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Pháp luật và SHTT (302-A3)",
+   "tieu_de": "Học Pháp luật và SHTT (302-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-14",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -691,6 +741,16 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-16",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -755,6 +815,36 @@
   },
   {
    "ngay": "2027-01-19",
+   "bat_dau": "07:00",
+   "ket_thuc": "09:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-19",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-19",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-19",
    "bat_dau": "16:00",
    "ket_thuc": "18:00",
    "loai": "day",
@@ -815,6 +905,26 @@
   },
   {
    "ngay": "2027-01-21",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Tư tưởng Hồ Chí Minh (BAS1122)",
+   "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-21",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Pháp luật và SHTT (302-A3)",
+   "tieu_de": "Học Pháp luật và SHTT (302-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-21",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -841,6 +951,16 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-23",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -891,6 +1011,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-26",
+   "bat_dau": "07:00",
+   "ket_thuc": "09:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-26",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-26",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -955,6 +1105,26 @@
   },
   {
    "ngay": "2027-01-28",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Tư tưởng Hồ Chí Minh (BAS1122)",
+   "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-28",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Pháp luật và SHTT (302-A3)",
+   "tieu_de": "Học Pháp luật và SHTT (302-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-28",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -991,6 +1161,16 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-01-30",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -1465,6 +1645,36 @@
   },
   {
    "ngay": "2027-02-23",
+   "bat_dau": "07:00",
+   "ket_thuc": "09:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-23",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-23",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-23",
    "bat_dau": "16:00",
    "ket_thuc": "18:00",
    "loai": "day",
@@ -1525,6 +1735,26 @@
   },
   {
    "ngay": "2027-02-25",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Tư tưởng Hồ Chí Minh (BAS1122)",
+   "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-25",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Pháp luật và SHTT (302-A3)",
+   "tieu_de": "Học Pháp luật và SHTT (302-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-25",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -1551,6 +1781,16 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-02-27",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -1601,6 +1841,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-02",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-02",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-02",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -1665,6 +1935,26 @@
   },
   {
    "ngay": "2027-03-04",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Tư tưởng Hồ Chí Minh (BAS1122)",
+   "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-04",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Pháp luật và SHTT (302-A3)",
+   "tieu_de": "Học Pháp luật và SHTT (302-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-04",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -1695,12 +1985,32 @@
   },
   {
    "ngay": "2027-03-06",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-06",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-07",
+   "bat_dau": "07:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (online TRANS)",
+   "tieu_de": "Học Kiến trúc máy tính (online TRANS)",
+   "dia_diem": "Online",
    "ban": true
   },
   {
@@ -1745,6 +2055,36 @@
   },
   {
    "ngay": "2027-03-09",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-09",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-09",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-09",
    "bat_dau": "16:00",
    "ket_thuc": "18:00",
    "loai": "day",
@@ -1771,6 +2111,16 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-10",
+   "bat_dau": "12:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: LAB Kỹ thuật siêu cao tần (LAB 4G-A2)",
+   "tieu_de": "Học LAB Kỹ thuật siêu cao tần (LAB 4G-A2)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -1805,6 +2155,26 @@
   },
   {
    "ngay": "2027-03-11",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Tư tưởng Hồ Chí Minh (BAS1122)",
+   "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-11",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Pháp luật và SHTT (302-A3)",
+   "tieu_de": "Học Pháp luật và SHTT (302-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-11",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -1835,12 +2205,32 @@
   },
   {
    "ngay": "2027-03-13",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-13",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-14",
+   "bat_dau": "07:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (online TRANS)",
+   "tieu_de": "Học Kiến trúc máy tính (online TRANS)",
+   "dia_diem": "Online",
    "ban": true
   },
   {
@@ -1881,6 +2271,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-16",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-16",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-16",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -1945,6 +2365,26 @@
   },
   {
    "ngay": "2027-03-18",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Tư tưởng Hồ Chí Minh (BAS1122)",
+   "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-18",
+   "bat_dau": "16:00",
+   "ket_thuc": "17:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Pháp luật và SHTT (302-A3)",
+   "tieu_de": "Học Pháp luật và SHTT (302-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-18",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -1971,6 +2411,16 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-20",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2021,6 +2471,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-23",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kiến trúc máy tính (206-A3)",
+   "tieu_de": "Học Kiến trúc máy tính (206-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-23",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-23",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2115,6 +2595,16 @@
   },
   {
    "ngay": "2027-03-27",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-27",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
@@ -2165,6 +2655,26 @@
   },
   {
    "ngay": "2027-03-30",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-30",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-30",
    "bat_dau": "16:00",
    "ket_thuc": "18:00",
    "loai": "day",
@@ -2191,6 +2701,16 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-03-31",
+   "bat_dau": "12:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: LAB Kỹ thuật siêu cao tần (LAB 4G-A2)",
+   "tieu_de": "Học LAB Kỹ thuật siêu cao tần (LAB 4G-A2)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2255,12 +2775,32 @@
   },
   {
    "ngay": "2027-04-03",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-03",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-03",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (online TRANS)",
+   "tieu_de": "Học Lý thuyết truyền tin (online TRANS)",
+   "dia_diem": "Online",
    "ban": true
   },
   {
@@ -2301,6 +2841,26 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-06",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-06",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2395,12 +2955,32 @@
   },
   {
    "ngay": "2027-04-10",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-10",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-10",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (online TRANS)",
+   "tieu_de": "Học Lý thuyết truyền tin (online TRANS)",
+   "dia_diem": "Online",
    "ban": true
   },
   {
@@ -2441,6 +3021,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-13",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ năng làm việc nhóm (102-A2)",
+   "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-13",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-13",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2535,12 +3145,32 @@
   },
   {
    "ngay": "2027-04-17",
+   "bat_dau": "09:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-17",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-17",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (online TRANS)",
+   "tieu_de": "Học Lý thuyết truyền tin (online TRANS)",
+   "dia_diem": "Online",
    "ban": true
   },
   {
@@ -2581,6 +3211,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-20",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ năng làm việc nhóm (102-A2)",
+   "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-20",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-20",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2675,6 +3335,16 @@
   },
   {
    "ngay": "2027-04-24",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-24",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
@@ -2721,6 +3391,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-27",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ năng làm việc nhóm (102-A2)",
+   "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-27",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-04-27",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2815,6 +3515,16 @@
   },
   {
    "ngay": "2027-05-01",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-01",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
@@ -2861,6 +3571,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-04",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ năng làm việc nhóm (102-A2)",
+   "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-04",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-04",
+   "bat_dau": "13:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -2955,6 +3695,16 @@
   },
   {
    "ngay": "2027-05-08",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-08",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
@@ -3001,6 +3751,36 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-11",
+   "bat_dau": "07:00",
+   "ket_thuc": "08:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ năng làm việc nhóm (102-A2)",
+   "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-11",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-11",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật vi xử lý (311-A3)",
+   "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
+   "dia_diem": "PTIT Hà Đông",
    "ban": true
   },
   {
@@ -3095,6 +3875,16 @@
   },
   {
    "ngay": "2027-05-15",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-15",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
@@ -3141,6 +3931,426 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-18",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-18",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-18",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-18",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-19",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-19",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-19",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-20",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-21",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-21",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-22",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Lý thuyết truyền tin (603-A2)",
+   "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-22",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-23",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-24",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-24",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-24",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-25",
+   "bat_dau": "10:00",
+   "ket_thuc": "11:50",
+   "loai": "hoc",
+   "nhan": "Đi học: Kỹ thuật siêu cao tần (201-A2)",
+   "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
+   "dia_diem": "PTIT Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-25",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-25",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-25",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-26",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-26",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-26",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-27",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-28",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-28",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-29",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-30",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-31",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-31",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-05-31",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-01",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-01",
+   "bat_dau": "19:00",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-01",
+   "bat_dau": "20:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-02",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-02",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-02",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Vy (em của Long)",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-03",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-04",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-04",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-05",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-06",
+   "bat_dau": "09:00",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "dia_diem": "Online (Zoom)",
    "ban": true
   }
  ]

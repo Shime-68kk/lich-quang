@@ -185,7 +185,7 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
             if d < today:
                 continue
             # Keep all future exams regardless of horizon; other events within 60 days
-            if cat != "thi" and d > today + timedelta(days=60):
+            if cat not in ("thi", "hoc") and d > today + timedelta(days=60):
                 continue
             occurrences.append({
                 "date": ngay,
@@ -682,7 +682,7 @@ def main():
 
     now = datetime.now(VN_TZ)
     today = now.date()
-    occurrences = expand_events(items, today, horizon_days=150)
+    occurrences = expand_events(items, today, horizon_days=170)
 
     html = build_html(occurrences, now)
     ics = build_ics(occurrences, now)
