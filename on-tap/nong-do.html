@@ -32,6 +32,8 @@ h1{font-size:1.3rem;margin:.1em 0}
 .xong div{padding:4px 0;border-top:1px solid var(--line)}
 .goi{font-size:.85rem;color:var(--muted);margin:.4em 0 0}
 @media(prefers-color-scheme:dark){.nut{color:#0d1530}}
+.tn{display:grid;gap:10px}.pa{font:inherit;text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;min-height:54px}
+.pa:hover:not(:disabled){border-color:var(--pick);background:var(--pick-bg)}.pa-dung{border-color:var(--ok)!important;background:var(--ok-bg)!important}.pa-sai{border-color:var(--bad)!important;background:var(--bad-bg)!important}
 </style>
 </head>
 <body>
@@ -57,44 +59,53 @@ const DANG=[
  {id:'chattan',ten:'Tính chất tan / nước trong dung dịch',gen(){return thu(()=>{
    const [t,dd]=pick(TAN),D=pick([200,250,300,400,450,500,600,800]),p=pick([4,5,8,10,12,15,20,25]),hoiNuoc=r(0,1),x=hoiNuoc?D*(100-p)/100:D*p/100;
    if(!ok(x))return;return {de:`Một bình chứa <b>${D} g</b> ${dd} có <b>${p}% ${t}</b>. Tính khối lượng <b>${hoiNuoc?'nước':t}</b> trong bình.`,dap:x,dv:'g',
+   nham:[hoiNuoc?D*p/100:D*(100-p)/100,D,D*p/10,D-p],
    giai:hoiNuoc?`Nước chiếm 100% − ${p}% = ${100-p}% → ${D} × ${100-p} : 100 = <b>${fmt(x)}</b> g.`:`${t[0].toUpperCase()+t.slice(1)} = ${D} × ${p} : 100 = <b>${fmt(x)}</b> g.`,
    bay:hoiNuoc?`Đề hỏi NƯỚC, không phải ${t}: lấy ${100-p}% chứ không phải ${p}%.`:`Đề hỏi ${t}, không hỏi nước.`}})}},
  {id:'pha',ten:'Pha chất tan với bao nhiêu nước',gen(){return thu(()=>{
    const [t,dd]=pick(TAN),a=r(2,12),p=pick([4,5,8,10,12,16,20,25,40]),D=a*100/p;if(!ok(D))return;
    return {de:`Phải pha <b>${a} kg ${t}</b> với bao nhiêu ki-lô-gam nước để được ${dd} chứa <b>${p}% ${t}</b>?`,dap:D-a,dv:'kg',
+   nham:[D,D+a,a*p,a*100/(100-p)],
    giai:`Dung dịch = ${a} : ${p}% = ${a} × 100 : ${p} = ${fmt(D)} kg → nước = ${fmt(D)} − ${a} = <b>${fmt(D-a)}</b> kg.`,bay:`Hay quên trừ ${a} kg ${t} → trả lời ${fmt(D)} là SAI.`}})}},
  {id:'tile',ten:'Thêm chất tan → tỉ lệ % mới',gen(){return thu(()=>{
    const [t,dd]=pick(TAN),D=pick([200,300,400,450,500,600,700,800,900]),p=pick([5,8,10,12,15,20]),b=pick([25,40,50,60,75,100,120,150,200]),c=D*p/100,m=(c+b)*100/(D+b);
    if(!ok(c)||!ok(m))return;return {de:`Đổ thêm <b>${b} g ${t}</b> vào bình chứa <b>${D} g</b> ${dd} loại <b>${p}% ${t}</b>. Bình mới chứa bao nhiêu phần trăm ${t}?`,dap:m,dv:'%',
+   nham:[(c+b)*100/D,p+b,c+b,b*100/(D+b)],
    giai:`${t[0].toUpperCase()+t.slice(1)} lúc đầu = ${D} × ${p}% = ${fmt(c)} g → lúc sau ${fmt(c)} + ${b} = ${fmt(c+b)} g; dung dịch ${D} + ${b} = ${D+b} g → ${fmt(c+b)} : ${D+b} × 100 = <b>${fmt(m)}%</b>.`,bay:`Phải cộng ${b} g vào CẢ ${t} lẫn dung dịch.`}})}},
  {id:'themnuoc',ten:'Thêm nước để loãng hơn',gen(){return thu(()=>{
    const [t,dd]=pick(TAN),D=pick([200,300,400,450,500,600,800]),p=pick([10,12,15,20,24,25,30]),q=pick([4,5,6,8,10,12,15]);if(q>=p)return;
    const c=D*p/100,N=c*100/q;if(!ok(c)||!ok(N))return;
    return {de:`Bình đựng <b>${D} g</b> ${dd} chứa <b>${p}% ${t}</b>. Cần đổ thêm bao nhiêu gam nước lọc để ${dd} chỉ còn <b>${q}% ${t}</b>?`,dap:N-D,dv:'g',
+   nham:[N,D*(p-q)/100,c,N-c],
    giai:`Thêm nước thì <b>${t} không đổi</b> = ${D} × ${p}% = ${fmt(c)} g. Dung dịch mới = ${fmt(c)} : ${q}% = ${fmt(N)} g → thêm ${fmt(N)} − ${D} = <b>${fmt(N-D)}</b> g.`,bay:`Đáp số là lượng nước THÊM, không phải ${fmt(N)} g.`}})}},
  {id:'themtan',ten:'Thêm chất tan để đặc hơn',gen(){return thu(()=>{
    const [t,dd]=pick(TAN),D=pick([200,300,400,450,500,600,800,900]),p=pick([4,5,10,12,15,20]),q=pick([10,20,25,28,40]);if(q<=p)return;
    const n=D*(100-p)/100,N=n*100/(100-q);if(!ok(n)||!ok(N))return;
    return {de:`Bình đựng <b>${D} g</b> ${dd} chứa <b>${p}% ${t}</b>. Cần cho thêm bao nhiêu gam ${t} để được ${dd} chứa <b>${q}% ${t}</b>?`,dap:N-D,dv:'g',
+   nham:[N,D*(q-p)/100,n,D*q/100-D*p/100+D*p/100],
    giai:`Thêm ${t} thì <b>nước không đổi</b> = ${D} × ${100-p}% = ${fmt(n)} g. Lúc sau nước chiếm ${100-q}% → dung dịch = ${fmt(n)} : ${100-q}% = ${fmt(N)} g → thêm <b>${fmt(N-D)}</b> g.`,bay:`Không lấy ${D} × (${q}% − ${p}%) – cách đó SAI vì dung dịch cũng tăng lên.`}})}},
  {id:'thuan',ten:'Thuần hạt trong hạt tươi / khô',gen(){return thu(()=>{
    const [tu,kh,th]=pick(HAT),kho=r(0,1),T=pick([200,300,340,400,500,600,624,800,900,1000]),a=kho?pick([5,10,12,15,20,25]):pick([15,19,20,24,30,40,48,60,80]),x=T*(100-a)/100;
    if(!ok(x*10))return;return {de:`Lượng nước trong ${kho?kh:tu} chiếm <b>${a}%</b>. Trong <b>${T} kg</b> ${kho?kh:tu} có bao nhiêu ki-lô-gam ${th}?`,dap:x,dv:'kg',
+   nham:[T*a/100,T,T-a,T*(100-a)/10],
    giai:`${th[0].toUpperCase()+th.slice(1)} chiếm 100% − ${a}% = ${100-a}% → ${T} × ${100-a}% = <b>${fmt(x)}</b> kg.`,bay:`${a}% là NƯỚC; ${th} là phần còn lại.`}})}},
  {id:'tuoikho',ten:'Phơi hạt tươi → được bao nhiêu hạt khô',gen(){return thu(()=>{
    const [tu,kh,th]=pick(HAT),T=pick([100,150,200,300,400,500,600,900,1000]),a=pick([19,20,24,40,60,75,80]),b=pick([10,20,25,40,60]);if(b>=a)return;
    const t=T*(100-a)/100,K=t*100/(100-b);if(!ok(t*10)||!ok(K))return;
    return {de:`Nước trong ${tu} chiếm <b>${a}%</b>, trong ${kh} chiếm <b>${b}%</b>. Phơi <b>${T} kg</b> ${tu} thì được bao nhiêu ki-lô-gam ${kh}?`,dap:K,dv:'kg',
+   nham:[T-T*(a-b)/100,t,T*(100-b)/100,T*b/100],
    giai:`Phơi khô thì <b>${th} không đổi</b> = ${T} × ${100-a}% = ${fmt(t)} kg. Trong ${kh}, ${th} chiếm ${100-b}% → ${fmt(t)} : ${100-b}% = <b>${fmt(K)}</b> kg.`,bay:`Không lấy ${T} × (${a}% − ${b}%). Luôn đi qua ${th}.`}})}},
  {id:'khotuoi',ten:'Muốn có hạt khô → cần bao nhiêu hạt tươi',gen(){return thu(()=>{
    const [tu,kh,th]=pick(HAT),K=pick([90,120,180,240,340,360,450,540,624,720,810]),a=pick([15,19,20,24,40,48,60]),b=pick([4,10,20,25]);if(b>=a)return;
    const t=K*(100-b)/100,T=t*100/(100-a);if(!ok(t*10)||!ok(T))return;
    return {de:`Nước trong ${tu} chiếm <b>${a}%</b>, trong ${kh} chiếm <b>${b}%</b>. Muốn có <b>${K} kg</b> ${kh} thì cần phơi bao nhiêu ki-lô-gam ${tu}?`,dap:T,dv:'kg',
+   nham:[t,K+K*(a-b)/100,K*(100-a)/100,K*100/(100-a)],
    giai:`${th[0].toUpperCase()+th.slice(1)} = ${K} × ${100-b}% = ${fmt(t)} kg (không đổi). Trong ${tu} ${th} chiếm ${100-a}% → ${fmt(t)} : ${100-a}% = <b>${fmt(T)}</b> kg.`,bay:`Bài hỏi ngược: bắt đầu từ ${kh}, chia cho % ${th} của ${tu}.`}})}},
  {id:'bayhoi',ten:'Lượng nước bay hơi (có đổi tấn)',gen(){return thu(()=>{
    const [tu,kh,th]=pick(HAT),tan=r(0,1),T=tan?pick([1000,1200,1500,2000,2500]):pick([100,150,200,300,500]),a=pick([20,24,40,60,75,80]),b=pick([4,10,20,25,40,60]);if(b>=a)return;
    const t=T*(100-a)/100,K=t*100/(100-b);if(!ok(t)||!ok(K))return;
    return {de:`Nước trong ${tu} chiếm <b>${a}%</b>, trong ${kh} chiếm <b>${b}%</b>. Người ta phơi <b>${tan?fmt(T/1000)+' tấn':T+' kg'}</b> ${tu}. Hỏi đã có bao nhiêu <b>ki-lô-gam nước bay hơi</b>?`,dap:T-K,dv:'kg',
+   nham:[K,T*(a-b)/100,t,T-t],
    giai:`${tan?`Đổi ${fmt(T/1000)} tấn = ${T} kg. `:''}${th[0].toUpperCase()+th.slice(1)} = ${T} × ${100-a}% = ${fmt(t)} kg; ${kh} = ${fmt(t)} : ${100-b}% = ${fmt(K)} kg → nước bay hơi = ${T} − ${fmt(K)} = <b>${fmt(T-K)}</b> kg.`,bay:`${tan?'Quên đổi tấn ra kg. ':''}Đề hỏi nước BAY HƠI = tươi − khô, không phải khối lượng ${kh}.`}})}}
 ];
 const _P=new URLSearchParams(location.search);
@@ -102,6 +113,7 @@ const _q=_P.get('d');const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x
 if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
 const YEU=(_P.get('yeu')||'').split(',');
 const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
+const KIEU=_P.get('kieu')||'tron';
 const SO=+(_P.get('so')||0),KT=SO?1:0;
 let hang=SO?(()=>{const a=[];while(a.length<SO)a.push(...DANG.map(d=>d.id).sort(()=>Math.random()-.5));return a.slice(0,SO)})():[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
 const TONG=hang.length,log=[];let bd=Date.now(),cur=null,daTL=false;
@@ -116,28 +128,33 @@ function doc(s){s=String(s).trim().replace(/\s/g,'');if(!/^-?\d+([.,]\d+)?$/.tes
 function moi(){
  veBar();if(!hang.length){ketThuc();return;}
  const id=hang.shift(),D=DANG.find(d=>d.id===id),q=D.gen();
- cur={id,q};daTL=false;
- $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${D.ten}</div><p class="de">${q.de}</p>
- <form class="nhap" id="f"><input id="o" inputmode="decimal" autocomplete="off" placeholder="Đáp số" aria-label="Đáp số"><span class="dv">${q.dv}</span><button class="nut" style="margin:0">Nộp</button></form>
+ let tn=KIEU==='tn'||(KIEU==='tron'&&Math.random()<.5),ph=null;
+ if(tn){const set=new Set([fmt(q.dap)]),ds=[q.dap];for(const x of [...(q.nham||[]),q.dap*2,q.dap/2,q.dap+10,q.dap*1.5]){if(ds.length>=4)break;if(!(x>0)||!isFinite(x)||Math.abs(x*10-Math.round(x*10))>1e-9)continue;const y=tron(Math.round(x*100)/100);if(set.has(fmt(y)))continue;set.add(fmt(y));ds.push(y)}
+  if(ds.length<4)tn=false;else ph=ds.sort(()=>Math.random()-.5);}
+ cur={id,q,tn,ph};daTL=false;
+ $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${tn?'Trắc nghiệm':'Tự luận – gõ đáp số'} · ${D.ten}</div><p class="de">${q.de}</p>
+ ${tn?`<div class="tn">${ph.map((x,i)=>`<button type="button" class="pa" data-v="${x}">${'ABCD'[i]}. ${fmt(x)} ${q.dv}</button>`).join('')}</div>`:`<form class="nhap" id="f"><input id="o" inputmode="decimal" autocomplete="off" placeholder="Đáp số" aria-label="Đáp số"><span class="dv">${q.dv}</span><button class="nut" style="margin:0">Nộp</button></form>`}
  <p class="goi">Gõ số, dùng dấu phẩy cho phần thập phân (vd 5,08). Trước khi tính: <b>cái gì không đổi?</b> Đề hỏi gì?</p><div id="sau"></div></div>`;
  setTimeout(()=>{try{$('o').focus()}catch(e){}},50);
 }
 $('khung').addEventListener('submit',e=>{
  e.preventDefault();if(daTL)return;
  const g=doc($('o').value);if(isNaN(g)){$('o').style.borderColor='var(--bad)';return;}
+ $('o').disabled=true;cham(g);});
+function cham(g){
  daTL=true;const dung=Math.abs(g-cur.q.dap)<1e-6,s=st[cur.id];s.lan++;
- $('o').disabled=true;$('cau').classList.add(dung?'dung':'sai');
+ $('cau').classList.add(dung?'dung':'sai');
  if(KT){if(dung)s.chuoi++;else s.sai++;}
  else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
  else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
  const de=cur.q.de.replace(/<[^>]+>/g,'');
  log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de,chon:fmt(g),dung:fmt(cur.q.dap),ok:dung,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
  luu();veBar();
- bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.id} | ${de} | gõ ${fmt(g)} | đáp án ${fmt(cur.q.dap)}`);
- $('sau').innerHTML=`<div class="giai">${dung?'Đúng. ':'Chưa đúng — em gõ '+fmt(g)+'. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung&&!KT?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
+ bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.tn?'TN':'TL'} | ${cur.id} | ${de} | gõ ${fmt(g)} | đáp án ${fmt(cur.q.dap)}`);
+ $('sau').innerHTML=`<div class="giai">${dung?'Đúng. ':'Chưa đúng — em '+(cur.tn?'chọn ':'gõ ')+fmt(g)+'. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung&&!KT?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
  $('tiep').focus();
-});
-$('khung').addEventListener('click',e=>{if(e.target.closest('#tiep'))moi();});
+}
+$('khung').addEventListener('click',e=>{if(e.target.closest('#tiep'))return moi();const b=e.target.closest('.pa');if(b&&!daTL){document.querySelectorAll('.pa').forEach(x=>{x.disabled=true;if(Math.abs(+x.dataset.v-cur.q.dap)<1e-6)x.classList.add('pa-dung')});if(Math.abs(+b.dataset.v-cur.q.dap)>=1e-6)b.classList.add('pa-sai');cham(+b.dataset.v);}});
 function ketThuc(){
  const s=(Date.now()-bd)/1000|0,dg=log.filter(x=>x.ok).length;luu();
  bao(`${document.title} | ${KT?'KIỂM TRA ':''}XONG | đúng ${dg}/${log.length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
