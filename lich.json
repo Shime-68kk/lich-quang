@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-20T19:13+07:00",
+ "cap_nhat": "2026-12-20T19:15+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
  "su_kien": [
@@ -22,7 +22,7 @@
    "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Quốc Trung (buổi thêm ôn thi 23/12)",
    "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "18:30–20:30 (2h, offline)",
+   "ghi_chu": "20:00–22:00 (2h, offline)",
    "ban": true
   },
   {
