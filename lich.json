@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-21T12:46+07:00",
+ "cap_nhat": "2026-12-21T15:06+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
  "su_kien": [
@@ -12,17 +12,6 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
-  },
-  {
-   "ngay": "2026-12-21",
-   "bat_dau": "17:30",
-   "ket_thuc": "18:30",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
-   "dia_diem": "Online (1Study)",
-   "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
    "ban": true
   },
   {
