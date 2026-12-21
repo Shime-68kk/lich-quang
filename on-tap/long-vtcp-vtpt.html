@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện xoáy VTCP &amp; VTPT – Toán 10</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#566074;--line:#d6dbe6;--pick:#2f5bd3;--pick-bg:#e8eefc;--ok:#1d8a4a;--ok-bg:#e3f5ea;--bad:#c62828;--bad-bg:#fdecec}
+@media(prefers-color-scheme:dark){:root{--bg:#14171f;--card:#1e2230;--ink:#eef1f7;--muted:#aab3c5;--line:#38405a;--pick:#7ea2ff;--pick-bg:#25304f;--ok:#5fd08d;--ok-bg:#173826;--bad:#ff7b7b;--bad-bg:#3d1c1c}}
+*{box-sizing:border-box}html{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px 16px 60px}
+h1{font-size:1.3rem;margin:.1em 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted)}
+#gio{font-weight:800;color:var(--pick)}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.sk{font-size:.75rem;padding:4px 9px;border-radius:20px;border:2px solid var(--line);color:var(--muted)}
+.sk.vung{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
+.sk.dang{border-color:var(--bad);color:var(--bad);background:var(--bad-bg)}
+.cau{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px}
+.cau.dung{border-color:var(--ok)}.cau.sai{border-color:var(--bad)}
+.de{margin:0 0 .8em}.tag{font-size:.75rem;color:var(--muted)}
+.nhap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nhap input{font:inherit;font-size:1.1rem;width:11em;max-width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.nhap input:focus{outline:none;border-color:var(--pick)}
+.dv{font-weight:700}
+.giai{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg);border-left:5px solid var(--ok)}
+.cau.sai .giai{border-left-color:var(--bad)}
+.bay{color:var(--muted);font-size:.9em}
+.nut{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 22px;min-height:54px;cursor:pointer;background:var(--pick);color:#fff;margin-top:12px}
+.xong{background:var(--card);border:2px solid var(--ok);border-radius:14px;padding:16px}
+.xong div{padding:4px 0;border-top:1px solid var(--line)}
+.goi{font-size:.85rem;color:var(--muted);margin:.4em 0 0}
+@media(prefers-color-scheme:dark){.nut{color:#0d1530}}
+.tn{display:grid;gap:10px}.pa{font:inherit;text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;min-height:54px}
+.pa:hover:not(:disabled){border-color:var(--pick);background:var(--pick-bg)}.pa-dung{border-color:var(--ok)!important;background:var(--ok-bg)!important}.pa-sai{border-color:var(--bad)!important;background:var(--bad-bg)!important}
+.he{display:inline-block;border-left:3px solid var(--ink);padding-left:8px;margin:4px 0;vertical-align:middle;line-height:1.45}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Luyện xoáy VTCP &amp; VTPT – Toán 10</h1>
+  <div class="top"><span id="tien">Đang tải…</span><span>⏱ <span id="gio">00:00</span></span></div>
+  <div class="bar" id="bar"></div>
+  <div id="khung"></div>
+</div>
+<script>
+{
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const tron=x=>{const y=Math.round(x*1e6)/1e6;return Object.is(y,-0)?0:y;};
+const fmt=x=>{const y=tron(x);const neg=y<0;const t=Math.abs(y).toString().split('.');return (neg?'−':'')+t[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(t[1]?','+t[1]:'');};
+const pick=a=>a[r(0,a.length-1)];
+const ok1=x=>Math.abs(x*10-Math.round(x*10))<1e-9;
+const thu=f=>{for(let i=0;i<3000;i++){const q=f();if(q)return q}};
+const nz=(a,b)=>{let x=0;while(!x)x=r(a,b);return x;};
+const sgn=n=>n<0?'−'+Math.abs(n):String(n);
+const term=(k,v,first)=>{
+  if(k===0)return '';
+  const ak=Math.abs(k),s=k<0?(first?'−':' − '):(first?'':' + ');
+  return s+(ak===1?v:ak+v);
+};
+const pt=(a,b,c)=>{
+  let s='';
+  if(a)s+=term(a,'x',!s);
+  if(b)s+=term(b,'y',!s);
+  if(c)s+=(c<0?(s?' − ':'−'):(s?' + ':''))+Math.abs(c);
+  return (s||'0')+' = 0';
+};
+const ptts=(x0,u1,y0,u2)=>{
+  const fx=(x0===0?(u1===0?'0':term(u1,'t',true)):sgn(x0)+term(u1,'t',false));
+  const fy=(y0===0?(u2===0?'0':term(u2,'t',true)):sgn(y0)+term(u2,'t',false));
+  return `<span class="he">x = ${fx}<br>y = ${fy}</span>`;
+};
+const vec=(a,b)=>`(${sgn(a)}; ${sgn(b)})`;
+const cp=(v1,v2)=>v1[0]*v2[1]===v1[1]*v2[0];
+const paVec=(dung,sais)=>{
+  // đảm bảo 3 đáp án sai KHÔNG cùng phương với đáp án đúng và khác nhau đôi một
+  const ds=[vec(...dung)],seen=new Set(ds);
+  for(const v of sais){
+    if(ds.length>=4)break;
+    if(v[0]===0&&v[1]===0)continue;
+    if(cp(dung,v))continue;
+    const s=vec(...v);
+    if(seen.has(s))continue;
+    seen.add(s);ds.push(s);
+  }
+  return ds.length===4?ds:null;
+};
+const filt=(dap,arr)=>{
+  const out=[],seen=new Set([tron(dap)]);
+  for(const x of arr){
+    if(!isFinite(x)||!ok1(x))continue;
+    const y=tron(x);
+    if(seen.has(y))continue;
+    seen.add(y);out.push(y);
+  }
+  return out;
+};
+
+const DANG=[
+  {id:'doc_vtpt',ten:'Đọc VTPT từ PTTQ',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const a=nz(-7,7),b=nz(-7,7),c=nz(-9,9);
+      if(Math.abs(a)===Math.abs(b))return;
+      const pa=paVec([a,b],[[b,-a],[a,-b],[b,a],[a,c],[-a,b]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ: <b>${pt(a,b,c)}</b> có một <b>vectơ pháp tuyến</b> là:`,dap:0,dv:'',tn:true,pa,
+        giai:`PTTQ ax + by + c = 0 có VTPT n⃗ = (a; b) = <b>${vec(a,b)}</b>.`,
+        bay:`VTPT lấy hệ số trước x và y, KHÔNG lấy hệ số tự do c và KHÔNG đổi chỗ.`};
+    }
+    if(mode===1){
+      const a=nz(-5,5),b=nz(-5,5),c=nz(-8,8),k=pick([-2,2,3]);
+      if(Math.abs(a)===Math.abs(b))return;
+      const pa=paVec([k*a,k*b],[[k*b,-k*a],[a,-b],[b,a],[-k*a,k*b]]);
+      if(!pa)return;
+      return {de:`Vectơ nào sau đây là một <b>VTPT</b> của đường thẳng d: <b>${pt(a,b,c)}</b>?`,dap:0,dv:'',tn:true,pa,
+        giai:`n⃗₀ = ${vec(a,b)} là VTPT ⇒ nhân thêm k = ${sgn(k)} được n⃗ = <b>${vec(k*a,k*b)}</b> cũng là VTPT.`,
+        bay:`Nếu n⃗ là VTPT thì k·n⃗ (k ≠ 0) cũng là VTPT — nhớ nhân k cho CẢ hai tọa độ.`};
+    }
+    if(mode===2){
+      // Trường hợp đặc biệt thiếu x hoặc thiếu y
+      const thieuX=r(0,1),a=thieuX?0:nz(-6,6),b=thieuX?nz(-6,6):0,c=nz(-8,8);
+      const dung=thieuX?[0,1]:[1,0];
+      const pa=paVec(dung,[[1,1],[1,-1],thieuX?[1,0]:[0,1],[b||c,a||c]]);
+      if(!pa)return;
+      return {de:`Đường thẳng đặc biệt Δ: <b>${pt(a,b,c)}</b> có một <b>VTPT</b> là:`,dap:0,dv:'',tn:true,pa,
+        giai:`Viết đủ: ${a}x + ${b}y + (${sgn(c)}) = 0 ⇒ VTPT n⃗ = ${vec(a,b)}, rút gọn cùng phương với <b>${vec(...dung)}</b>.`,
+        bay:`Thiếu ẩn nào thì hệ số của ẩn đó bằng 0 (không phải bằng 1).`};
+    }
+    const a=nz(-6,6),b=nz(-6,6),c=r(-8,8),k=pick([-3,-2,2,3]);
+    if(Math.abs(a)===Math.abs(b))return;
+    const dap=k*b;
+    const nh=filt(dap,[-k*b,b,-b,k*a]);
+    if(nh.length<3)return;
+    return {de:`Cho Δ: <b>${pt(a,b,c)}</b>. Biết n⃗ = (${sgn(k*a)}; m) là một <b>VTPT</b> của Δ. Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+      giai:`Δ có VTPT ${vec(a,b)}. Vì hoành độ nhân ${sgn(k)} nên tung độ cũng nhân ${sgn(k)}: m = ${sgn(k)}·(${sgn(b)}) = <b>${fmt(dap)}</b>.`,
+      bay:`Cùng phương thì hai tọa độ phải nhân cùng một số k (cùng dấu k).`};
+  })}},
+
+  {id:'doc_vtcp',ten:'Đọc VTCP từ PTTS',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const x0=nz(-6,6),y0=nz(-6,6),u1=nz(-6,6),u2=nz(-6,6);
+      if(Math.abs(u1)===Math.abs(u2)||cp([x0,y0],[u1,u2]))return;
+      const pa=paVec([u1,u2],[[x0,y0],[-u2,u1],[u1,-u2],[u2,u1]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ: ${ptts(x0,u1,y0,u2)} có một <b>vectơ chỉ phương</b> là:`,dap:0,dv:'',tn:true,pa,
+        giai:`Từ PT tham số, VTCP là hệ số đứng trước t: u⃗ = <b>${vec(u1,u2)}</b>.`,
+        bay:`Đừng lấy nhầm điểm đi qua (${sgn(x0)}; ${sgn(y0)}) làm VTCP!`};
+    }
+    if(mode===1){
+      const x0=r(-5,5),y0=r(-5,5),u1=nz(-5,5),u2=nz(-5,5),k=pick([-2,2,3]);
+      if(Math.abs(u1)===Math.abs(u2))return;
+      const pa=paVec([k*u1,k*u2],[[-k*u2,k*u1],[u1,-u2],[k*u2,k*u1],[-k*u1,k*u2]]);
+      if(!pa)return;
+      return {de:`Vectơ nào sau đây là một <b>VTCP</b> của đường thẳng d: ${ptts(x0,u1,y0,u2)}?`,dap:0,dv:'',tn:true,pa,
+        giai:`VTCP gốc u⃗₀ = ${vec(u1,u2)}. Nhân k = ${sgn(k)} được u⃗ = <b>${vec(k*u1,k*u2)}</b>.`,
+        bay:`Kiểm tỉ số u₁'/u₁ = u₂'/u₂ để biết hai vectơ có cùng phương không.`};
+    }
+    if(mode===2){
+      // Thiếu t ở 1 dòng (u1 = 0 hoặc u2 = 0)
+      const thieuT_x=r(0,1),x0=nz(-5,5),y0=nz(-5,5),u1=thieuT_x?0:nz(-5,5),u2=thieuT_x?nz(-5,5):0;
+      const dung=thieuT_x?[0,1]:[1,0];
+      const pa=paVec(dung,[[x0,y0],thieuT_x?[1,0]:[0,1],[1,1],[1,-1]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ: ${ptts(x0,u1,y0,u2)} có một <b>VTCP</b> là:`,dap:0,dv:'',tn:true,pa,
+        giai:`Hệ số trước t là ${vec(u1,u2)}, cùng phương với <b>${vec(...dung)}</b>.`,
+        bay:`Dòng nào không có t thì tọa độ VTCP ở dòng đó bằng 0.`};
+    }
+    const x0=r(-5,5),y0=r(-5,5),u1=nz(-5,5),u2=nz(-5,5),k=pick([-3,-2,2,3]);
+    if(Math.abs(u1)===Math.abs(u2))return;
+    const dap=k*u2;
+    const nh=filt(dap,[-k*u2,u2,-u2,k*y0,k*u1]);
+    if(nh.length<3)return;
+    return {de:`Cho Δ: ${ptts(x0,u1,y0,u2)}. Biết u⃗ = (${sgn(k*u1)}; m) là một <b>VTCP</b> của Δ. Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+      giai:`VTCP gốc ${vec(u1,u2)}, nhân thêm ${sgn(k)} ⇒ m = ${sgn(k)}·(${sgn(u2)}) = <b>${fmt(dap)}</b>.`,
+      bay:`Lấy hệ số đi với t, không lấy (${sgn(x0)}; ${sgn(y0)}).`};
+  })}},
+
+  {id:'n_sang_u',ten:'Đổi VTPT → VTCP',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const a=nz(-7,7),b=nz(-7,7);
+      if(Math.abs(a)===Math.abs(b))return;
+      const dung=r(0,1)?[b,-a]:[-b,a];
+      const pa=paVec(dung,[[a,b],[b,a],[a,-b],[-a,b]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ có <b>VTPT</b> n⃗ = <b>${vec(a,b)}</b>. Một <b>VTCP</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+        giai:`Mẹo "đổi chỗ, đổi dấu một số": n⃗ = ${vec(a,b)} ⇒ u⃗ = <b>${vec(...dung)}</b> (thử: n⃗·u⃗ = 0).`,
+        bay:`Đổi chỗ thành (${sgn(b)}; ${sgn(a)}) rồi đổi dấu ĐÚNG MỘT số — đổi cả hai số sẽ sai!`};
+    }
+    if(mode===1){
+      const a=nz(-7,7),b=nz(-7,7),c=r(-9,9);
+      if(Math.abs(a)===Math.abs(b))return;
+      const dung=r(0,1)?[b,-a]:[-b,a];
+      const pa=paVec(dung,[[a,b],[b,a],[a,-b],[-a,b]]);
+      if(!pa)return;
+      return {de:`Cho đường thẳng Δ: <b>${pt(a,b,c)}</b>. Một <b>VTCP</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+        giai:`Từ PTTQ có VTPT n⃗ = ${vec(a,b)} ⇒ đổi chỗ, đổi dấu 1 số được VTCP u⃗ = <b>${vec(...dung)}</b>.`,
+        bay:`Đề cho PTTQ (cho sẵn VTPT) nhưng hỏi VTCP — rất hay chọn nhầm (${sgn(a)}; ${sgn(b)})!`};
+    }
+    if(mode===2){
+      const a=nz(-7,7),b=nz(-7,7),c=r(-9,9);
+      if(Math.abs(a)===Math.abs(b))return;
+      const dap=-a;
+      const nh=filt(dap,[a,-b,b,c]);
+      if(nh.length<3)return;
+      return {de:`Cho Δ: <b>${pt(a,b,c)}</b>. Một <b>VTCP</b> của Δ có dạng u⃗ = (${sgn(b)}; m). Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`VTPT n⃗ = ${vec(a,b)} ⇒ VTCP u⃗ = ${vec(b,-a)} ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`Kiểm nhanh: a·b + b·m = 0 ⇒ m = −a.`};
+    }
+    const a=nz(-5,5),b=nz(-5,5),c=r(-8,8),k=pick([-2,2,3]);
+    if(Math.abs(a)===Math.abs(b))return;
+    const u1=-k*b,dap=k*a;
+    const nh=filt(dap,[-k*a,a,-a,k*b]);
+    if(nh.length<3)return;
+    return {de:`Cho Δ: <b>${pt(a,b,c)}</b>. Biết u⃗ = (${sgn(u1)}; m) là một <b>VTCP</b> của Δ. Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+      giai:`VTPT n⃗ = ${vec(a,b)} ⇒ n⃗·u⃗ = ${sgn(a)}·(${sgn(u1)}) + (${sgn(b)})·m = 0 ⇒ m = <b>${fmt(dap)}</b>.`,
+      bay:`Luôn kiểm lại tích vô hướng n⃗·u⃗ = 0.`};
+  })}},
+
+  {id:'u_sang_n',ten:'Đổi VTCP → VTPT',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const u1=nz(-7,7),u2=nz(-7,7);
+      if(Math.abs(u1)===Math.abs(u2))return;
+      const dung=r(0,1)?[u2,-u1]:[-u2,u1];
+      const pa=paVec(dung,[[u1,u2],[u2,u1],[u1,-u2],[-u1,u2]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ có <b>VTCP</b> u⃗ = <b>${vec(u1,u2)}</b>. Một <b>VTPT</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+        giai:`Đổi chỗ, đổi dấu một số: u⃗ = ${vec(u1,u2)} ⇒ n⃗ = <b>${vec(...dung)}</b>.`,
+        bay:`Kiểm nhanh: u⃗·n⃗ phải bằng 0.`};
+    }
+    if(mode===1){
+      const x0=nz(-5,5),y0=nz(-5,5),u1=nz(-6,6),u2=nz(-6,6);
+      if(Math.abs(u1)===Math.abs(u2)||cp([x0,y0],[-u2,u1]))return;
+      const dung=r(0,1)?[u2,-u1]:[-u2,u1];
+      const pa=paVec(dung,[[u1,u2],[x0,y0],[u2,u1],[u1,-u2]]);
+      if(!pa)return;
+      return {de:`Cho đường thẳng Δ: ${ptts(x0,u1,y0,u2)}. Một <b>VTPT</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+        giai:`PTTS cho VTCP u⃗ = ${vec(u1,u2)} ⇒ đổi chỗ, đổi dấu 1 số được VTPT n⃗ = <b>${vec(...dung)}</b>.`,
+        bay:`Đề cho PTTS (cho sẵn VTCP) nhưng hỏi VTPT — đừng chọn nhầm (${sgn(u1)}; ${sgn(u2)})!`};
+    }
+    if(mode===2){
+      const x0=r(-6,6),y0=r(-6,6),u1=nz(-6,6),u2=nz(-6,6);
+      if(Math.abs(u1)===Math.abs(u2))return;
+      const dap=-u2;
+      const nh=filt(dap,[u2,-u1,u1,-y0,x0]);
+      if(nh.length<3)return;
+      return {de:`Cho Δ: ${ptts(x0,u1,y0,u2)}. Một <b>VTPT</b> của Δ có dạng n⃗ = (m; ${sgn(u1)}). Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`VTCP u⃗ = ${vec(u1,u2)} ⇒ VTPT n⃗ = ${vec(-u2,u1)} ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`u⃗·n⃗ = u₁·m + u₂·u₁ = 0 ⇒ m = −u₂.`};
+    }
+    const u1=nz(-5,5),u2=nz(-5,5),k=pick([-2,2,3]);
+    if(Math.abs(u1)===Math.abs(u2))return;
+    const n1=k*u2,dap=-k*u1;
+    const nh=filt(dap,[k*u1,u1,-u1,k*u2]);
+    if(nh.length<3)return;
+    return {de:`Đường thẳng Δ có <b>VTCP</b> u⃗ = <b>${vec(u1,u2)}</b>. Biết n⃗ = (${sgn(n1)}; m) là một <b>VTPT</b> của Δ. Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+      giai:`u⃗·n⃗ = ${sgn(u1)}·(${sgn(n1)}) + (${sgn(u2)})·m = 0 ⇒ m = <b>${fmt(dap)}</b>.`,
+      bay:`Thay m vừa tìm được vào u₁·n₁ + u₂·m xem có bằng 0 không.`};
+  })}},
+
+  {id:'qua2d_vt',ten:'VTCP & VTPT qua 2 điểm A, B',gen(){return thu(()=>{
+    const xA=r(-5,5),yA=r(-5,5),dx=nz(-5,5),dy=nz(-5,5);
+    if(Math.abs(dx)===Math.abs(dy))return;
+    const xB=xA+dx,yB=yA+dy;
+    const mode=r(0,3);
+    if(mode===0){
+      const pa=paVec([dx,dy],[[-dy,dx],[dx,-dy],[xA+xB,yA+yB],[dy,dx]]);
+      if(!pa)return;
+      return {de:`Đường thẳng đi qua hai điểm A<b>${vec(xA,yA)}</b> và B<b>${vec(xB,yB)}</b> có một <b>VTCP</b> là:`,dap:0,dv:'',tn:true,pa,
+        giai:`VTCP u⃗ = AB⃗ = (x_B − x_A; y_B − y_A) = <b>${vec(dx,dy)}</b>.`,
+        bay:`Lấy tọa độ B trừ A (không phải cộng A + B, và trừ đúng thứ tự).`};
+    }
+    if(mode===1){
+      const dung=r(0,1)?[dy,-dx]:[-dy,dx];
+      const pa=paVec(dung,[[dx,dy],[dy,dx],[dx,-dy],[-dx,dy]]);
+      if(!pa)return;
+      return {de:`Đường thẳng đi qua A<b>${vec(xA,yA)}</b> và B<b>${vec(xB,yB)}</b> có một <b>VTPT</b> là:`,dap:0,dv:'',tn:true,pa,
+        giai:`AB⃗ = ${vec(dx,dy)} là VTCP ⇒ đổi chỗ, đổi dấu 1 số được VTPT n⃗ = <b>${vec(...dung)}</b>.`,
+        bay:`AB⃗ là VTCP, đề hỏi VTPT nên phải đổi sang pháp tuyến!`};
+    }
+    if(mode===2){
+      const dap=-dx;
+      const nh=filt(dap,[dx,-dy,dy,yB+yA]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng AB với A<b>${vec(xA,yA)}</b>, B<b>${vec(xB,yB)}</b> có <b>VTPT</b> n⃗ = (${sgn(dy)}; m). Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`AB⃗ = ${vec(dx,dy)} ⇒ VTPT n⃗ = ${vec(dy,-dx)} ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`Nhớ đổi AB⃗ từ VTCP sang VTPT bằng quy tắc "đổi chỗ, đổi dấu một số".`};
+    }
+    const hoiX=r(0,1),dap=hoiX?dx:dy;
+    const nh=filt(dap,[-dap,hoiX?dy:dx,hoiX?xA+xB:yA+yB,hoiX?xA-xB:yA-yB]);
+    if(nh.length<3)return;
+    return {de:`Cho A<b>${vec(xA,yA)}</b>, B<b>${vec(xB,yB)}</b>. Tính <b>${hoiX?'hoành độ':'tung độ'}</b> của vectơ chỉ phương AB⃗.`,dap,dv:'',nham:nh,
+      giai:`AB⃗ = (x_B − x_A; y_B − y_A) = ${vec(dx,dy)} ⇒ ${hoiX?'hoành độ':'tung độ'} bằng <b>${fmt(dap)}</b>.`,
+      bay:`AB⃗ = B − A (rất hay trừ ngược thành A − B hoặc quên đổi dấu số âm).`};
+  })}},
+
+  {id:'ss_vg_vt',ten:'VTCP/VTPT đường // hoặc ⊥',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const a=nz(-6,6),b=nz(-6,6),c=r(-8,8);
+      if(Math.abs(a)===Math.abs(b))return;
+      const pa=paVec([a,b],[[b,-a],[a,-b],[b,a],[-a,b]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ <b>song song</b> với d: <b>${pt(a,b,c)}</b>. Một <b>VTPT</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+        giai:`Δ // d ⇒ Δ nhận luôn VTPT của d làm VTPT: n⃗ = <b>${vec(a,b)}</b>.`,
+        bay:`Hai đường song song thì CÙNG VTPT và CÙNG VTCP.`};
+    }
+    if(mode===1){
+      const a=nz(-6,6),b=nz(-6,6),c=r(-8,8);
+      if(Math.abs(a)===Math.abs(b))return;
+      const dung=r(0,1)?[b,-a]:[-b,a];
+      const pa=paVec(dung,[[a,b],[b,a],[a,-b],[-a,b]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ <b>vuông góc</b> với d: <b>${pt(a,b,c)}</b>. Một <b>VTPT</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+        giai:`d có VTPT ${vec(a,b)}. Vì Δ ⊥ d nên VTPT của Δ vuông góc với ${vec(a,b)} ⇒ n⃗_Δ = <b>${vec(...dung)}</b>.`,
+        bay:`Vuông góc thì VTPT của Δ phải vuông góc với VTPT của d (đổi chỗ, đổi dấu 1 số).`};
+    }
+    if(mode===2){
+      const a=nz(-6,6),b=nz(-6,6),c=r(-8,8);
+      if(Math.abs(a)===Math.abs(b))return;
+      const pa=paVec([a,b],[[b,-a],[a,-b],[b,a],[-a,b]]);
+      if(!pa)return;
+      return {de:`Đường thẳng Δ <b>vuông góc</b> với d: <b>${pt(a,b,c)}</b>. Một <b>VTCP</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+        giai:`VTPT của d là n⃗_d = ${vec(a,b)} (vuông góc với d). Vì Δ ⊥ d nên n⃗_d song song với Δ ⇒ u⃗_Δ = <b>${vec(a,b)}</b>.`,
+        bay:`Δ ⊥ d thì VTPT của d chính là VTCP của Δ — không cần đổi chỗ nữa!`};
+    }
+    const x0=r(-4,4),y0=r(-4,4),u1=nz(-6,6),u2=nz(-6,6);
+    if(Math.abs(u1)===Math.abs(u2))return;
+    const pa=paVec([u1,u2],[[u2,-u1],[u1,-u2],[u2,u1],[-u1,u2]]);
+    if(!pa)return;
+    return {de:`Đường thẳng Δ <b>vuông góc</b> với d: ${ptts(x0,u1,y0,u2)}. Một <b>VTPT</b> của Δ là:`,dap:0,dv:'',tn:true,pa,
+      giai:`d có VTCP u⃗_d = ${vec(u1,u2)}. Vì Δ ⊥ d nên u⃗_d ⊥ Δ ⇒ u⃗_d chính là VTPT của Δ: n⃗_Δ = <b>${vec(u1,u2)}</b>.`,
+      bay:`Δ ⊥ d thì VTCP của d chính là VTPT của Δ!`};
+  })}},
+
+  {id:'tich_vh',ten:'Điều kiện u⃗ · n⃗ = 0 (tìm m)',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const a=nz(-5,5),b=nz(-5,5),k=pick([-2,-1,1,2,3]);
+      if(Math.abs(a)===Math.abs(b))return;
+      const u1=k*b,dap=-k*a;
+      const nh=filt(dap,[k*a,-k*b,k*b,a]);
+      if(nh.length<3)return;
+      return {de:`Cho n⃗ = <b>${vec(a,b)}</b> là VTPT và u⃗ = <b>(${sgn(u1)}; m)</b> là VTCP của cùng một đường thẳng Δ. Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`u⃗·n⃗ = 0 ⇔ (${sgn(a)})·(${sgn(u1)}) + (${sgn(b)})·m = 0 ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`u⃗ · n⃗ = u₁n₁ + u₂n₂ = 0 (hay quên dấu trừ khi chuyển vế).`};
+    }
+    if(mode===1){
+      const u1=nz(-5,5),u2=nz(-5,5),k=pick([-2,-1,1,2,3]);
+      if(Math.abs(u1)===Math.abs(u2))return;
+      const n2=k*u1,dap=-k*u2;
+      const nh=filt(dap,[k*u2,-k*u1,k*u1,u2]);
+      if(nh.length<3)return;
+      return {de:`Cho u⃗ = <b>${vec(u1,u2)}</b> là VTCP và n⃗ = <b>(m; ${sgn(n2)})</b> là VTPT của cùng một đường thẳng Δ. Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`u⃗·n⃗ = 0 ⇔ (${sgn(u1)})·m + (${sgn(u2)})·(${sgn(n2)}) = 0 ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`Nhân hoành với hoành, tung với tung rồi cộng lại bằng 0.`};
+    }
+    if(mode===2){
+      // Kiểm tra 1 trong 4 cặp (u, n) KHÔNG hợp lệ (hoặc hợp lệ)
+      const a=nz(-5,5),b=nz(-5,5),k=pick([-2,1,2]);
+      if(Math.abs(a)===Math.abs(b))return;
+      const dung=vec(-k*b,k*a);
+      const pa=paVec([-k*b,k*a],[[k*a,k*b],[k*b,k*a],[k*a,-k*b],[-k*a,k*b]]);
+      if(!pa)return;
+      return {de:`Biết n⃗ = <b>${vec(a,b)}</b> là VTPT của Δ. Vectơ nào dưới đây <b>vuông góc với n⃗</b> (tức là VTCP của Δ)?`,dap:0,dv:'',tn:true,pa,
+        giai:`Thử tích vô hướng n⃗·u⃗ = 0: chỉ có <b>${dung}</b> thỏa (${sgn(a)})·(${sgn(-k*b)}) + (${sgn(b)})·(${sgn(k*a)}) = 0.`,
+        bay:`Không cần đoán — cứ tính nhanh a·x + b·y, cái nào ra 0 thì chọn.`};
+    }
+    // Hệ số góc k -> VTCP (1; k) và VTPT (k; -1)
+    const k=nz(-6,6),m0=r(-7,7);
+    const hoiVTPT=r(0,1);
+    const dung=hoiVTPT?[k,-1]:[1,k];
+    const pa=paVec(dung,[[1,-k],[k,1],[1,m0],hoiVTPT?[1,k]:[k,-1]]);
+    if(!pa)return;
+    return {de:`Đường thẳng y = <b>${term(k,'x',true)}${m0<0?' − '+Math.abs(m0):m0>0?' + '+m0:''}</b> có một <b>${hoiVTPT?'VTPT':'VTCP'}</b> là:`,dap:0,dv:'',tn:true,pa,
+      giai:`Đường thẳng y = kx + m có VTCP (1; k) = ${vec(1,k)} và VTPT (k; −1) = ${vec(k,-1)} ⇒ đáp án <b>${vec(...dung)}</b>.`,
+      bay:`Chuyển y = kx + m về kx − y + m = 0 là thấy ngay VTPT (k; −1), VTCP (1; k).`};
+  })}},
+
+  {id:'diem_thuoc',ten:'Điểm thuộc đường thẳng',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const x0=r(-4,4),y0=r(-4,4),u1=nz(-4,4),u2=nz(-4,4),t0=pick([-2,-1,0,1,2]);
+      const pDung=[x0+u1*t0,y0+u2*t0];
+      const sais=[[x0+u1*(t0+1),y0+u2*t0],[x0+u1*t0,y0+u2*(t0+1)],[x0-u1,y0+u2],[u1,u2]];
+      const ds=[vec(...pDung)],seen=new Set(ds);
+      for(const p of sais){
+        if(ds.length>=4)break;
+        // kiểm chắc chắn không thuộc đường thẳng
+        if((p[0]-x0)*u2===(p[1]-y0)*u1)continue;
+        const s=vec(...p);if(seen.has(s))continue;seen.add(s);ds.push(s);
+      }
+      if(ds.length<4)return;
+      return {de:`Điểm nào sau đây <b>thuộc</b> đường thẳng Δ: ${ptts(x0,u1,y0,u2)}?`,dap:0,dv:'',tn:true,pa:ds,
+        giai:`Thay <b>${vec(...pDung)}</b> vào Δ: cả hai dòng đều cho cùng t = ${sgn(t0)} nên điểm này thuộc Δ.`,
+        bay:`Thay vào PT tham số, hai dòng x và y phải ra CÙNG MỘT giá trị t.`};
+    }
+    if(mode===1){
+      const a=nz(-5,5),b=nz(-5,5),x0=r(-4,4),y0=r(-4,4);
+      const c=-(a*x0+b*y0);
+      const sais=[[x0+1,y0],[x0,y0+1],[-x0,y0],[a,b]];
+      const ds=[vec(x0,y0)],seen=new Set(ds);
+      for(const p of sais){
+        if(ds.length>=4)break;
+        if(a*p[0]+b*p[1]+c===0)continue;
+        const s=vec(...p);if(seen.has(s))continue;seen.add(s);ds.push(s);
+      }
+      if(ds.length<4)return;
+      return {de:`Điểm nào sau đây <b>thuộc</b> đường thẳng d: <b>${pt(a,b,c)}</b>?`,dap:0,dv:'',tn:true,pa:ds,
+        giai:`Thay <b>${vec(x0,y0)}</b> vào vế trái: ${sgn(a)}·(${sgn(x0)}) + (${sgn(b)})·(${sgn(y0)}) + (${sgn(c)}) = 0.`,
+        bay:`Chỉ cần thay (x; y) vào vế trái xem có ra 0 không.`};
+    }
+    if(mode===2){
+      const x0=r(-5,5),y0=r(-5,5),u1=nz(-4,4),u2=nz(-4,4),t0=pick([-3,-2,-1,2,3]);
+      const xM=x0+u1*t0,yM=y0+u2*t0;
+      const nh=filt(yM,[t0,y0-u2*t0,y0+u1*t0,xM]);
+      if(nh.length<3)return;
+      return {de:`Cho Δ: ${ptts(x0,u1,y0,u2)}. Tìm <b>m</b> để điểm M(${sgn(xM)}; m) thuộc Δ.`,dap:yM,dv:'',nham:nh,
+        giai:`Từ x = ${sgn(xM)} ⇒ t = ${sgn(t0)}. Thay vào y: m = ${sgn(y0)} + (${sgn(u2)})·(${sgn(t0)}) = <b>${fmt(yM)}</b>.`,
+        bay:`Ra t xong phải thay vào dòng y, đừng điền luôn t.`};
+    }
+    const a=nz(-5,5),b=pick([-2,-1,1,2]),x0=r(-4,4),y0=r(-4,4);
+    const c=-(a*x0+b*y0);
+    const nh=filt(y0,[-y0,y0+1,y0-1,x0]);
+    if(nh.length<3)return;
+    return {de:`Cho d: <b>${pt(a,b,c)}</b>. Tìm <b>m</b> để điểm M(${sgn(x0)}; m) thuộc d.`,dap:y0,dv:'',nham:nh,
+      giai:`Thay x = ${sgn(x0)}, y = m vào d: ${sgn(a)}·(${sgn(x0)}) + (${sgn(b)})m + (${sgn(c)}) = 0 ⇒ m = <b>${fmt(y0)}</b>.`,
+      bay:`Chú ý dấu khi chuyển vế và chia cho ${sgn(b)}.`};
+  })}}
+];
+
+const _P=new URLSearchParams(location.search);
+const _q=_P.get('d');const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
+if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
+const YEU=(_P.get('yeu')||'').split(',');
+const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
+const KIEU=_P.get('kieu')||'tron';
+const SO=+(_P.get('so')||0),KT=SO?1:0;
+let hang=SO?(()=>{const a=[];while(a.length<SO)a.push(...DANG.map(d=>d.id).sort(()=>Math.random()-.5));return a.slice(0,SO)})():[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const TONG=hang.length,log=[];let bd=Date.now(),cur=null,daTL=false;
+const $=i=>document.getElementById(i);
+setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
+ const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=KT?`Bài ${SO} câu · câu ${Math.min(log.length+1,TONG)}/${TONG}`:`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+const KENH='lx-ifhx3';
+function bao(t){try{fetch('https://luyen-ket-qua.luongquang060804.workers.dev/'+KENH,{method:'POST',body:t,keepalive:true}).catch(()=>{})}catch(e){}}
+function luu(){try{localStorage.setItem('long-luyen-vtcp-vtpt',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
+function doc(s){s=String(s).trim().replace(/\s/g,'').replace(/−/g,'-');if(!/^-?\d+([.,]\d+)?$/.test(s))return NaN;return parseFloat(s.replace(',','.'));}
+function moi(){
+ veBar();if(!hang.length){ketThuc();return;}
+ const id=hang.shift(),D=DANG.find(d=>d.id===id),q=D.gen();
+ let tn=q.tn||KIEU==='tn'||(KIEU==='tron'&&Math.random()<.5),ph=null;
+ if(q.pa){
+  tn=true;
+  ph=q.pa.map((t,i)=>({v:i,t})).sort(()=>Math.random()-.5);
+ }else if(tn){
+  const set=new Set([fmt(q.dap)]),ds=[q.dap];
+  for(const x of [...(q.nham||[]),-q.dap,q.dap+1,q.dap-1,q.dap+2,q.dap-2]){
+   if(ds.length>=4)break;
+   if(!isFinite(x)||Math.abs(x*10-Math.round(x*10))>1e-9)continue;
+   const y=tron(Math.round(x*100)/100);
+   if(set.has(fmt(y)))continue;
+   set.add(fmt(y));ds.push(y);
+  }
+  if(ds.length<4)tn=false;else ph=ds.sort(()=>Math.random()-.5).map(x=>({v:x,t:fmt(x)+(q.dv?' '+q.dv:'')}));
+ }
+ cur={id,q,tn,ph};daTL=false;
+ $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${tn?'Trắc nghiệm':'Tự luận – gõ đáp số'} · ${D.ten}</div><p class="de">${q.de}</p>
+ ${tn?`<div class="tn">${ph.map((x,i)=>`<button type="button" class="pa" data-v="${x.v}">${'ABCD'[i]}. ${x.t}</button>`).join('')}</div>`:`<form class="nhap" id="f"><input id="o" inputmode="text" autocomplete="off" placeholder="Đáp số" aria-label="Đáp số"><span class="dv">${q.dv}</span><button class="nut" style="margin:0">Nộp</button></form>`}
+ <p class="goi">Nhớ mẹo: <b>đổi chỗ, đổi dấu một số</b> (VTPT ↔ VTCP) · kiểm nhanh <b>u⃗ · n⃗ = 0</b>.</p><div id="sau"></div></div>`;
+ setTimeout(()=>{try{$('o').focus()}catch(e){}},50);
+}
+$('khung').addEventListener('submit',e=>{
+ e.preventDefault();if(daTL)return;
+ const g=doc($('o').value);if(isNaN(g)){$('o').style.borderColor='var(--bad)';return;}
+ $('o').disabled=true;cham(g);});
+function cham(g){
+ daTL=true;const dung=Math.abs(g-cur.q.dap)<1e-6,s=st[cur.id];s.lan++;
+ $('cau').classList.add(dung?'dung':'sai');
+ if(KT){if(dung)s.chuoi++;else s.sai++;}
+ else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
+ else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
+ const de=cur.q.de.replace(/<[^>]+>/g,'');
+ const chonStr=cur.q.pa?cur.q.pa[g]:fmt(g),dungStr=cur.q.pa?cur.q.pa[cur.q.dap]:fmt(cur.q.dap);
+ log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de,chon:chonStr,dung:dungStr,ok:dung,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
+ luu();veBar();
+ bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.tn?'TN':'TL'} | ${cur.id} | ${de} | gõ ${chonStr} | đáp án ${dungStr}`);
+ $('sau').innerHTML=`<div class="giai">${dung?'Đúng. ':'Chưa đúng — em '+(cur.tn?'chọn ':'gõ ')+chonStr+'. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung&&!KT?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
+ $('tiep').focus();
+}
+$('khung').addEventListener('click',e=>{if(e.target.closest('#tiep'))return moi();const b=e.target.closest('.pa');if(b&&!daTL){document.querySelectorAll('.pa').forEach(x=>{x.disabled=true;if(Math.abs(+x.dataset.v-cur.q.dap)<1e-6)x.classList.add('pa-dung')});if(Math.abs(+b.dataset.v-cur.q.dap)>=1e-6)b.classList.add('pa-sai');cham(+b.dataset.v);}});
+function ketThuc(){
+ const s=(Date.now()-bd)/1000|0,dg=log.filter(x=>x.ok).length;luu();
+ bao(`${document.title} | ${KT?'KIỂM TRA ':''}XONG | đúng ${dg}/${log.length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
+ const yeu=DANG.filter(d=>st[d.id].sai).map(d=>d.id),sai=log.filter(x=>!x.ok);
+ const link=location.pathname+(yeu.length?'?d='+yeu.join(',')+'&yeu='+yeu.join(','):'?yeu=all');
+ $('khung').innerHTML=`<div class="xong"><h2>${KT?`Em làm đúng ${dg}/${log.length} câu`:`Xong! Em đã vững cả ${DANG.length} dạng`}</h2><p>${s/60|0} phút ${s%60} giây</p>${DANG.map(d=>`<div>${d.ten}: ${st[d.id].sai?'sai '+st[d.id].sai:'đúng hết'}</div>`).join('')}
+ ${KT&&sai.length?'<h3>Các câu sai</h3>'+sai.map((x,i)=>`<div class="cau sai" style="margin:12px 0"><p class="de"><b>Câu sai ${i+1}.</b> ${x.deH}</p><div>Em chọn/gõ: ${x.chon} · Đáp án: <b>${x.dung}</b></div><div class="giai">${x.giai}<div class="bay">${x.bay}</div></div></div>`).join(''):''}
+ <a class="nut" style="display:inline-block;text-decoration:none" href="${KT&&yeu.length?link:location.pathname}">${KT&&yeu.length?'Luyện xoáy các dạng sai':'Luyện lại'}</a></div>`;
+}
+moi();
+}
+</script>
+</body>
+</html>
