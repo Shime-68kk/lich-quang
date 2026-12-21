@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện xoáy Phương trình đường thẳng – Toán 10</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#566074;--line:#d6dbe6;--pick:#2f5bd3;--pick-bg:#e8eefc;--ok:#1d8a4a;--ok-bg:#e3f5ea;--bad:#c62828;--bad-bg:#fdecec}
+@media(prefers-color-scheme:dark){:root{--bg:#14171f;--card:#1e2230;--ink:#eef1f7;--muted:#aab3c5;--line:#38405a;--pick:#7ea2ff;--pick-bg:#25304f;--ok:#5fd08d;--ok-bg:#173826;--bad:#ff7b7b;--bad-bg:#3d1c1c}}
+*{box-sizing:border-box}html{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px 16px 60px}
+h1{font-size:1.3rem;margin:.1em 0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted)}
+#gio{font-weight:800;color:var(--pick)}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.sk{font-size:.75rem;padding:4px 9px;border-radius:20px;border:2px solid var(--line);color:var(--muted)}
+.sk.vung{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
+.sk.dang{border-color:var(--bad);color:var(--bad);background:var(--bad-bg)}
+.cau{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px}
+.cau.dung{border-color:var(--ok)}.cau.sai{border-color:var(--bad)}
+.de{margin:0 0 .8em}.tag{font-size:.75rem;color:var(--muted)}
+.nhap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nhap input{font:inherit;font-size:1.1rem;width:11em;max-width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.nhap input:focus{outline:none;border-color:var(--pick)}
+.dv{font-weight:700}
+.giai{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg);border-left:5px solid var(--ok)}
+.cau.sai .giai{border-left-color:var(--bad)}
+.bay{color:var(--muted);font-size:.9em}
+.nut{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 22px;min-height:54px;cursor:pointer;background:var(--pick);color:#fff;margin-top:12px}
+.xong{background:var(--card);border:2px solid var(--ok);border-radius:14px;padding:16px}
+.xong div{padding:4px 0;border-top:1px solid var(--line)}
+.goi{font-size:.85rem;color:var(--muted);margin:.4em 0 0}
+@media(prefers-color-scheme:dark){.nut{color:#0d1530}}
+.tn{display:grid;gap:10px}.pa{font:inherit;text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;min-height:54px}
+.pa:hover:not(:disabled){border-color:var(--pick);background:var(--pick-bg)}.pa-dung{border-color:var(--ok)!important;background:var(--ok-bg)!important}.pa-sai{border-color:var(--bad)!important;background:var(--bad-bg)!important}
+.he{display:inline-block;border-left:3px solid var(--ink);padding-left:8px;margin:4px 0;vertical-align:middle;line-height:1.45}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Luyện xoáy Phương trình đường thẳng – Toán 10</h1>
+  <div class="top"><span id="tien">Đang tải…</span><span>⏱ <span id="gio">00:00</span></span></div>
+  <div class="bar" id="bar"></div>
+  <div id="khung"></div>
+</div>
+<script>
+{
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const tron=x=>{const y=Math.round(x*1e6)/1e6;return Object.is(y,-0)?0:y;};
+const fmt=x=>{const y=tron(x);const neg=y<0;const t=Math.abs(y).toString().split('.');return (neg?'−':'')+t[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ')+(t[1]?','+t[1]:'');};
+const pick=a=>a[r(0,a.length-1)];
+const ok=x=>Math.abs(x-Math.round(x))<1e-9;
+const ok1=x=>Math.abs(x*10-Math.round(x*10))<1e-9;
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){const t=a%b;a=b;b=t;}return a||1;};
+const thu=f=>{for(let i=0;i<3000;i++){const q=f();if(q)return q}};
+const nz=(a,b)=>{let x=0;while(!x)x=r(a,b);return x;};
+const sgn=n=>n<0?'−'+Math.abs(n):String(n);
+const term=(k,v,first)=>{
+  if(k===0)return '';
+  const ak=Math.abs(k),s=k<0?(first?'−':' − '):(first?'':' + ');
+  return s+(ak===1?v:ak+v);
+};
+const pt=(a,b,c)=>{
+  let s='';
+  if(a)s+=term(a,'x',!s);
+  if(b)s+=term(b,'y',!s);
+  if(c)s+=(c<0?(s?' − ':'−'):(s?' + ':''))+Math.abs(c);
+  return (s||'0')+' = 0';
+};
+const ptc=(a,b,bien='c')=>{
+  let s='';
+  if(a)s+=term(a,'x',!s);
+  if(b)s+=term(b,'y',!s);
+  return s+` + ${bien} = 0`;
+};
+const ptts=(x0,u1,y0,u2)=>{
+  const fx=(x0===0?term(u1,'t',true):sgn(x0)+term(u1,'t',false));
+  const fy=(y0===0?term(u2,'t',true):sgn(y0)+term(u2,'t',false));
+  return `<span class="he">x = ${fx}<br>y = ${fy}</span>`;
+};
+const vec=(a,b)=>`(${sgn(a)}; ${sgn(b)})`;
+const filt=(dap,arr)=>{
+  const out=[],seen=new Set([tron(dap)]);
+  for(const x of arr){
+    if(!isFinite(x)||!ok1(x))continue;
+    const y=tron(x);
+    if(seen.has(y))continue;
+    seen.add(y);out.push(y);
+  }
+  return out;
+};
+
+const DANG=[
+  {id:'vtcp',ten:'VTCP ↔ VTPT',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const a=nz(-7,7),b=nz(-7,7),c=r(-9,9);
+      if(Math.abs(a)===Math.abs(b))return;
+      const dap=-a;
+      const nh=filt(dap,[a,-b,b,c]);
+      if(nh.length<3)return;
+      return {de:`Cho đường thẳng Δ: <b>${pt(a,b,c)}</b>. Một vectơ chỉ phương của Δ có dạng u⃗ = (${sgn(b)}; m). Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`Δ có VTPT n⃗ = ${vec(a,b)} ⇒ VTCP u⃗ = ${vec(b,-a)} (đổi chỗ và đổi dấu 1 thành phần) ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`Chuyển VTPT (a; b) sang VTCP: đổi chỗ thành (b; a) rồi đổi dấu ĐÚNG MỘT tọa độ.`};
+    }
+    if(mode===1){
+      const u1=nz(-7,7),u2=nz(-7,7);
+      if(Math.abs(u1)===Math.abs(u2))return;
+      const dap=-u1;
+      const nh=filt(dap,[u1,-u2,u2,u1+u2]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng Δ có vectơ chỉ phương u⃗ = <b>${vec(u1,u2)}</b>. Một vectơ pháp tuyến của Δ có dạng n⃗ = (${sgn(u2)}; m). Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`u⃗ = ${vec(u1,u2)} ⇒ n⃗ ⊥ u⃗ có dạng ${vec(u2,-u1)} (tích vô hướng u₁·u₂ + u₂·(−u₁) = 0) ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`Kiểm nhanh bằng tích vô hướng: u⃗ · n⃗ phải bằng 0.`};
+    }
+    if(mode===2){
+      const x0=r(-6,6),y0=r(-6,6),u1=nz(-6,6),u2=nz(-6,6);
+      if(Math.abs(u1)===Math.abs(u2))return;
+      const dap=-u2;
+      const nh=filt(dap,[u2,-u1,u1,-y0,x0]);
+      if(nh.length<3)return;
+      return {de:`Cho đường thẳng Δ: ${ptts(x0,u1,y0,u2)}. Một VTPT của Δ có dạng n⃗ = (m; ${sgn(u1)}). Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+        giai:`Từ PT tham số có VTCP u⃗ = ${vec(u1,u2)} (hệ số đi với t) ⇒ VTPT n⃗ = ${vec(-u2,u1)} ⇒ m = <b>${fmt(dap)}</b>.`,
+        bay:`Đừng nhầm tọa độ điểm đi qua (${sgn(x0)}; ${sgn(y0)}) với VTCP (${sgn(u1)}; ${sgn(u2)}).`};
+    }
+    const a=nz(-5,5),b=nz(-5,5),c=r(-8,8),k=pick([-2,2,3]);
+    if(Math.abs(a)===Math.abs(b))return;
+    const u1=-k*b,dap=k*a;
+    const nh=filt(dap,[-k*a,a,-a,k*b]);
+    if(nh.length<3)return;
+    return {de:`Cho Δ: <b>${pt(a,b,c)}</b>. Một VTCP của Δ có dạng u⃗ = (${sgn(u1)}; m). Tìm <b>m</b>.`,dap,dv:'',nham:nh,
+      giai:`VTPT n⃗ = ${vec(a,b)} ⇒ VTCP cơ bản ${vec(-b,a)}. Nhân thêm ${sgn(k)} được u⃗ = ${vec(u1,dap)} ⇒ m = <b>${fmt(dap)}</b>.`,
+      bay:`Kiểm lại: n⃗ · u⃗ = ${sgn(a)}·(${sgn(u1)}) + ${sgn(b)}·(${sgn(dap)}) = 0.`};
+  })}},
+
+  {id:'qua2d',ten:'PT qua 2 điểm',gen(){return thu(()=>{
+    const xA=r(-5,5),yA=r(-5,5),dx=nz(-5,5),dy=nz(-5,5);
+    const xB=xA+dx,yB=yA+dy;
+    if(Math.abs(dx)===Math.abs(dy))return;
+    const g=gcd(dx,dy);
+    let a=-dy/g,b=dx/g;
+    if(a<0){a=-a;b=-b;}
+    const c=-(a*xA+b*yA);
+    const mode=r(0,3);
+    if(mode===0){
+      const nh=filt(c,[-c,-(a*xA-b*yA),a*xB+b*yB,-(b*xA+a*yA),c+a]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng đi qua A<b>${vec(xA,yA)}</b> và B<b>${vec(xB,yB)}</b> có PTTQ dạng <b>${ptc(a,b,'c')}</b>. Tìm <b>c</b>.`,dap:c,dv:'',nham:nh,
+        giai:`AB⃗ = ${vec(dx,dy)} ⇒ VTPT n⃗ = ${vec(a,b)}. Thay A${vec(xA,yA)}: ${sgn(a)}·(${sgn(xA)}) + (${sgn(b)})·(${sgn(yA)}) + c = 0 ⇒ c = <b>${fmt(c)}</b>.`,
+        bay:`Hay quên đổi dấu khi chuyển vế để tìm c (phải là c = −ax₀ − by₀).`};
+    }
+    if(mode===1){
+      const yOy=-c/b;
+      if(!ok1(yOy))return;
+      const dap=tron(yOy);
+      const nh=filt(dap,[tron(c/b),tron(-c/a),tron(c/a),yA+yB,dap+1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>tung độ giao điểm</b> của đường thẳng đi qua A<b>${vec(xA,yA)}</b>, B<b>${vec(xB,yB)}</b> với trục <b>Oy</b>.`,dap,dv:'',nham:nh,
+        giai:`PT đường thẳng AB: ${pt(a,b,c)}. Giao với Oy (cho x = 0): ${sgn(b)}y + (${sgn(c)}) = 0 ⇒ y = <b>${fmt(dap)}</b>.`,
+        bay:`Giao trục Oy thì cho x = 0 (không phải y = 0).`};
+    }
+    if(mode===2){
+      const xOx=-c/a;
+      if(!ok1(xOx))return;
+      const dap=tron(xOx);
+      const nh=filt(dap,[tron(c/a),tron(-c/b),tron(c/b),xA+xB,dap-1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>hoành độ giao điểm</b> của đường thẳng đi qua A<b>${vec(xA,yA)}</b>, B<b>${vec(xB,yB)}</b> với trục <b>Ox</b>.`,dap,dv:'',nham:nh,
+        giai:`PT đường thẳng AB: ${pt(a,b,c)}. Giao với Ox (cho y = 0): ${sgn(a)}x + (${sgn(c)}) = 0 ⇒ x = <b>${fmt(dap)}</b>.`,
+        bay:`Giao trục Ox thì cho y = 0 rồi rút x = −c/a.`};
+    }
+    const xC=xA+pick([-2,-1,2,3])*b;
+    if(xC===xA||xC===xB)return;
+    const yC=(-c-a*xC)/b;
+    if(!ok(yC)||Math.abs(yC)>20)return;
+    const nh=filt(yC,[-yC,yC+a,yC-a,yA+yB]);
+    if(nh.length<3)return;
+    return {de:`Cho A<b>${vec(xA,yA)}</b>, B<b>${vec(xB,yB)}</b>. Điểm C(${sgn(xC)}; m) thẳng hàng với A, B. Tìm <b>m</b>.`,dap:yC,dv:'',nham:nh,
+      giai:`PT đường thẳng AB: ${pt(a,b,c)}. Thay x = ${sgn(xC)} vào PT tìm được y = m = <b>${fmt(yC)}</b>.`,
+      bay:`Thay xong nên thử lại xem AB⃗ và AC⃗ có cùng phương không.`};
+  })}},
+
+  {id:'ts',ten:'PT tham số',gen(){return thu(()=>{
+    const x0=r(-6,6),y0=r(-6,6),u1=nz(-5,5),u2=nz(-5,5),t0=pick([-3,-2,-1,2,3,4]);
+    const xM=x0+u1*t0,yM=y0+u2*t0;
+    const mode=r(0,3);
+    if(mode===0){
+      const nh=filt(xM,[x0-u1*t0,u1+x0*t0,yM,x0+u2*t0]);
+      if(nh.length<3)return;
+      return {de:`Cho Δ: ${ptts(x0,u1,y0,u2)}. Tìm <b>hoành độ</b> điểm M ∈ Δ ứng với <b>t = ${sgn(t0)}</b>.`,dap:xM,dv:'',nham:nh,
+        giai:`Thay t = ${sgn(t0)} vào x: x = ${sgn(x0)} + (${sgn(u1)})·(${sgn(t0)}) = <b>${fmt(xM)}</b>.`,
+        bay:`Chú ý dấu của t và hệ số trước t khi nhân.`};
+    }
+    if(mode===1){
+      const nh=filt(yM,[y0-u2*t0,u2+y0*t0,xM,y0+u1*t0]);
+      if(nh.length<3)return;
+      return {de:`Cho Δ: ${ptts(x0,u1,y0,u2)}. Tìm <b>tung độ</b> điểm M ∈ Δ ứng với <b>t = ${sgn(t0)}</b>.`,dap:yM,dv:'',nham:nh,
+        giai:`Thay t = ${sgn(t0)} vào y: y = ${sgn(y0)} + (${sgn(u2)})·(${sgn(t0)}) = <b>${fmt(yM)}</b>.`,
+        bay:`Đề hỏi TUNG ĐỘ (y), đừng tính nhầm sang x.`};
+    }
+    if(mode===2){
+      const nh=filt(yM,[t0,y0-u2*t0,y0+u1*t0,x0+u2*t0]);
+      if(nh.length<3)return;
+      return {de:`Cho Δ: ${ptts(x0,u1,y0,u2)}. Điểm M(${sgn(xM)}; m) thuộc Δ. Tìm <b>m</b>.`,dap:yM,dv:'',nham:nh,
+        giai:`Từ x = ${sgn(xM)} ⇒ ${sgn(x0)} + (${sgn(u1)})t = ${sgn(xM)} ⇒ t = ${sgn(t0)}. Thay vào y: m = ${sgn(y0)} + (${sgn(u2)})·(${sgn(t0)}) = <b>${fmt(yM)}</b>.`,
+        bay:`Tìm ra t xong nhớ thay tiếp vào dòng y, đừng dừng ở t.`};
+    }
+    const trucOx=r(0,1);
+    const tGiao=trucOx?-y0/u2:-x0/u1;
+    if(!ok1(tGiao)||tGiao===0)return;
+    const dap=tron(tGiao);
+    const nh=filt(dap,[-dap,tron(trucOx?-x0/u1:-y0/u2),tron(trucOx?y0/u2:x0/u1),dap+1]);
+    if(nh.length<3)return;
+    return {de:`Cho Δ: ${ptts(x0,u1,y0,u2)}. Với giá trị nào của <b>t</b> thì điểm M(x; y) ∈ Δ nằm trên trục <b>${trucOx?'Ox':'Oy'}</b>?`,dap,dv:'',nham:nh,
+      giai:`Điểm nằm trên ${trucOx?'Ox ⇒ y = 0':'Oy ⇒ x = 0'} ⇒ ${trucOx?`${sgn(y0)} + (${sgn(u2)})t = 0`:`${sgn(x0)} + (${sgn(u1)})t = 0`} ⇒ t = <b>${fmt(dap)}</b>.`,
+      bay:`Trên Ox thì y = 0; trên Oy thì x = 0 (hay bị đảo ngược).`};
+  })}},
+
+  {id:'tq',ten:'PT tổng quát',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const a=r(1,6),b=nz(-6,6),x0=r(-5,5),y0=r(-5,5);
+      if(Math.abs(a)===Math.abs(b))return;
+      const c=-(a*x0+b*y0);
+      const nh=filt(c,[-c,-(a*x0-b*y0),-(b*x0+a*y0),a*x0-b*y0]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng Δ đi qua M<b>${vec(x0,y0)}</b> và có VTPT n⃗ = <b>${vec(a,b)}</b>. Viết PTTQ dạng <b>${ptc(a,b,'c')}</b>, tìm <b>c</b>.`,dap:c,dv:'',nham:nh,
+        giai:`a(x − x₀) + b(y − y₀) = 0 ⇒ c = −(a·x₀ + b·y₀) = −(${a}·(${sgn(x0)}) + (${sgn(b)})·(${sgn(y0)})) = <b>${fmt(c)}</b>.`,
+        bay:`Công thức là a(x − x₀) + b(y − y₀) = 0, hay quên dấu trừ trước (ax₀ + by₀).`};
+    }
+    if(mode===1){
+      const u1=nz(-5,5),u2=nz(-5,5),x0=r(-5,5),y0=r(-5,5);
+      if(Math.abs(u1)===Math.abs(u2))return;
+      const g=gcd(u1,u2);
+      let a=-u2/g,b=u1/g;
+      if(a<0){a=-a;b=-b;}
+      const c=-(a*x0+b*y0);
+      const nh=filt(c,[-c,-(u1*x0+u2*y0),-(a*x0-b*y0),-(b*x0+a*y0)]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng Δ đi qua M<b>${vec(x0,y0)}</b> và có VTCP u⃗ = <b>${vec(u1,u2)}</b>. Viết PTTQ dạng <b>${ptc(a,b,'c')}</b>, tìm <b>c</b>.`,dap:c,dv:'',nham:nh,
+        giai:`Đổi VTCP u⃗ = ${vec(u1,u2)} sang VTPT n⃗ = ${vec(a,b)}. Thay M${vec(x0,y0)}: c = −(${a}·(${sgn(x0)}) + (${sgn(b)})·(${sgn(y0)})) = <b>${fmt(c)}</b>.`,
+        bay:`Đề cho VTCP, phải đổi sang VTPT rồi mới viết PTTQ.`};
+    }
+    if(mode===2){
+      const a0=nz(-6,6),b0=nz(-6,6);
+      if(Math.abs(a0)===Math.abs(b0))return;
+      const g=gcd(a0,b0);
+      let a=b0/g,b=a0/g,c=-a0*b0/g;
+      if(a<0){a=-a;b=-b;c=-c;}
+      const nh=filt(c,[-c,-(a0+b0),a0-b0,-a0*b0,c+a]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng Δ cắt trục Ox tại A(${sgn(a0)}; 0) và cắt trục Oy tại B(0; ${sgn(b0)}). Viết PTTQ dạng <b>${ptc(a,b,'c')}</b>, tìm <b>c</b>.`,dap:c,dv:'',nham:nh,
+        giai:`PT đoạn chắn: x/(${sgn(a0)}) + y/(${sgn(b0)}) = 1 ⇒ quy đồng được ${pt(a,b,c)} ⇒ c = <b>${fmt(c)}</b>.`,
+        bay:`PT đoạn chắn vế phải là 1, chuyển sang vế trái thành −1 rồi mới quy đồng.`};
+    }
+    const x0=r(-5,5),y0=r(-5,5),u1=nz(-5,5),u2=nz(-5,5);
+    if(Math.abs(u1)===Math.abs(u2))return;
+    const g=gcd(u1,u2);
+    let a=-u2/g,b=u1/g;
+    if(a<0){a=-a;b=-b;}
+    const c=-(a*x0+b*y0);
+    const nh=filt(c,[-c,-(u1*x0+u2*y0),-(a*x0-b*y0),a*x0+b*y0+1]);
+    if(nh.length<3)return;
+    return {de:`Đổi PT tham số ${ptts(x0,u1,y0,u2)} sang PTTQ dạng <b>${ptc(a,b,'c')}</b>. Tìm <b>c</b>.`,dap:c,dv:'',nham:nh,
+      giai:`Điểm M${vec(x0,y0)} ∈ Δ, VTCP u⃗ = ${vec(u1,u2)} ⇒ VTPT n⃗ = ${vec(a,b)} ⇒ c = −(${a}·(${sgn(x0)}) + (${sgn(b)})·(${sgn(y0)})) = <b>${fmt(c)}</b>.`,
+      bay:`Lấy điểm tại t = 0 là (${sgn(x0)}; ${sgn(y0)}) rồi thay vào ax + by + c = 0 là nhanh nhất.`};
+  })}},
+
+  {id:'song',ten:'Song song & Vuông góc',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const a=r(1,6),b=nz(-6,6),c0=r(-8,8),x0=r(-5,5),y0=r(-5,5);
+      if(Math.abs(a)===Math.abs(b))return;
+      const c=-(a*x0+b*y0);
+      if(c===c0)return;
+      const nh=filt(c,[c0,-c,-(b*x0-a*y0),-(a*x0-b*y0)]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng Δ đi qua M<b>${vec(x0,y0)}</b> và <b>song song</b> với d: <b>${pt(a,b,c0)}</b>. Viết Δ dạng <b>${ptc(a,b,'c')}</b>, tìm <b>c</b>.`,dap:c,dv:'',nham:nh,
+        giai:`Δ // d nên cùng VTPT n⃗ = ${vec(a,b)}. Thay M${vec(x0,y0)}: c = −(${a}·(${sgn(x0)}) + (${sgn(b)})·(${sgn(y0)})) = <b>${fmt(c)}</b> (khác ${sgn(c0)}).`,
+        bay:`Song song thì giữ nguyên cặp (a; b), chỉ tính lại c theo điểm M.`};
+    }
+    if(mode===1){
+      const a=r(1,6),b=nz(-6,6),c0=r(-8,8),x0=r(-5,5),y0=r(-5,5);
+      if(Math.abs(a)===Math.abs(b))return;
+      let a2=-b,b2=a;
+      if(a2<0){a2=-a2;b2=-b2;}
+      const c=-(a2*x0+b2*y0);
+      const nh=filt(c,[-(a*x0+b*y0),-c,-(a2*x0-b2*y0),c0]);
+      if(nh.length<3)return;
+      return {de:`Đường thẳng Δ đi qua M<b>${vec(x0,y0)}</b> và <b>vuông góc</b> với d: <b>${pt(a,b,c0)}</b>. Viết Δ dạng <b>${ptc(a2,b2,'c')}</b>, tìm <b>c</b>.`,dap:c,dv:'',nham:nh,
+        giai:`Δ ⊥ d nên VTPT của Δ là n⃗ = ${vec(a2,b2)} (đảo (a;b) và đổi 1 dấu). Thay M${vec(x0,y0)}: c = −(${a2}·(${sgn(x0)}) + (${sgn(b2)})·(${sgn(y0)})) = <b>${fmt(c)}</b>.`,
+        bay:`Vuông góc mà giữ nguyên VTPT của d là SAI ngay.`};
+    }
+    if(mode===2){
+      const a=r(1,5),b=nz(-5,5),k=pick([-3,-2,2,3]),c1=nz(-6,6),c2=nz(-6,6);
+      if(c2===k*c1||Math.abs(a)===Math.abs(b))return;
+      const dap=k*b;
+      const nh=filt(dap,[-k*b,k*a,-k*a,b]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>m</b> để d₁: <b>${pt(a,b,c1)}</b> <b>song song</b> với d₂: <b>${term(k*a,'x',true)} + my ${c2<0?'− '+Math.abs(c2):'+ '+c2} = 0</b>.`,dap,dv:'',nham:nh,
+        giai:`d₁ // d₂ ⇒ ${sgn(k*a)}/${a} = m/(${sgn(b)}) ≠ ${sgn(c2)}/(${sgn(c1)}) ⇒ m = ${sgn(k)}·(${sgn(b)}) = <b>${fmt(dap)}</b>.`,
+        bay:`Nhớ kiểm tra điều kiện c₂/c₁ khác tỉ số a₂/a₁ để không bị trùng nhau.`};
+    }
+    const a=nz(-5,5),b=nz(-5,5),k=pick([-2,-1,1,2,3]),c1=r(-5,5),c2=r(-5,5);
+    if(Math.abs(a)===Math.abs(b))return;
+    const b2=k*a,dap=-k*b;
+    const nh=filt(dap,[k*b,k*a,-k*a,b2]);
+    if(nh.length<3)return;
+    return {de:`Tìm <b>m</b> để d₁: <b>${pt(a,b,c1)}</b> <b>vuông góc</b> với d₂: <b>mx ${term(b2,'y',false)} ${c2<0?'− '+Math.abs(c2):c2>0?'+ '+c2:''} = 0</b>.`,dap,dv:'',nham:nh,
+      giai:`d₁ ⊥ d₂ ⇔ n⃗₁·n⃗₂ = 0 ⇔ (${sgn(a)})·m + (${sgn(b)})·(${sgn(b2)}) = 0 ⇒ m = <b>${fmt(dap)}</b>.`,
+      bay:`Vuông góc là a₁a₂ + b₁b₂ = 0 (hay quên dấu trừ khi chuyển vế).`};
+  })}},
+
+  {id:'k',ten:'Hệ số góc',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const b=pick([-5,-4,-2,-1,1,2,4,5]),a=nz(-9,9),c=r(-8,8);
+      const k=-a/b;
+      if(!ok1(k)||Math.abs(a)===Math.abs(b))return;
+      const dap=tron(k);
+      const nh=filt(dap,[-dap,tron(-b/a),tron(b/a),tron(-c/b),dap+1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>hệ số góc k</b> của đường thẳng d: <b>${pt(a,b,c)}</b>.`,dap,dv:'',nham:nh,
+        giai:`Rút y = (${sgn(-a)}/${sgn(b)})x + … ⇒ k = −a/b = −(${sgn(a)})/(${sgn(b)}) = <b>${fmt(dap)}</b>.`,
+        bay:`k = −a/b (rất hay quên dấu trừ thành a/b hoặc đảo thành −b/a).`};
+    }
+    if(mode===1){
+      const x0=r(-5,5),y0=r(-5,5),u1=pick([-5,-4,-2,-1,1,2,4,5]),u2=nz(-9,9);
+      const k=u2/u1;
+      if(!ok1(k)||Math.abs(u1)===Math.abs(u2))return;
+      const dap=tron(k);
+      const nh=filt(dap,[-dap,tron(u1/u2),tron(-u1/u2),dap-1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>hệ số góc k</b> của đường thẳng Δ: ${ptts(x0,u1,y0,u2)}.`,dap,dv:'',nham:nh,
+        giai:`VTCP u⃗ = ${vec(u1,u2)} ⇒ k = u₂/u₁ = (${sgn(u2)})/(${sgn(u1)}) = <b>${fmt(dap)}</b>.`,
+        bay:`Với VTCP u⃗ = (u₁; u₂) thì k = u₂/u₁ (tung chia hoành, KHÔNG có dấu trừ).`};
+    }
+    if(mode===2){
+      const xA=r(-4,4),yA=r(-4,4),dx=pick([-5,-4,-2,-1,1,2,4,5]),dy=nz(-8,8);
+      const k=dy/dx;
+      if(!ok1(k)||Math.abs(dx)===Math.abs(dy))return;
+      const xB=xA+dx,yB=yA+dy,dap=tron(k);
+      const nh=filt(dap,[-dap,tron(dx/dy),tron(-dx/dy),dap+1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>hệ số góc k</b> của đường thẳng đi qua A<b>${vec(xA,yA)}</b> và B<b>${vec(xB,yB)}</b>.`,dap,dv:'',nham:nh,
+        giai:`AB⃗ = ${vec(dx,dy)} ⇒ k = (y_B − y_A)/(x_B − x_A) = (${sgn(dy)})/(${sgn(dx)}) = <b>${fmt(dap)}</b>.`,
+        bay:`Tung trừ tung chia cho hoành trừ hoành, cùng thứ tự B − A.`};
+    }
+    const a=pick([-5,-4,-2,-1,1,2,4,5]),b=nz(-8,8),c=r(-6,6);
+    const kPerp=b/a;
+    if(!ok1(kPerp)||Math.abs(a)===Math.abs(b))return;
+    const dap=tron(kPerp);
+    const nh=filt(dap,[-dap,tron(-a/b),tron(a/b),dap+1]);
+    if(nh.length<3)return;
+    return {de:`Cho d: <b>${pt(a,b,c)}</b>. Tìm <b>hệ số góc</b> của đường thẳng Δ <b>vuông góc</b> với d.`,dap,dv:'',nham:nh,
+      giai:`d có k_d = −a/b = ${fmt(-a/b)}. Vì Δ ⊥ d nên k_Δ = −1/k_d = b/a = (${sgn(b)})/(${sgn(a)}) = <b>${fmt(dap)}</b>.`,
+      bay:`Hai đường vuông góc có tích hệ số góc bằng −1 (không phải bằng 1).`};
+  })}},
+
+  {id:'giao',ten:'Giao điểm 2 đường',gen(){return thu(()=>{
+    const x0=r(-5,5),y0=r(-5,5);
+    const a1=r(1,4),b1=nz(-4,4),a2=r(1,4),b2=nz(-4,4);
+    const D=a1*b2-a2*b1;
+    if(D===0||Math.abs(D)>12)return;
+    const c1=-(a1*x0+b1*y0),c2=-(a2*x0+b2*y0);
+    const mode=r(0,3);
+    if(mode===0){
+      const nh=filt(x0,[-x0,y0,x0+1,x0-1,x0+y0]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>hoành độ giao điểm</b> của d₁: <b>${pt(a1,b1,c1)}</b> và d₂: <b>${pt(a2,b2,c2)}</b>.`,dap:x0,dv:'',nham:nh,
+        giai:`Giải hệ ${pt(a1,b1,c1)} và ${pt(a2,b2,c2)} ⇒ giao điểm I${vec(x0,y0)} ⇒ x = <b>${fmt(x0)}</b>.`,
+        bay:`Bấm hệ trên máy nhớ chuyển c₁, c₂ sang vế phải (đổi dấu).`};
+    }
+    if(mode===1){
+      const nh=filt(y0,[-y0,x0,y0+1,y0-1,x0+y0]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>tung độ giao điểm</b> của d₁: <b>${pt(a1,b1,c1)}</b> và d₂: <b>${pt(a2,b2,c2)}</b>.`,dap:y0,dv:'',nham:nh,
+        giai:`Giải hệ 2 PT ⇒ giao điểm I${vec(x0,y0)} ⇒ y = <b>${fmt(y0)}</b>.`,
+        bay:`Đề hỏi TUNG ĐỘ (y), kiểm lại xem có bấm nhầm dấu hệ số tự do không.`};
+    }
+    if(mode===2){
+      const dap=x0+y0;
+      const nh=filt(dap,[x0-y0,-dap,x0,y0,dap+2]);
+      if(nh.length<3)return;
+      return {de:`Gọi I(x₀; y₀) là giao điểm của d₁: <b>${pt(a1,b1,c1)}</b> và d₂: <b>${pt(a2,b2,c2)}</b>. Tính <b>x₀ + y₀</b>.`,dap,dv:'',nham:nh,
+        giai:`Giải hệ được I${vec(x0,y0)} ⇒ x₀ + y₀ = ${sgn(x0)} + (${sgn(y0)}) = <b>${fmt(dap)}</b>.`,
+        bay:`Thay (x₀; y₀) ngược vào cả hai phương trình để chắc chắn không sai dấu.`};
+    }
+    const u1=nz(-3,3),u2=nz(-3,3),t0=pick([-2,-1,1,2]);
+    if(a2*u1+b2*u2===0)return;
+    const xs=x0-u1*t0,ys=y0-u2*t0;
+    const hoiX=r(0,1),dap=hoiX?x0:y0;
+    const nh=filt(dap,[hoiX?y0:x0,t0,-dap,dap+1,dap-1]);
+    if(nh.length<3)return;
+    return {de:`Tìm <b>${hoiX?'hoành độ':'tung độ'} giao điểm</b> của d₁: ${ptts(xs,u1,ys,u2)} và d₂: <b>${pt(a2,b2,c2)}</b>.`,dap,dv:'',nham:nh,
+      giai:`Thay x, y theo t từ d₁ vào d₂ ⇒ tìm được t = ${sgn(t0)} ⇒ I${vec(x0,y0)} ⇒ ${hoiX?'x':'y'} = <b>${fmt(dap)}</b>.`,
+      bay:`Tìm ra t xong phải thay ngược lại d₁ để ra tọa độ điểm, không dừng ở t.`};
+  })}},
+
+  {id:'kc',ten:'Khoảng cách',gen(){return thu(()=>{
+    const PY=[[3,4,5],[4,3,5],[3,-4,5],[4,-3,5],[6,8,10],[8,-6,10],[5,12,13],[12,-5,13]];
+    const [a,b,len]=pick(PY);
+    const mode=r(0,3);
+    if(mode===0){
+      const x0=r(-4,4),y0=r(-4,4),c=r(-15,15);
+      const num=a*x0+b*y0+c;
+      if(num===0)return;
+      const d=Math.abs(num)/len;
+      if(!ok1(d))return;
+      const dap=tron(d);
+      const nh=filt(dap,[num<0?tron(num/len):-dap,Math.abs(num),tron(Math.abs(num)/(Math.abs(a)+Math.abs(b))),dap+1]);
+      if(nh.length<3)return;
+      return {de:`Tính <b>khoảng cách</b> từ điểm M<b>${vec(x0,y0)}</b> đến đường thẳng Δ: <b>${pt(a,b,c)}</b>.`,dap,dv:'',nham:nh,
+        giai:`d(M, Δ) = |${a}·(${sgn(x0)}) + (${sgn(b)})·(${sgn(y0)}) + (${sgn(c)})| / √(${a}² + (${sgn(b)})²) = |${sgn(num)}| / ${len} = <b>${fmt(dap)}</b>.`,
+        bay:`Khoảng cách luôn ≥ 0 (nhớ trị tuyệt đối trên tử) và chia cho √(a² + b²), không phải |a| + |b|.`};
+    }
+    if(mode===1){
+      const c=nz(-26,26);
+      const d=Math.abs(c)/len;
+      if(!ok1(d))return;
+      const dap=tron(d);
+      const nh=filt(dap,[c<0?tron(c/len):-dap,Math.abs(c),tron(Math.abs(c)/(Math.abs(a)+Math.abs(b))),dap+1]);
+      if(nh.length<3)return;
+      return {de:`Tính <b>khoảng cách</b> từ gốc tọa độ <b>O(0; 0)</b> đến đường thẳng Δ: <b>${pt(a,b,c)}</b>.`,dap,dv:'',nham:nh,
+        giai:`Thay O(0; 0): d(O, Δ) = |${sgn(c)}| / √(${a}² + (${sgn(b)})²) = ${Math.abs(c)} / ${len} = <b>${fmt(dap)}</b>.`,
+        bay:`Hay quên trị tuyệt đối của c hoặc quên lấy căn ở mẫu.`};
+    }
+    if(mode===2){
+      const c1=r(-12,12),c2=r(-12,12);
+      if(c1===c2)return;
+      const d=Math.abs(c1-c2)/len;
+      if(!ok1(d))return;
+      const dap=tron(d);
+      const nh=filt(dap,[tron(Math.abs(c1+c2)/len),Math.abs(c1-c2),tron((c1-c2)/len),dap+1]);
+      if(nh.length<3)return;
+      return {de:`Tính <b>khoảng cách giữa 2 đường thẳng song song</b> d₁: <b>${pt(a,b,c1)}</b> và d₂: <b>${pt(a,b,c2)}</b>.`,dap,dv:'',nham:nh,
+        giai:`Hai đường đã cùng (a; b) = ${vec(a,b)} ⇒ d(d₁, d₂) = |${sgn(c1)} − (${sgn(c2)})| / ${len} = ${Math.abs(c1-c2)} / ${len} = <b>${fmt(dap)}</b>.`,
+        bay:`Công thức là |c₁ − c₂| / √(a² + b²) (chú ý dấu trừ khi c₂ âm).`};
+    }
+    const [a0,b0,len0]=pick([[3,4,5],[4,-3,5],[3,-4,5]]);
+    const c1=r(-8,8),c2h=r(-8,8);
+    if(c1===c2h)return;
+    const c2=2*c2h;
+    const d=Math.abs(c1-c2h)/len0;
+    if(!ok1(d))return;
+    const dap=tron(d);
+    const nh=filt(dap,[tron(Math.abs(c1-c2)/len0),tron(Math.abs(c1+c2h)/len0),tron(Math.abs(c1-c2)/(2*len0)),Math.abs(c1-c2h)]);
+    if(nh.length<3)return;
+    return {de:`Tính <b>khoảng cách giữa 2 đường thẳng song song</b> d₁: <b>${pt(a0,b0,c1)}</b> và d₂: <b>${pt(2*a0,2*b0,c2)}</b>.`,dap,dv:'',nham:nh,
+      giai:`Chia d₂ cho 2 để đồng nhất hệ số (a; b): ${pt(a0,b0,c2h)}. Khi đó d = |${sgn(c1)} − (${sgn(c2h)})| / ${len0} = <b>${fmt(dap)}</b>.`,
+      bay:`BẪY KINH ĐIỂN: phải quy đồng hệ số (a; b) của 2 đường về GIỐNG NHAU trước khi lấy |c₁ − c₂|.`};
+  })}},
+
+  {id:'goc',ten:'Góc giữa 2 đường',gen(){return thu(()=>{
+    const mode=r(0,3);
+    if(mode===0){
+      const cap=pick([
+        [[3,4],[1,0],0.6],[[3,-4],[1,0],0.6],[[4,3],[0,1],0.6],
+        [[4,3],[1,0],0.8],[[4,-3],[1,0],0.8],[[3,4],[0,1],0.8],
+        [[3,4],[-1,0],0.6],[[4,3],[-1,0],0.8],[[3,4],[4,-3],0]
+      ]);
+      const [[a1,b1],[a2,b2],dap]=cap;
+      const c1=r(-6,6),c2=r(-6,6);
+      const nh=filt(dap,[-dap,tron(dap===0.6?0.8:dap===0.8?0.6:0.5),tron(1-dap),0.4,1]);
+      if(nh.length<3)return;
+      return {de:`Tính <b>cos góc</b> giữa hai đường thẳng d₁: <b>${pt(a1,b1,c1)}</b> và d₂: <b>${pt(a2,b2,c2)}</b>.`,dap,dv:'',nham:nh,
+        giai:`cos(d₁, d₂) = |n⃗₁·n⃗₂| / (|n⃗₁|·|n⃗₂|) = |(${sgn(a1)})·(${sgn(a2)}) + (${sgn(b1)})·(${sgn(b2)})| / (${Math.hypot(a1,b1)}·${Math.hypot(a2,b2)}) = <b>${fmt(dap)}</b>.`,
+        bay:`Góc giữa 2 đường thẳng thuộc [0°; 90°] nên cos LUÔN ≥ 0 (nhớ trị tuyệt đối trên tử).`};
+    }
+    if(mode===1){
+      // d1: PTTS có VTCP (u1,u2) -> VTPT (-u2,u1). d2: PTTQ (1,0) hoặc (0,1)
+      const [u1,u2]=pick([[3,4],[4,3],[3,-4],[4,-3]]);
+      const [a2,b2]=pick([[1,0],[0,1]]);
+      const n1x=-u2,n1y=u1;
+      const dap=tron(Math.abs(n1x*a2+n1y*b2)/5);
+      const saiLayVTCP=tron(Math.abs(u1*a2+u2*b2)/5);
+      const nh=filt(dap,[saiLayVTCP,-dap,-saiLayVTCP,0.5]);
+      if(nh.length<3)return;
+      const x0=r(-4,4),y0=r(-4,4),c2=r(-5,5);
+      return {de:`Tính <b>cos góc</b> giữa d₁: ${ptts(x0,u1,y0,u2)} và d₂: <b>${pt(a2,b2,c2)}</b>.`,dap,dv:'',nham:nh,
+        giai:`Đổi VTCP u⃗₁ = ${vec(u1,u2)} sang VTPT n⃗₁ = ${vec(n1x,n1y)}. Với n⃗₂ = ${vec(a2,b2)} ⇒ cos = |${sgn(n1x*a2+n1y*b2)}|/5 = <b>${fmt(dap)}</b>.`,
+        bay:`BẪY: d₁ là PT tham số (cho VTCP), d₂ là PTTQ (cho VTPT) — phải đổi về CÙNG loại vectơ!`};
+    }
+    if(mode===2){
+      const cap=pick([
+        [[1,1],[1,0],45],[[1,-1],[0,1],45],[[2,-1],[1,-3],45],[[1,2],[3,-1],45],[[2,1],[1,-2],90],[[3,-2],[2,3],90]
+      ]);
+      const [[a1,b1],[a2,b2],dap]=cap,c1=r(-5,5),c2=r(-5,5);
+      const nh=filt(dap,[dap===45?135:45,30,60,0]);
+      if(nh.length<3)return;
+      return {de:`Tính <b>góc</b> (theo độ) giữa hai đường thẳng d₁: <b>${pt(a1,b1,c1)}</b> và d₂: <b>${pt(a2,b2,c2)}</b>.`,dap,dv:'°',nham:nh,
+        giai:`Tính cos(d₁, d₂) = |n⃗₁·n⃗₂|/(|n⃗₁|·|n⃗₂|) = ${dap===90?'0 ⇒ góc = <b>90°</b>':'√2/2 ⇒ góc = <b>45°</b>'}.`,
+        bay:`Góc giữa 2 đường thẳng KHÔNG bao giờ lớn hơn 90° (135° là góc giữa 2 vectơ).`};
+    }
+    const cap=pick([
+      [[1,2],[1,0],0.2],[[2,1],[1,0],0.8],[[1,3],[1,0],0.1],[[3,1],[1,0],0.9],[[1,1],[1,0],0.5]
+    ]);
+    const [[a1,b1],[a2,b2],dap]=cap,c1=r(-5,5),c2=r(-5,5);
+    const nh=filt(dap,[tron(1-dap),-dap,tron(dap/2),0.4,0.6]);
+    if(nh.length<3)return;
+    return {de:`Cho d₁: <b>${pt(a1,b1,c1)}</b> và d₂: <b>${pt(a2,b2,c2)}</b>. Tính <b>cos²(d₁, d₂)</b>.`,dap,dv:'',nham:nh,
+      giai:`cos²(d₁, d₂) = (n⃗₁·n⃗₂)² / ((a₁²+b₁²)(a₂²+b₂²)) = ${(a1*a2+b1*b2)**2} / ${(a1*a1+b1*b1)*(a2*a2+b2*b2)} = <b>${fmt(dap)}</b>.`,
+      bay:`Bình phương lên sẽ hết căn: cos² = (a₁a₂ + b₁b₂)² / [(a₁²+b₁²)(a₂²+b₂²)].`};
+  })}},
+
+  {id:'vtri',ten:'Vị trí tương đối',gen(){return thu(()=>{
+    const a1=r(1,4),b1=nz(-4,4),c1=nz(-6,6);
+    if(Math.abs(a1)===Math.abs(b1))return;
+    const loai=r(0,3); // 0: //, 1: trung, 2: vuong goc, 3: cat khong vuong
+    const tenLoai=['Song song','Trùng nhau','Vuông góc','Cắt nhau (không vuông góc)'];
+    let a2,b2,c2,giaiText,bayText;
+    const k=pick([-2,2,3]);
+    if(loai===0){
+      a2=k*a1;b2=k*b1;c2=k*c1+pick([-3,-2,-1,1,2,3]);
+      giaiText=`Có ${a2}/${a1} = ${b2}/${b1} = ${k} ≠ ${c2}/${c1} ⇒ hai đường thẳng <b>Song song</b>.`;
+      bayText=`Phải so thêm tỉ số c₂/c₁ để phân biệt Song song với Trùng nhau.`;
+    }else if(loai===1){
+      a2=k*a1;b2=k*b1;c2=k*c1;
+      giaiText=`Có ${a2}/${a1} = ${b2}/${b1} = ${c2}/${c1} = ${k} ⇒ hai đường thẳng <b>Trùng nhau</b>.`;
+      bayText=`Cả 3 tỉ số đều bằng ${k} nên 2 đường TRÙNG NHAU, không phải song song.`;
+    }else if(loai===2){
+      const k2=pick([-2,-1,1,2]);
+      a2=-k2*b1;b2=k2*a1;c2=r(-6,6);
+      giaiText=`n⃗₁·n⃗₂ = ${a1}·(${sgn(a2)}) + (${sgn(b1)})·(${sgn(b2)}) = 0 ⇒ hai đường thẳng <b>Vuông góc</b>.`;
+      bayText=`Thấy 2 đường cắt nhau nhớ kiểm thêm a₁a₂ + b₁b₂ có bằng 0 (vuông góc) không.`;
+    }else{
+      a2=r(1,4);b2=nz(-4,4);c2=r(-6,6);
+      if(a1*b2===a2*b1||a1*a2+b1*b2===0)return;
+      giaiText=`a₁b₂ − a₂b₁ = ${a1*b2-a2*b1} ≠ 0 (cắt nhau) và a₁a₂ + b₁b₂ = ${a1*a2+b1*b2} ≠ 0 ⇒ <b>Cắt nhau (không vuông góc)</b>.`;
+      bayText=`Cắt nhau nhưng tích vô hướng ≠ 0 nên không vuông góc.`;
+    }
+    const dung=tenLoai[loai];
+    const sai=tenLoai.filter((_,i)=>i!==loai);
+    const kieuDe=r(0,1);
+    let de;
+    if(kieuDe===0){
+      de=`Xét vị trí tương đối của hai đường thẳng d₁: <b>${pt(a1,b1,c1)}</b> và d₂: <b>${pt(a2,b2,c2)}</b>.`;
+    }else{
+      // Đổi d1 sang PTTS: chọn điểm nguyên trên d1 nếu được
+      let x0=0,y0=0,found=false;
+      for(let x=-4;x<=4&&!found;x++){const y=(-c1-a1*x)/b1;if(ok(y)){x0=x;y0=y;found=true;}}
+      if(!found)return;
+      de=`Xét vị trí tương đối của d₁: ${ptts(x0,-b1,y0,a1)} và d₂: <b>${pt(a2,b2,c2)}</b>.`;
+    }
+    return {de,dap:0,dv:'',tn:true,pa:[dung,...sai],giai:giaiText,bay:bayText};
+  })}},
+
+  {id:'dx',ten:'Hình chiếu & Đối xứng',gen(){return thu(()=>{
+    const [a,b]=pick([[1,1],[1,-1],[1,2],[2,1],[2,-1],[1,-2]]);
+    const xH=r(-3,3),yH=r(-3,3),k=pick([-2,-1,1,2]);
+    const c=-(a*xH+b*yH);
+    const xM=xH+k*a,yM=yH+k*b;
+    const xP=xH-k*a,yP=yH-k*b;
+    const mode=r(0,3);
+    if(mode===0){
+      const nh=filt(xH,[xP,-xH,xM,yH,xH+1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>hoành độ hình chiếu vuông góc H</b> của điểm M<b>${vec(xM,yM)}</b> lên đường thẳng d: <b>${pt(a,b,c)}</b>.`,dap:xH,dv:'',nham:nh,
+        giai:`MH ⊥ d có PTTS x = ${sgn(xM)} + ${sgn(a)}t, y = ${sgn(yM)} + ${sgn(b)}t. Thay vào d ⇒ t = ${sgn(-k)} ⇒ H${vec(xH,yH)} ⇒ x_H = <b>${fmt(xH)}</b>.`,
+        bay:`Nhớ thay t tìm được vào PT tham số của đường vuông góc MH để ra H.`};
+    }
+    if(mode===1){
+      const nh=filt(yH,[yP,-yH,yM,xH,yH-1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>tung độ hình chiếu vuông góc H</b> của điểm M<b>${vec(xM,yM)}</b> lên đường thẳng d: <b>${pt(a,b,c)}</b>.`,dap:yH,dv:'',nham:nh,
+        giai:`Đường qua M vuông góc d cắt d tại H${vec(xH,yH)} ⇒ y_H = <b>${fmt(yH)}</b>.`,
+        bay:`Thử nhanh: thay H${vec(xH,yH)} vào d phải ra 0.`};
+    }
+    if(mode===2){
+      const nh=filt(xP,[xH,-xP,2*xM-xH,xH+xM,xP+1]);
+      if(nh.length<3)return;
+      return {de:`Tìm <b>hoành độ điểm M' đối xứng</b> với M<b>${vec(xM,yM)}</b> qua đường thẳng d: <b>${pt(a,b,c)}</b>.`,dap:xP,dv:'',nham:nh,
+        giai:`Hình chiếu vuông góc H${vec(xH,yH)} là trung điểm của MM' ⇒ x_{M'} = 2x_H − x_M = 2·(${sgn(xH)}) − (${sgn(xM)}) = <b>${fmt(xP)}</b>.`,
+        bay:`H là trung điểm MM' nên M' = 2H − M (hay bị nhầm thành 2M − H hoặc dừng ở H).`};
+    }
+    const dap=xP+yP;
+    const nh=filt(dap,[xH+yH,xM+yM,-dap,xP-yP,dap+2]);
+    if(nh.length<3)return;
+    return {de:`Gọi M'(x'; y') là điểm <b>đối xứng</b> với M<b>${vec(xM,yM)}</b> qua đường thẳng d: <b>${pt(a,b,c)}</b>. Tính <b>x' + y'</b>.`,dap,dv:'',nham:nh,
+      giai:`Tìm hình chiếu H${vec(xH,yH)} ⇒ M' = 2H − M = ${vec(xP,yP)} ⇒ x' + y' = ${sgn(xP)} + (${sgn(yP)}) = <b>${fmt(dap)}</b>.`,
+      bay:`Tìm H xong nhớ nhân đôi trừ M để ra đối xứng M'.`};
+  })}}
+];
+
+const _P=new URLSearchParams(location.search);
+const _q=_P.get('d');const CHON=_q?_q.split(',').filter(x=>DANG.some(d=>d.id===x)):[];
+if(CHON.length){for(let i=DANG.length-1;i>=0;i--)if(!CHON.includes(DANG[i].id))DANG.splice(i,1);}
+const YEU=(_P.get('yeu')||'').split(',');
+const st={};DANG.forEach(d=>st[d.id]={sai:0,chuoi:0,can:(YEU.includes(d.id)||YEU.includes('all'))?2:1,vung:false,lan:0});
+const KIEU=_P.get('kieu')||'tron';
+const SO=+(_P.get('so')||0),KT=SO?1:0;
+let hang=SO?(()=>{const a=[];while(a.length<SO)a.push(...DANG.map(d=>d.id).sort(()=>Math.random()-.5));return a.slice(0,SO)})():[...DANG.map(d=>d.id)].sort(()=>Math.random()-.5);
+const TONG=hang.length,log=[];let bd=Date.now(),cur=null,daTL=false;
+const $=i=>document.getElementById(i);
+setInterval(()=>{const s=(Date.now()-bd)/1000|0;$('gio').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+function veBar(){$('bar').innerHTML=DANG.map(d=>{const s=st[d.id];return `<span class="sk ${s.vung?'vung':s.sai?'dang':''}">${d.ten}${s.sai?' · sai '+s.sai:''}</span>`}).join('');
+ const v=DANG.filter(d=>st[d.id].vung).length;$('tien').textContent=KT?`Bài ${SO} câu · câu ${Math.min(log.length+1,TONG)}/${TONG}`:`Đã vững ${v}/${DANG.length} dạng · đã làm ${log.length} câu`;}
+const KENH='lx-ifhx3';
+function bao(t){try{fetch('https://luyen-ket-qua.luongquang060804.workers.dev/'+KENH,{method:'POST',body:t,keepalive:true}).catch(()=>{})}catch(e){}}
+function luu(){try{localStorage.setItem('long-luyen-ptdt',JSON.stringify({bd:new Date(bd).toString(),st,log}))}catch(e){}}
+function doc(s){s=String(s).trim().replace(/\s/g,'').replace(/−/g,'-');if(!/^-?\d+([.,]\d+)?$/.test(s))return NaN;return parseFloat(s.replace(',','.'));}
+function moi(){
+ veBar();if(!hang.length){ketThuc();return;}
+ const id=hang.shift(),D=DANG.find(d=>d.id===id),q=D.gen();
+ let tn=q.tn||KIEU==='tn'||(KIEU==='tron'&&Math.random()<.5),ph=null;
+ if(q.pa){
+  tn=true;
+  ph=q.pa.map((t,i)=>({v:i,t})).sort(()=>Math.random()-.5);
+ }else if(tn){
+  const set=new Set([fmt(q.dap)]),ds=[q.dap];
+  for(const x of [...(q.nham||[]),-q.dap,q.dap+1,q.dap-1,q.dap+2,q.dap-2]){
+   if(ds.length>=4)break;
+   if(!isFinite(x)||Math.abs(x*10-Math.round(x*10))>1e-9)continue;
+   const y=tron(Math.round(x*100)/100);
+   if(set.has(fmt(y)))continue;
+   set.add(fmt(y));ds.push(y);
+  }
+  if(ds.length<4)tn=false;else ph=ds.sort(()=>Math.random()-.5).map(x=>({v:x,t:fmt(x)+(q.dv?' '+q.dv:'')}));
+ }
+ cur={id,q,tn,ph};daTL=false;
+ $('khung').innerHTML=`<div class="cau" id="cau"><div class="tag">${tn?'Trắc nghiệm':'Tự luận – gõ đáp số'} · ${D.ten}</div><p class="de">${q.de}</p>
+ ${tn?`<div class="tn">${ph.map((x,i)=>`<button type="button" class="pa" data-v="${x.v}">${'ABCD'[i]}. ${x.t}</button>`).join('')}</div>`:`<form class="nhap" id="f"><input id="o" inputmode="text" autocomplete="off" placeholder="Đáp số" aria-label="Đáp số"><span class="dv">${q.dv}</span><button class="nut" style="margin:0">Nộp</button></form>`}
+ <p class="goi">Gõ số (có thể âm, dùng dấu phẩy hoặc chấm cho thập phân, vd −0,6). Kiểm kỹ <b>VTCP vs VTPT</b> và <b>dấu</b> trước khi nộp.</p><div id="sau"></div></div>`;
+ setTimeout(()=>{try{$('o').focus()}catch(e){}},50);
+}
+$('khung').addEventListener('submit',e=>{
+ e.preventDefault();if(daTL)return;
+ const g=doc($('o').value);if(isNaN(g)){$('o').style.borderColor='var(--bad)';return;}
+ $('o').disabled=true;cham(g);});
+function cham(g){
+ daTL=true;const dung=Math.abs(g-cur.q.dap)<1e-6,s=st[cur.id];s.lan++;
+ $('cau').classList.add(dung?'dung':'sai');
+ if(KT){if(dung)s.chuoi++;else s.sai++;}
+ else if(dung){s.chuoi++;if(s.chuoi>=s.can)s.vung=true;else hang.splice(Math.min(3,hang.length),0,cur.id);}
+ else{s.sai++;s.chuoi=0;s.can=2;hang.splice(Math.min(2,hang.length),0,cur.id);}
+ const de=cur.q.de.replace(/<[^>]+>/g,'');
+ const chonStr=cur.q.pa?cur.q.pa[g]:fmt(g),dungStr=cur.q.pa?cur.q.pa[cur.q.dap]:fmt(cur.q.dap);
+ log.push({luc:new Date().toTimeString().slice(0,8),dang:cur.id,de,chon:chonStr,dung:dungStr,ok:dung,deH:cur.q.de,giai:cur.q.giai,bay:cur.q.bay});
+ luu();veBar();
+ bao(`${document.title} | ${dung?'ĐÚNG':'SAI'} | ${cur.tn?'TN':'TL'} | ${cur.id} | ${de} | gõ ${chonStr} | đáp án ${dungStr}`);
+ $('sau').innerHTML=`<div class="giai">${dung?'Đúng. ':'Chưa đúng — em '+(cur.tn?'chọn ':'gõ ')+chonStr+'. '}${cur.q.giai}<div class="bay">${cur.q.bay}</div>${!dung&&!KT?'<div class="bay">Dạng này sẽ quay lại với số khác, em cần làm đúng 2 lần liền.</div>':''}</div><button class="nut" id="tiep">Câu tiếp</button>`;
+ $('tiep').focus();
+}
+$('khung').addEventListener('click',e=>{if(e.target.closest('#tiep'))return moi();const b=e.target.closest('.pa');if(b&&!daTL){document.querySelectorAll('.pa').forEach(x=>{x.disabled=true;if(Math.abs(+x.dataset.v-cur.q.dap)<1e-6)x.classList.add('pa-dung')});if(Math.abs(+b.dataset.v-cur.q.dap)>=1e-6)b.classList.add('pa-sai');cham(+b.dataset.v);}});
+function ketThuc(){
+ const s=(Date.now()-bd)/1000|0,dg=log.filter(x=>x.ok).length;luu();
+ bao(`${document.title} | ${KT?'KIỂM TRA ':''}XONG | đúng ${dg}/${log.length}, ${s/60|0}p${s%60}s | sai: `+DANG.map(d=>d.id+'='+st[d.id].sai).join(' '));
+ const yeu=DANG.filter(d=>st[d.id].sai).map(d=>d.id),sai=log.filter(x=>!x.ok);
+ const link=location.pathname+(yeu.length?'?d='+yeu.join(',')+'&yeu='+yeu.join(','):'?yeu=all');
+ $('khung').innerHTML=`<div class="xong"><h2>${KT?`Em làm đúng ${dg}/${log.length} câu`:`Xong! Em đã vững cả ${DANG.length} dạng`}</h2><p>${s/60|0} phút ${s%60} giây</p>${DANG.map(d=>`<div>${d.ten}: ${st[d.id].sai?'sai '+st[d.id].sai:'đúng hết'}</div>`).join('')}
+ ${KT&&sai.length?'<h3>Các câu sai</h3>'+sai.map((x,i)=>`<div class="cau sai" style="margin:12px 0"><p class="de"><b>Câu sai ${i+1}.</b> ${x.deH}</p><div>Em gõ: ${x.chon} · Đáp án: <b>${x.dung}</b></div><div class="giai">${x.giai}<div class="bay">${x.bay}</div></div></div>`).join(''):''}
+ <a class="nut" style="display:inline-block;text-decoration:none" href="${KT&&yeu.length?link:location.pathname}">${KT&&yeu.length?'Luyện xoáy các dạng sai':'Luyện lại'}</a></div>`;
+}
+moi();
+}
+</script>
+</body>
+</html>
