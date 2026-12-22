@@ -172,7 +172,8 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
                             "start": f"{hour:02d}:{minute:02d}",
                             "end": (datetime.combine(cur, time(hour, minute)) + timedelta(minutes=dur)).strftime("%H:%M"),
                             "dur": dur,
-                            "title": ("❌ HỦY: " + ten) if huy else ten,
+                            "title": ten,
+                            "huy": huy,
                             "cat": cat,
                             "loc": loc,
                             "note": ("Buổi này đã hủy/nghỉ. " + note) if huy else note,
@@ -197,6 +198,7 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
                 "end": (datetime.combine(d, time(hour, minute)) + timedelta(minutes=dur)).strftime("%H:%M"),
                 "dur": dur,
                 "title": ten,
+                "huy": bool(ev.get("huy")),
                 "cat": cat,
                 "loc": loc,
                 "note": note,
@@ -262,12 +264,14 @@ def build_ics(occurrences: list, now: datetime) -> str:
             f"DTEND;TZID=Asia/Ho_Chi_Minh:{e_str}",
             f"SUMMARY:{ics_escape(ev['title'])}",
         ])
+        if ev.get("huy"):
+            lines.append("STATUS:CANCELLED")
         if ev["loc"]:
             lines.append(f"LOCATION:{ics_escape(ev['loc'])}")
         if ev["note"]:
             lines.append(f"DESCRIPTION:{ics_escape(ev['note'])}")
 
-        if ev["cat"] == "thi":
+        if ev["cat"] == "thi" and not ev.get("huy"):
             # Alarm 1: 1 hour before exam
             lines.extend([
                 "BEGIN:VALARM",
@@ -672,10 +676,11 @@ def build_json(occurrences: list, now: datetime) -> dict:
         ds.append({
             "ngay": e["date"], "bat_dau": e["start"], "ket_thuc": e["end"],
             "loai": e["cat"], "nhan": nhan, "tieu_de": e["title"],
-            "dia_diem": e.get("loc", ""), "ghi_chu": e.get("note", ""), "ban": e["cat"] != "viec",
+            "dia_diem": e.get("loc", ""), "ghi_chu": e.get("note", ""), "ban": e["cat"] != "viec" and not e.get("huy"),
+            "huy": bool(e.get("huy")),
         })
     return {"cap_nhat": now.isoformat(timespec="minutes"), "mui_gio": "Asia/Ho_Chi_Minh",
-            "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
+            "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
             "su_kien": ds}
 
 

@@ -1,7 +1,7 @@
 {
- "cap_nhat": "2026-12-22T12:00+07:00",
+ "cap_nhat": "2026-12-22T12:21+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
- "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
+ "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
   {
    "ngay": "2026-12-08",
@@ -12,7 +12,8 @@
    "tieu_de": "Dạy An Nguyên (thứ 3)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-09",
@@ -23,7 +24,8 @@
    "tieu_de": "Dạy thử FUNiX #72732 (Toán 6 Cơ bản, online)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00, 63k/h, học chính HV rảnh 14–17h T3/T4/T5/T7",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-09",
@@ -34,7 +36,8 @@
    "tieu_de": "Dạy Quốc Trung (T4, 17 Tố Hữu)",
    "dia_diem": "17 Tố Hữu, Thanh Xuân",
    "ghi_chu": "18:30–20:30, 250k/buổi 2h, ôn thi cuối kỳ 1 (18/12) & ôn thi vào 6 CLC",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-09",
@@ -42,10 +45,23 @@
    "ket_thuc": "21:00",
    "loai": "day",
    "nhan": "Dạy học (offline)",
-   "tieu_de": "❌ HỦY: Dạy Vy (em của Long)",
+   "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Buổi này đã hủy/nghỉ. ",
-   "ban": true
+   "ban": false,
+   "huy": true
+  },
+  {
+   "ngay": "2026-12-10",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ghi_chu": "Buổi này đã hủy/nghỉ. Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-10",
@@ -56,18 +72,8 @@
    "tieu_de": "Dạy Long (chuyển buổi T6 lên T5 tối nay)",
    "dia_diem": "410 Nguyễn Văn Lộc, KĐT Mỗ Lao",
    "ghi_chu": "19:30–21:30",
-   "ban": true
-  },
-  {
-   "ngay": "2026-12-10",
-   "bat_dau": "19:30",
-   "ket_thuc": "21:30",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "❌ HỦY: Dạy Long",
-   "dia_diem": "Mỗ Lao, Hà Đông",
-   "ghi_chu": "Buổi này đã hủy/nghỉ. Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-11",
@@ -78,7 +84,8 @@
    "tieu_de": "Ra chi nhánh Techcombank đổi SĐT tài khoản (mang CCCD) để nhận lương 1Study",
    "dia_diem": "",
    "ghi_chu": "Tổng đài không hỗ trợ (anh đã gọi 10/12) — phải ra quầy làm thủ tục bằng CCCD, chuyển t…",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-11",
@@ -89,7 +96,8 @@
    "tieu_de": "Dạy Vy (dời từ T4 09/12)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "14:00–16:00, chị Vy chốt chiều T6",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-11",
@@ -97,10 +105,11 @@
    "ket_thuc": "18:00",
    "loai": "day",
    "nhan": "Dạy học (offline)",
-   "tieu_de": "❌ HỦY: Dạy An Nguyên (T3 + T6 chiều)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "Buổi này đã hủy/nghỉ. 16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-11",
@@ -111,7 +120,8 @@
    "tieu_de": "Dạy An Nguyên (sau buổi Vy)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:30–18:30, chị Sương đã chốt 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-11",
@@ -122,7 +132,8 @@
    "tieu_de": "2 lớp học thử (Hưng 19:30, Linh 20:00; Đức đã hủy – PH xin nghỉ) tối nay đã có trên LMS — xem lại tài liệu, sạc máy, chuẩn bị vào lớp 19:20",
    "dia_diem": "",
    "ghi_chu": "19:30 Lê Tuấn Hưng (KNTT, TB khá) · 20:00 Nguyễn Thảo Linh (KNTT, NC + chuyên) · 20:30 …",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-11",
@@ -133,7 +144,8 @@
    "tieu_de": "Học thử 1Study 19:30: vào lớp 19:20 — bật Class Recorder, tắt Jarvis đọc to, chỉ share cửa sổ cần chiếu",
    "dia_diem": "",
    "ghi_chu": "Game: Di-day/S1/toan7-nc-hoc-thu/tai-lieu/game-ban-do-kho-bau/mo-game",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-11",
@@ -144,7 +156,8 @@
    "tieu_de": "Dạy thử Toán 7 (1Study) – Lê Tuấn Hưng 19:30–20:00",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "Buổi 1/3",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-11",
@@ -155,7 +168,8 @@
    "tieu_de": "Dạy thử Toán 7 NC (1Study) – Nguyễn Thảo Linh 20:00–20:30",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "Buổi 2/3 tối nay",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-12",
@@ -166,7 +180,8 @@
    "tieu_de": "Viết feedback LMS 2 lớp học thử tối qua (trước 10h)",
    "dia_diem": "",
    "ghi_chu": "Tuấn Hưng, Thảo Linh (ca Đức đã hủy) — mỗi mục ≥100 từ",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-12",
@@ -177,7 +192,8 @@
    "tieu_de": "THI CNXH khoa học (phòng 503-A3)",
    "dia_diem": "Phòng 503-A3, PTIT",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-12",
@@ -188,7 +204,8 @@
    "tieu_de": "Điền form quyết toán thuế TNCN 1Study — HẠN 17h hôm nay",
    "dia_diem": "",
    "ghi_chu": "Link trong nhóm Zalo 1STUDY - GIÁO VIÊN CHẤT LƯỢNG CAO (tin 17:46 10/12) + email",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-12",
@@ -199,7 +216,8 @@
    "tieu_de": "Dạy Bình An (FUNiX Toán 8 NC, học thử #73065)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "Toán 8 Nâng cao 124k/h; lịch chính HV rảnh T2 từ 16h30, T5 từ 18h, chiều tối T7, CN",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-12",
@@ -210,7 +228,8 @@
    "tieu_de": "Dạy Quốc Trung (T7, 17 Tố Hữu)",
    "dia_diem": "17 Tố Hữu, Thanh Xuân",
    "ghi_chu": "18:30–20:30, 250k/buổi 2h, ôn thi cuối kỳ 1 (18/12) & ôn thi vào 6 CLC",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-13",
@@ -221,7 +240,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC, học thử #73074)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "HV FX109096 - Phạm Nhật Minh, Toán 9 Nâng cao 124k/h",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-13",
@@ -232,7 +252,8 @@
    "tieu_de": "Dạy Quốc Trung (CN, 17 Tố Hữu)",
    "dia_diem": "17 Tố Hữu, Thanh Xuân",
    "ghi_chu": "18:15–20:15 (chị Thu Hiền đồng ý học sớm 15′ để tan đúng giờ)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-14",
@@ -243,7 +264,8 @@
    "tieu_de": "Nhắn Teacher Management 1Study: ca demo Thanh Vinh 12/12 (ID 758077) vẫn gán cho mình",
    "dia_diem": "",
    "ghi_chu": "Ad S1 Vận hành 10:38 13/12: lớp đã lùi cho GV khác dạy; vấn đề vi phạm nhắn giờ hành ch…",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-14",
@@ -254,7 +276,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-14",
@@ -265,7 +288,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-15",
@@ -273,10 +297,11 @@
    "ket_thuc": "18:00",
    "loai": "day",
    "nhan": "Dạy học (offline)",
-   "tieu_de": "❌ HỦY: Dạy An Nguyên (T3 + T6 chiều)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "Buổi này đã hủy/nghỉ. 16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-15",
@@ -287,7 +312,8 @@
    "tieu_de": "Dạy Quốc Trung (T3, 17 Tố Hữu)",
    "dia_diem": "17 Tố Hữu, Thanh Xuân",
    "ghi_chu": "18:00–20:00 (2 tiếng, chị Thu Hiền đồng ý học sớm 18:00)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-15",
@@ -295,10 +321,11 @@
    "ket_thuc": "20:30",
    "loai": "day",
    "nhan": "Dạy học (online)",
-   "tieu_de": "❌ HỦY: Dạy Nhật Minh (FUNiX Toán 9 NC)",
+   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "Buổi này đã hủy/nghỉ. 19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-15",
@@ -309,7 +336,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-16",
@@ -320,7 +348,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-16",
@@ -331,7 +360,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-16",
@@ -342,7 +372,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-17",
@@ -353,7 +384,8 @@
    "tieu_de": "Dạy Quốc Trung (T5, 17 Tố Hữu)",
    "dia_diem": "17 Tố Hữu, Thanh Xuân",
    "ghi_chu": "17:30–19:30 (anh chốt 17/12: dạy đủ 2 tiếng, buổi cuối trước thi HK1 18/12)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-17",
@@ -364,7 +396,8 @@
    "tieu_de": "Đặt xe sang nhà Long (Mỗ Lao) — tan Quốc Trung 19:30, hẹn Long 19:45",
    "dia_diem": "",
    "ghi_chu": "Đã nhắn Long 12:5x xin đến 19:45",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-17",
@@ -375,7 +408,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-17",
@@ -386,7 +420,8 @@
    "tieu_de": "Dạy Long HÔM NAY BẮT ĐẦU 19:45 (lùi 15 phút)",
    "dia_diem": "Mỗ Lao",
    "ghi_chu": "Lịch lặp 19:30 giữ nguyên; riêng 17/12 lùi 19:45",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-18",
@@ -397,7 +432,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-18",
@@ -408,7 +444,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-18",
@@ -419,7 +456,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC — bù T3 15/12)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "20:30–22:00 (1,5h, bù buổi T3 15/12; ngay sau Tiến Đoàn 19:30–20:30)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-19",
@@ -427,10 +465,11 @@
    "ket_thuc": "15:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
-   "tieu_de": "❌ HỦY: Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "Buổi này đã hủy/nghỉ. 14:00–15:00 (60p)",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-19",
@@ -441,7 +480,8 @@
    "tieu_de": "THI Lý thuyết mạch (phòng 703-A2)",
    "dia_diem": "Phòng 703-A2, PTIT",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-19",
@@ -452,7 +492,8 @@
    "tieu_de": "Dạy Quốc Trung (buổi thêm ôn thi 23/12)",
    "dia_diem": "17 Tố Hữu",
    "ghi_chu": "18:00–19:30 (1h30, offline, chị Thu Hiền chốt 18/12 14:28)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-19",
@@ -463,7 +504,8 @@
    "tieu_de": "Dạy An Nguyên (bù T3 15/12)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "20:00–22:00 (2 tiếng, chị Sương dời buổi T3 15/12 sang T7 19/12; anh thi Lý thuyết mạch…",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-20",
@@ -474,7 +516,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-20",
@@ -482,10 +525,11 @@
    "ket_thuc": "22:00",
    "loai": "day",
    "nhan": "Dạy học (offline)",
-   "tieu_de": "❌ HỦY: Dạy Quốc Trung (buổi thêm ôn thi 23/12)",
+   "tieu_de": "Dạy Quốc Trung (buổi thêm ôn thi 23/12)",
    "dia_diem": "17 Tố Hữu",
    "ghi_chu": "Chị Thu Hiền nhắn 19:23 20/12: cho Trung nghỉ hẳn (đau bụng, đi khám)",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-21",
@@ -496,7 +540,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-21",
@@ -504,10 +549,11 @@
    "ket_thuc": "18:30",
    "loai": "day",
    "nhan": "Dạy học (online)",
-   "tieu_de": "❌ HỦY: Dạy Trà Giang (1Study Toán 5 NC)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "Buổi này đã hủy/nghỉ. HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-21",
@@ -518,7 +564,8 @@
    "tieu_de": "Báo nghỉ buổi Trà Giang T4 23/12 trên LMS + nhắn Vận Hành Giáo Viên (anh thi Điện tử số 15:30)",
    "dia_diem": "",
    "ghi_chu": "Phải báo trước ≥12h; đây là lần nghỉ 1/tháng của tháng 12",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2026-12-21",
@@ -529,7 +576,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-22",
@@ -540,7 +588,8 @@
    "tieu_de": "Dạy Hào Nam (bù 17/12)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "FUNiX Toán 6, 14:00–15:00, PH Lê Hằng đã đồng ý 17/12 13:15",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-22",
@@ -548,10 +597,11 @@
    "ket_thuc": "18:00",
    "loai": "day",
    "nhan": "Dạy học (offline)",
-   "tieu_de": "❌ HỦY: Dạy An Nguyên (T3 + T6 chiều)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "Buổi này đã hủy/nghỉ. 16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-22",
@@ -562,7 +612,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-22",
@@ -570,10 +621,11 @@
    "ket_thuc": "21:30",
    "loai": "day",
    "nhan": "Dạy học (online)",
-   "tieu_de": "❌ HỦY: Dạy Tiến Đoàn (1Study Toán 10)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "Buổi này đã hủy/nghỉ. 20:30–21:30",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-22",
@@ -584,7 +636,8 @@
    "tieu_de": "Dạy An Nguyên (dời từ 16:00, chị Sương chốt)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "Chị Sương chốt sáng 22/12: 20:45–22:45",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-23",
@@ -592,10 +645,11 @@
    "ket_thuc": "15:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
-   "tieu_de": "❌ HỦY: Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "Buổi này đã hủy/nghỉ. 14:00–15:00 (60p)",
-   "ban": true
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-23",
@@ -606,7 +660,8 @@
    "tieu_de": "THI Điện tử số (phòng 302-A2)",
    "dia_diem": "Phòng 302-A2, PTIT",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-23",
@@ -617,7 +672,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-23",
@@ -628,7 +684,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-24",
@@ -639,7 +696,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB — bù T4 23/12)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "Bù buổi nghỉ thi PTIT 23/12 (Hàn My chốt 16/12)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-24",
@@ -650,7 +708,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-25",
@@ -661,7 +720,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-25",
@@ -672,7 +732,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-26",
@@ -683,7 +744,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-26",
@@ -694,7 +756,8 @@
    "tieu_de": "THI Vật lý 2 (phòng 501-A3)",
    "dia_diem": "Phòng 501-A3, PTIT",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-27",
@@ -705,7 +768,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-27",
@@ -716,7 +780,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10 — bù T3 22/12)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "QLHV chỉnh 21/12 20:16",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-28",
@@ -727,7 +792,8 @@
    "tieu_de": "THI Tín hiệu và Hệ thống (phòng 403-A2)",
    "dia_diem": "Phòng 403-A2, PTIT",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-28",
@@ -738,7 +804,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-28",
@@ -749,7 +816,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-28",
@@ -760,7 +828,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-29",
@@ -771,7 +840,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-29",
@@ -782,7 +852,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-29",
@@ -793,7 +864,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-30",
@@ -804,7 +876,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-30",
@@ -815,7 +888,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-30",
@@ -826,7 +900,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2026-12-31",
@@ -837,7 +912,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-01",
@@ -848,7 +924,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-01",
@@ -859,7 +936,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-02",
@@ -870,7 +948,8 @@
    "tieu_de": "Lương 1Study: xem bảng tạm tính tháng 12 trên LMS (lọc tháng 12)",
    "dia_diem": "",
    "ghi_chu": "Khớp số buổi? Lớp nào còn Chờ review? Sổ: ~/Desktop/Di-day/bang-luong/S1-SO-LUONG",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2027-01-02",
@@ -881,7 +960,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-03",
@@ -892,7 +972,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-04",
@@ -903,7 +984,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-04",
@@ -914,7 +996,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-04",
@@ -925,7 +1008,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-05",
@@ -936,7 +1020,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-05",
@@ -947,7 +1032,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-05",
@@ -958,7 +1044,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-06",
@@ -969,7 +1056,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-06",
@@ -980,7 +1068,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-06",
@@ -991,7 +1080,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-07",
@@ -1002,7 +1092,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-08",
@@ -1013,7 +1104,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-08",
@@ -1024,7 +1116,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-09",
@@ -1035,7 +1128,8 @@
    "tieu_de": "Xoá khung 1Study T5 18:00–19:00 trên LMS (HK2 T5 học PTIT đến 18:50)",
    "dia_diem": "",
    "ghi_chu": "learning",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2027-01-09",
@@ -1046,7 +1140,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-10",
@@ -1057,7 +1152,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-11",
@@ -1068,7 +1164,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-11",
@@ -1079,7 +1176,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-11",
@@ -1090,7 +1188,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-12",
@@ -1101,7 +1200,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–09:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-12",
@@ -1112,7 +1212,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-12",
@@ -1123,7 +1224,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-12",
@@ -1134,7 +1236,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-12",
@@ -1145,7 +1248,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-12",
@@ -1156,7 +1260,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-13",
@@ -1167,7 +1272,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-13",
@@ -1178,7 +1284,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-13",
@@ -1189,7 +1296,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-14",
@@ -1200,7 +1308,8 @@
    "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-14",
@@ -1211,7 +1320,8 @@
    "tieu_de": "Học Pháp luật và SHTT (302-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "16:00–18:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-14",
@@ -1222,7 +1332,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-15",
@@ -1233,7 +1344,8 @@
    "tieu_de": "Lương 1Study: phiếu lương T12 (về 10–15/01) — so từng dòng, khiếu nại nếu lệch",
    "dia_diem": "",
    "ghi_chu": "Thưởng demo/tái tục chỉ hiện trong Phiếu lương",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2027-01-15",
@@ -1244,7 +1356,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-15",
@@ -1255,7 +1368,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-16",
@@ -1266,7 +1380,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-16",
@@ -1277,7 +1392,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-17",
@@ -1288,7 +1404,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-18",
@@ -1299,7 +1416,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-18",
@@ -1310,7 +1428,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-18",
@@ -1321,7 +1440,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-18",
@@ -1332,7 +1452,8 @@
    "tieu_de": "Lương 1Study: kiểm tra Techcombank đợt 1 (60% lương T12)",
    "dia_diem": "",
    "ghi_chu": "Chưa về = dấu hiệu đỏ, báo Claude",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2027-01-19",
@@ -1343,7 +1464,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–09:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-19",
@@ -1354,7 +1476,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-19",
@@ -1365,7 +1488,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-19",
@@ -1376,7 +1500,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-19",
@@ -1387,7 +1512,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-19",
@@ -1398,7 +1524,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-20",
@@ -1409,7 +1536,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-20",
@@ -1420,7 +1548,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-20",
@@ -1431,7 +1560,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-21",
@@ -1442,7 +1572,8 @@
    "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-21",
@@ -1453,7 +1584,8 @@
    "tieu_de": "Học Pháp luật và SHTT (302-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "16:00–18:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-21",
@@ -1464,7 +1596,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-22",
@@ -1475,7 +1608,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-22",
@@ -1486,7 +1620,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-23",
@@ -1497,7 +1632,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-23",
@@ -1508,7 +1644,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-24",
@@ -1519,7 +1656,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-25",
@@ -1530,7 +1668,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-25",
@@ -1541,7 +1680,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-25",
@@ -1552,7 +1692,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-26",
@@ -1563,7 +1704,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–09:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-26",
@@ -1574,7 +1716,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-26",
@@ -1585,7 +1728,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-26",
@@ -1596,7 +1740,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-26",
@@ -1607,7 +1752,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-26",
@@ -1618,7 +1764,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-27",
@@ -1629,7 +1776,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-27",
@@ -1640,7 +1788,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-27",
@@ -1651,7 +1800,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-28",
@@ -1662,7 +1812,8 @@
    "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-28",
@@ -1673,7 +1824,8 @@
    "tieu_de": "Học Pháp luật và SHTT (302-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "16:00–18:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-28",
@@ -1684,7 +1836,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-28",
@@ -1695,7 +1848,8 @@
    "tieu_de": "Lương 1Study: kiểm tra Techcombank đợt 2 (40% lương T12)",
    "dia_diem": "",
    "ghi_chu": "Sổ: ~/Desktop/Di-day/bang-luong/S1-SO-LUONG",
-   "ban": false
+   "ban": false,
+   "huy": false
   },
   {
    "ngay": "2027-01-29",
@@ -1706,7 +1860,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-29",
@@ -1717,7 +1872,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-30",
@@ -1728,7 +1884,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-30",
@@ -1739,7 +1896,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-31",
@@ -1750,7 +1908,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-01",
@@ -1761,7 +1920,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-01",
@@ -1772,7 +1932,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-01",
@@ -1783,7 +1944,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-02",
@@ -1794,7 +1956,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-02",
@@ -1805,7 +1968,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-02",
@@ -1816,7 +1980,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-03",
@@ -1827,7 +1992,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-03",
@@ -1838,7 +2004,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-03",
@@ -1849,7 +2016,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-04",
@@ -1860,7 +2028,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-05",
@@ -1871,7 +2040,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-05",
@@ -1882,7 +2052,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-06",
@@ -1893,7 +2064,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-07",
@@ -1904,7 +2076,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-08",
@@ -1915,7 +2088,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-08",
@@ -1926,7 +2100,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-08",
@@ -1937,7 +2112,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-09",
@@ -1948,7 +2124,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-09",
@@ -1959,7 +2136,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-09",
@@ -1970,7 +2148,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-10",
@@ -1981,7 +2160,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-10",
@@ -1992,7 +2172,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-10",
@@ -2003,7 +2184,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-11",
@@ -2014,7 +2196,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-12",
@@ -2025,7 +2208,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-12",
@@ -2036,7 +2220,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-13",
@@ -2047,7 +2232,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-14",
@@ -2058,7 +2244,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-15",
@@ -2069,7 +2256,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-15",
@@ -2080,7 +2268,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-15",
@@ -2091,7 +2280,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-16",
@@ -2102,7 +2292,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-16",
@@ -2113,7 +2304,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-16",
@@ -2124,7 +2316,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-17",
@@ -2135,7 +2328,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-17",
@@ -2146,7 +2340,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-17",
@@ -2157,7 +2352,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-18",
@@ -2168,7 +2364,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-19",
@@ -2179,7 +2376,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-19",
@@ -2190,7 +2388,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-20",
@@ -2201,7 +2400,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-21",
@@ -2212,7 +2412,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-22",
@@ -2223,7 +2424,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-22",
@@ -2234,7 +2436,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-22",
@@ -2245,7 +2448,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-23",
@@ -2256,7 +2460,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–09:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-23",
@@ -2267,7 +2472,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-23",
@@ -2278,7 +2484,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-23",
@@ -2289,7 +2496,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-23",
@@ -2300,7 +2508,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-23",
@@ -2311,7 +2520,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-24",
@@ -2322,7 +2532,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-24",
@@ -2333,7 +2544,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-24",
@@ -2344,7 +2556,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-25",
@@ -2355,7 +2568,8 @@
    "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-25",
@@ -2366,7 +2580,8 @@
    "tieu_de": "Học Pháp luật và SHTT (302-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "16:00–18:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-25",
@@ -2377,7 +2592,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-26",
@@ -2388,7 +2604,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-26",
@@ -2399,7 +2616,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-27",
@@ -2410,7 +2628,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-27",
@@ -2421,7 +2640,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-02-28",
@@ -2432,7 +2652,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-01",
@@ -2443,7 +2664,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-01",
@@ -2454,7 +2676,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-01",
@@ -2465,7 +2688,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-02",
@@ -2476,7 +2700,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-02",
@@ -2487,7 +2712,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-02",
@@ -2498,7 +2724,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-02",
@@ -2509,7 +2736,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-02",
@@ -2520,7 +2748,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-02",
@@ -2531,7 +2760,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-03",
@@ -2542,7 +2772,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-03",
@@ -2553,7 +2784,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-03",
@@ -2564,7 +2796,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-04",
@@ -2575,7 +2808,8 @@
    "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-04",
@@ -2586,7 +2820,8 @@
    "tieu_de": "Học Pháp luật và SHTT (302-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "16:00–18:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-04",
@@ -2597,7 +2832,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-05",
@@ -2608,7 +2844,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-05",
@@ -2619,7 +2856,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-06",
@@ -2630,7 +2868,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-06",
@@ -2641,7 +2880,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-07",
@@ -2652,7 +2892,8 @@
    "tieu_de": "Học Kiến trúc máy tính (online TRANS)",
    "dia_diem": "Online",
    "ghi_chu": "07:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-07",
@@ -2663,7 +2904,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-08",
@@ -2674,7 +2916,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-08",
@@ -2685,7 +2928,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-08",
@@ -2696,7 +2940,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-09",
@@ -2707,7 +2952,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-09",
@@ -2718,7 +2964,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-09",
@@ -2729,7 +2976,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-09",
@@ -2740,7 +2988,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-09",
@@ -2751,7 +3000,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-09",
@@ -2762,7 +3012,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-10",
@@ -2773,7 +3024,8 @@
    "tieu_de": "Học LAB Kỹ thuật siêu cao tần (LAB 4G-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "12:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-10",
@@ -2784,7 +3036,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-10",
@@ -2795,7 +3048,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-10",
@@ -2806,7 +3060,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-11",
@@ -2817,7 +3072,8 @@
    "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-11",
@@ -2828,7 +3084,8 @@
    "tieu_de": "Học Pháp luật và SHTT (302-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "16:00–18:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-11",
@@ -2839,7 +3096,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-12",
@@ -2850,7 +3108,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-12",
@@ -2861,7 +3120,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-13",
@@ -2872,7 +3132,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-13",
@@ -2883,7 +3144,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-14",
@@ -2894,7 +3156,8 @@
    "tieu_de": "Học Kiến trúc máy tính (online TRANS)",
    "dia_diem": "Online",
    "ghi_chu": "07:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-14",
@@ -2905,7 +3168,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-15",
@@ -2916,7 +3180,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-15",
@@ -2927,7 +3192,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-15",
@@ -2938,7 +3204,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-16",
@@ -2949,7 +3216,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-16",
@@ -2960,7 +3228,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-16",
@@ -2971,7 +3240,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-16",
@@ -2982,7 +3252,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-16",
@@ -2993,7 +3264,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-16",
@@ -3004,7 +3276,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-17",
@@ -3015,7 +3288,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-17",
@@ -3026,7 +3300,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-17",
@@ -3037,7 +3312,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-18",
@@ -3048,7 +3324,8 @@
    "tieu_de": "Học Tư tưởng Hồ Chí Minh (BAS1122)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "14:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-18",
@@ -3059,7 +3336,8 @@
    "tieu_de": "Học Pháp luật và SHTT (302-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "16:00–17:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-18",
@@ -3070,7 +3348,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-19",
@@ -3081,7 +3360,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-19",
@@ -3092,7 +3372,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-20",
@@ -3103,7 +3384,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-20",
@@ -3114,7 +3396,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-21",
@@ -3125,7 +3408,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-22",
@@ -3136,7 +3420,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-22",
@@ -3147,7 +3432,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-22",
@@ -3158,7 +3444,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-23",
@@ -3169,7 +3456,8 @@
    "tieu_de": "Học Kiến trúc máy tính (206-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-23",
@@ -3180,7 +3468,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-23",
@@ -3191,7 +3480,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-23",
@@ -3202,7 +3492,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-23",
@@ -3213,7 +3504,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-23",
@@ -3224,7 +3516,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-24",
@@ -3235,7 +3528,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-24",
@@ -3246,7 +3540,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-24",
@@ -3257,7 +3552,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-25",
@@ -3268,7 +3564,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-26",
@@ -3279,7 +3576,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-26",
@@ -3290,7 +3588,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-27",
@@ -3301,7 +3600,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-27",
@@ -3312,7 +3612,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-28",
@@ -3323,7 +3624,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-29",
@@ -3334,7 +3636,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-29",
@@ -3345,7 +3648,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-29",
@@ -3356,7 +3660,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-30",
@@ -3367,7 +3672,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-30",
@@ -3378,7 +3684,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-30",
@@ -3389,7 +3696,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-30",
@@ -3400,7 +3708,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-30",
@@ -3411,7 +3720,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-31",
@@ -3422,7 +3732,8 @@
    "tieu_de": "Học LAB Kỹ thuật siêu cao tần (LAB 4G-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "12:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-31",
@@ -3433,7 +3744,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-31",
@@ -3444,7 +3756,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-03-31",
@@ -3455,7 +3768,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-01",
@@ -3466,7 +3780,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-02",
@@ -3477,7 +3792,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-02",
@@ -3488,7 +3804,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-03",
@@ -3499,7 +3816,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-03",
@@ -3510,7 +3828,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-03",
@@ -3521,7 +3840,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (online TRANS)",
    "dia_diem": "Online",
    "ghi_chu": "19:00–20:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-04",
@@ -3532,7 +3852,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-05",
@@ -3543,7 +3864,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-05",
@@ -3554,7 +3876,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-05",
@@ -3565,7 +3888,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-06",
@@ -3576,7 +3900,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-06",
@@ -3587,7 +3912,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-06",
@@ -3598,7 +3924,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-06",
@@ -3609,7 +3936,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-06",
@@ -3620,7 +3948,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-07",
@@ -3631,7 +3960,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-07",
@@ -3642,7 +3972,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-07",
@@ -3653,7 +3984,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-08",
@@ -3664,7 +3996,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-09",
@@ -3675,7 +4008,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-09",
@@ -3686,7 +4020,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-10",
@@ -3697,7 +4032,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-10",
@@ -3708,7 +4044,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-10",
@@ -3719,7 +4056,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (online TRANS)",
    "dia_diem": "Online",
    "ghi_chu": "19:00–20:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-11",
@@ -3730,7 +4068,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-12",
@@ -3741,7 +4080,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-12",
@@ -3752,7 +4092,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-12",
@@ -3763,7 +4104,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-13",
@@ -3774,7 +4116,8 @@
    "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-13",
@@ -3785,7 +4128,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-13",
@@ -3796,7 +4140,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-13",
@@ -3807,7 +4152,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-13",
@@ -3818,7 +4164,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-13",
@@ -3829,7 +4176,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-14",
@@ -3840,7 +4188,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-14",
@@ -3851,7 +4200,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-14",
@@ -3862,7 +4212,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-15",
@@ -3873,7 +4224,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-16",
@@ -3884,7 +4236,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-16",
@@ -3895,7 +4248,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-17",
@@ -3906,7 +4260,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "09:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-17",
@@ -3917,7 +4272,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-17",
@@ -3928,7 +4284,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (online TRANS)",
    "dia_diem": "Online",
    "ghi_chu": "19:00–20:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-18",
@@ -3939,7 +4296,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-19",
@@ -3950,7 +4308,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-19",
@@ -3961,7 +4320,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-19",
@@ -3972,7 +4332,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-20",
@@ -3983,7 +4344,8 @@
    "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-20",
@@ -3994,7 +4356,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-20",
@@ -4005,7 +4368,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-20",
@@ -4016,7 +4380,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-20",
@@ -4027,7 +4392,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-20",
@@ -4038,7 +4404,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-21",
@@ -4049,7 +4416,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-21",
@@ -4060,7 +4428,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-21",
@@ -4071,7 +4440,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-22",
@@ -4082,7 +4452,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-23",
@@ -4093,7 +4464,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-23",
@@ -4104,7 +4476,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-24",
@@ -4115,7 +4488,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-24",
@@ -4126,7 +4500,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-25",
@@ -4137,7 +4512,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-26",
@@ -4148,7 +4524,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-26",
@@ -4159,7 +4536,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-26",
@@ -4170,7 +4548,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-27",
@@ -4181,7 +4560,8 @@
    "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-27",
@@ -4192,7 +4572,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-27",
@@ -4203,7 +4584,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-27",
@@ -4214,7 +4596,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-27",
@@ -4225,7 +4608,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-27",
@@ -4236,7 +4620,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-28",
@@ -4247,7 +4632,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-28",
@@ -4258,7 +4644,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-28",
@@ -4269,7 +4656,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-29",
@@ -4280,7 +4668,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-30",
@@ -4291,7 +4680,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-04-30",
@@ -4302,7 +4692,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-01",
@@ -4313,7 +4704,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-01",
@@ -4324,7 +4716,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-02",
@@ -4335,7 +4728,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-03",
@@ -4346,7 +4740,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-03",
@@ -4357,7 +4752,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-03",
@@ -4368,7 +4764,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-04",
@@ -4379,7 +4776,8 @@
    "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-04",
@@ -4390,7 +4788,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-04",
@@ -4401,7 +4800,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "13:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-04",
@@ -4412,7 +4812,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-04",
@@ -4423,7 +4824,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-04",
@@ -4434,7 +4836,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-05",
@@ -4445,7 +4848,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-05",
@@ -4456,7 +4860,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-05",
@@ -4467,7 +4872,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-06",
@@ -4478,7 +4884,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-07",
@@ -4489,7 +4896,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-07",
@@ -4500,7 +4908,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-08",
@@ -4511,7 +4920,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-08",
@@ -4522,7 +4932,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-09",
@@ -4533,7 +4944,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-10",
@@ -4544,7 +4956,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-10",
@@ -4555,7 +4968,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-10",
@@ -4566,7 +4980,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-11",
@@ -4577,7 +4992,8 @@
    "tieu_de": "Học Kỹ năng làm việc nhóm (102-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "07:00–08:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-11",
@@ -4588,7 +5004,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-11",
@@ -4599,7 +5016,8 @@
    "tieu_de": "Học Kỹ thuật vi xử lý (311-A3)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "14:00–15:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-11",
@@ -4610,7 +5028,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-11",
@@ -4621,7 +5040,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-11",
@@ -4632,7 +5052,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-12",
@@ -4643,7 +5064,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-12",
@@ -4654,7 +5076,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-12",
@@ -4665,7 +5088,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-13",
@@ -4676,7 +5100,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-14",
@@ -4687,7 +5112,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-14",
@@ -4698,7 +5124,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-15",
@@ -4709,7 +5136,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-15",
@@ -4720,7 +5148,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-16",
@@ -4731,7 +5160,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-17",
@@ -4742,7 +5172,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-17",
@@ -4753,7 +5184,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-17",
@@ -4764,7 +5196,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-18",
@@ -4775,7 +5208,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-18",
@@ -4786,7 +5220,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-18",
@@ -4797,7 +5232,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-18",
@@ -4808,7 +5244,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-19",
@@ -4819,7 +5256,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-19",
@@ -4830,7 +5268,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-19",
@@ -4841,7 +5280,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-20",
@@ -4852,7 +5292,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-21",
@@ -4863,7 +5304,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-21",
@@ -4874,7 +5316,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-22",
@@ -4885,7 +5328,8 @@
    "tieu_de": "Học Lý thuyết truyền tin (603-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-22",
@@ -4896,7 +5340,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-23",
@@ -4907,7 +5352,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-24",
@@ -4918,7 +5364,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-24",
@@ -4929,7 +5376,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-24",
@@ -4940,7 +5388,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-25",
@@ -4951,7 +5400,8 @@
    "tieu_de": "Học Kỹ thuật siêu cao tần (201-A2)",
    "dia_diem": "PTIT Hà Đông",
    "ghi_chu": "10:00–11:50 TKB HK2 PTIT",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-25",
@@ -4962,7 +5412,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-25",
@@ -4973,7 +5424,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-25",
@@ -4984,7 +5436,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-26",
@@ -4995,7 +5448,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-26",
@@ -5006,7 +5460,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-26",
@@ -5017,7 +5472,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-27",
@@ -5028,7 +5484,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-28",
@@ -5039,7 +5496,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-28",
@@ -5050,7 +5508,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-29",
@@ -5061,7 +5520,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-30",
@@ -5072,7 +5532,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-31",
@@ -5083,7 +5544,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-31",
@@ -5094,7 +5556,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-05-31",
@@ -5105,7 +5568,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-01",
@@ -5116,7 +5580,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-01",
@@ -5127,7 +5592,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-01",
@@ -5138,7 +5604,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-02",
@@ -5149,7 +5616,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-02",
@@ -5160,7 +5628,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-02",
@@ -5171,7 +5640,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-03",
@@ -5182,7 +5652,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-04",
@@ -5193,7 +5664,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-04",
@@ -5204,7 +5676,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-05",
@@ -5215,7 +5688,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-06",
@@ -5226,7 +5700,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-07",
@@ -5237,7 +5712,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-07",
@@ -5248,7 +5724,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-07",
@@ -5259,7 +5736,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-08",
@@ -5270,7 +5748,8 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-08",
@@ -5281,7 +5760,8 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-08",
@@ -5292,7 +5772,8 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-09",
@@ -5303,7 +5784,8 @@
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-09",
@@ -5314,7 +5796,8 @@
    "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-09",
@@ -5325,7 +5808,8 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
-   "ban": true
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-06-10",
@@ -5336,7 +5820,8 @@
    "tieu_de": "Dạy Long",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
+   "ban": true,
+   "huy": false
   }
  ]
 }
