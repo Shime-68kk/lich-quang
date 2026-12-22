@@ -22,6 +22,7 @@ import hashlib
 from datetime import datetime, date, time, timedelta, timezone
 
 VN_TZ = timezone(timedelta(hours=7))
+PAST_DAYS = 14  # hiện cả 14 ngày trước để xem lại buổi đã dạy/đã hủy
 SOURCE_JSON = "/home/quang/dieu khien iphone/jarvis/su-kien.json"
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 GITHUB_USER = "Shime-68kk"
@@ -158,20 +159,23 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
             tu_ngay = ev.get("tu_ngay") or ""
             den_ngay = ev.get("den_ngay") or ""
 
-            cur = today
+            cur = today - timedelta(days=PAST_DAYS)
             while cur <= end_date:
                 ds = cur.isoformat()
-                if cur.weekday() in thus and ds not in nghi:
+                huy = ds in nghi
+                if huy and cat in ("thi", "hoc"):
+                    cur += timedelta(days=1); continue
+                if cur.weekday() in thus:
                     if (not tu_ngay or ds >= tu_ngay) and (not den_ngay or ds <= den_ngay):
                         occurrences.append({
                             "date": ds,
                             "start": f"{hour:02d}:{minute:02d}",
                             "end": (datetime.combine(cur, time(hour, minute)) + timedelta(minutes=dur)).strftime("%H:%M"),
                             "dur": dur,
-                            "title": ten,
+                            "title": ("❌ HỦY: " + ten) if huy else ten,
                             "cat": cat,
                             "loc": loc,
-                            "note": note,
+                            "note": ("Buổi này đã hủy/nghỉ. " + note) if huy else note,
                         })
                 cur += timedelta(days=1)
         else:
@@ -182,7 +186,7 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
                 d = date.fromisoformat(ngay)
             except ValueError:
                 continue
-            if d < today:
+            if d < today - timedelta(days=PAST_DAYS):
                 continue
             # Keep all future exams regardless of horizon; other events within 60 days
             if cat not in ("thi", "hoc") and d > today + timedelta(days=60):
