@@ -1,41 +1,8 @@
 {
- "cap_nhat": "2026-12-21T15:07+07:00",
+ "cap_nhat": "2026-12-22T11:27+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ.",
  "su_kien": [
-  {
-   "ngay": "2026-12-21",
-   "bat_dau": "14:00",
-   "ket_thuc": "15:00",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
-   "dia_diem": "Online (Zoom)",
-   "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true
-  },
-  {
-   "ngay": "2026-12-21",
-   "bat_dau": "18:40",
-   "ket_thuc": "19:10",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "Báo nghỉ buổi Trà Giang T4 23/12 trên LMS + nhắn Vận Hành Giáo Viên (anh thi Điện tử số 15:30)",
-   "dia_diem": "",
-   "ghi_chu": "Phải báo trước ≥12h; đây là lần nghỉ 1/tháng của tháng 12",
-   "ban": false
-  },
-  {
-   "ngay": "2026-12-21",
-   "bat_dau": "19:30",
-   "ket_thuc": "21:30",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy Long",
-   "dia_diem": "Mỗ Lao, Hà Đông",
-   "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true
-  },
   {
    "ngay": "2026-12-22",
    "bat_dau": "14:00",
@@ -45,17 +12,6 @@
    "tieu_de": "Dạy Hào Nam (bù 17/12)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "FUNiX Toán 6, 14:00–15:00, PH Lê Hằng đã đồng ý 17/12 13:15",
-   "ban": true
-  },
-  {
-   "ngay": "2026-12-22",
-   "bat_dau": "16:00",
-   "ket_thuc": "18:00",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
-   "dia_diem": "Kim Văn, Kim Lũ",
-   "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
    "ban": true
   },
   {
@@ -71,13 +27,13 @@
   },
   {
    "ngay": "2026-12-22",
-   "bat_dau": "20:30",
-   "ket_thuc": "21:30",
+   "bat_dau": "20:45",
+   "ket_thuc": "22:45",
    "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
-   "dia_diem": "Online (1Study)",
-   "ghi_chu": "20:30–21:30",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (dời từ 16:00, chị Sương chốt)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ghi_chu": "Chị Sương chốt sáng 22/12: 20:45–22:45",
    "ban": true
   },
   {
@@ -188,6 +144,17 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true
+  },
+  {
+   "ngay": "2026-12-27",
+   "bat_dau": "11:00",
+   "ket_thuc": "12:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10 — bù T3 22/12)",
+   "dia_diem": "Online (1Study)",
+   "ghi_chu": "QLHV chỉnh 21/12 20:16",
    "ban": true
   },
   {
@@ -4797,6 +4764,17 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
+   "ban": true
+  },
+  {
+   "ngay": "2027-06-10",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
    "ban": true
   }
  ]
