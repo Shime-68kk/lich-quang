@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-25T09:44+07:00",
+ "cap_nhat": "2026-12-25T11:07+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -672,6 +672,18 @@
    "tieu_de": "Dạy thử Nguyễn Hoàng Anh (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:00, học thử 30 phút, ngay sau Tiến Đoàn 19:30–20:30",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2026-12-25",
+   "bat_dau": "21:00",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy thử Phạm Gia Khánh (1Study Toán 6)",
+   "dia_diem": "Online (1Study)",
+   "ghi_chu": "21:00–21:30, học thử 30 phút, ngay sau Hoàng Anh",
    "ban": true,
    "huy": false
   },
