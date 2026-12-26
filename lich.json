@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-26T16:12+07:00",
+ "cap_nhat": "2026-12-26T17:24+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -624,8 +624,8 @@
    "tieu_de": "Học thử Hồng Quân (FUNiX Toán 9 NC, #76315)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "FX110082, lớp 215107, 60 phút",
-   "ban": true,
-   "huy": false
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-27",
