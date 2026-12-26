@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-26T17:24+07:00",
+ "cap_nhat": "2026-12-26T19:51+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -744,6 +744,18 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "20:30–21:30",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2026-12-30",
+   "bat_dau": "08:30",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy thử Toán 10 Tân Triều (con chị Kim Nguyễn)",
+   "dia_diem": "Tân Triều (chưa có địa chỉ cụ thể)",
+   "ghi_chu": "Anh chốt sáng T4 lúc gọi điện 26/12",
    "ban": true,
    "huy": false
   },
