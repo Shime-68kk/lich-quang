@@ -12,6 +12,8 @@ Quy tắc lọc (theo yêu cầu anh Quang 15/12/2026):
   - Lịch thi: tạo 2 nhắc nhở trong .ics:
       1) 08:00 ngày hôm trước ("Mai thi [môn] lúc [giờ]")
       2) 1 tiếng trước giờ thi (VALARM -PT1H)
+  - 27/12/2026: chuông nói luôn cần mang gì. iPhone chỉ hiện TÊN sự kiện khi kêu, nên tiếng chuông chuyển sang một mục nhỏ
+    "🎒 19:00 Quốc Trung: laptop, sạc…" kêu đúng giờ cũ (không thêm tiếng chuông nào). Bảng đồ: MANG_GI. Buổi đã hủy: không chuông.
   - Ẩn SĐT/thông tin riêng tư khi xuất lên GitHub Pages.
 """
 
@@ -29,6 +31,9 @@ GITHUB_USER = "Shime-68kk"
 REPO_NAME = "lich-quang"
 WEBCAL_URL = f"webcal://{GITHUB_USER.lower()}.github.io/{REPO_NAME}/lich.ics"
 HTTPS_ICS_URL = f"https://{GITHUB_USER.lower()}.github.io/{REPO_NAME}/lich.ics"
+
+MANG_GI = "/home/quang/claude-tu-xa/funix/cong-cu/giasu/du-lieu/mang-gi.json"
+MANG_DAYS = 45  # chỉ tách mục 🎒 cho chừng này ngày tới; xa hơn thì chuông nằm ở buổi chính như cũ
 
 THU_VN = ["Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7", "Chủ nhật"]
 
@@ -100,6 +105,38 @@ def infer_duration_minutes(ev: dict) -> int:
     return 30
 
 
+def bang_mang_gi() -> list:
+    try:
+        with open(MANG_GI, encoding="utf-8") as f:
+            return [(re.compile(x["mau"], re.I), x["do"]) for x in json.load(f)["luat"]]
+    except Exception as e:  # hỏng bảng thì lịch vẫn ra bình thường, chuông để ở buổi chính
+        print(f"CẢNH BÁO: không đọc được bảng mang gì ({e}), chuông để như cũ")
+        return []
+
+
+def mang_gi(ev: dict, cat: str, ngay: str, luat: list) -> str:
+    """Đồ cần mang của một buổi (cùng cách tính với giasu/lich.mjs). Buổi ghi riêng "mang" thì theo đó."""
+    r = ev.get("mang")
+    rieng = r if isinstance(r, str) else (r or {}).get(ngay)
+    if rieng:
+        return clean_text(rieng)
+    if cat not in ("day", "thi"):
+        return ""
+    s = f"{cat} | {ev.get('ten') or ''} | {ev.get('dia_diem') or ''} | {ev.get('dung_cu') or ''}".lower()
+    return next((do for mau, do in luat if mau.search(s)), "")
+
+
+def ten_ngan(ev: dict) -> str:
+    """"Dạy Quốc Trung (Toán 5)" → "Quốc Trung"; "THI X (phòng 403-A2)" → "thi X, phòng 403-A2"."""
+    t = re.sub(r"\s*\([^)]*\)", "", ev["title"]).strip()
+    if ev["cat"] == "thi":
+        p = re.search(r"\(phòng ([^)]+)\)", ev["title"], re.I)
+        return "thi " + re.sub(r"^thi\s+", "", t, flags=re.I) + (f", phòng {p.group(1)}" if p else "")
+    if re.match(r"dạy thử", t, re.I):
+        return "dạy thử" + t[7:]
+    return re.sub(r"^dạy\s+", "", t, flags=re.I)
+
+
 def short_note(ev: dict) -> str:
     loai = ev.get("loai", "")
     ghi_chu = ev.get("ghi_chu", "")
@@ -117,6 +154,7 @@ def short_note(ev: dict) -> str:
 def expand_events(items: list, today: date, horizon_days: int = 35):
     occurrences = []
     end_date = today + timedelta(days=horizon_days)
+    luat = bang_mang_gi()
 
     for ev in items:
         loai = (ev.get("loai") or "").strip().lower()
@@ -177,6 +215,7 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
                             "cat": cat,
                             "loc": loc,
                             "note": ("Buổi này đã hủy/nghỉ. " + note) if huy else note,
+                            "mang": mang_gi(ev, cat, ds, luat),
                         })
                 cur += timedelta(days=1)
         else:
@@ -202,6 +241,7 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
                 "cat": cat,
                 "loc": loc,
                 "note": note,
+                "mang": mang_gi(ev, cat, ngay, luat),
             })
 
     # Sort chronologically
@@ -271,7 +311,11 @@ def build_ics(occurrences: list, now: datetime) -> str:
         if ev["note"]:
             lines.append(f"DESCRIPTION:{ics_escape(ev['note'])}")
 
-        if ev["cat"] == "thi" and not ev.get("huy"):
+        lead = 60 if ev["cat"] == "thi" else 30 if "Online" in ev["loc"] else 45
+        tach = bool(ev.get("mang")) and not ev.get("huy") and now.date() <= d <= now.date() + timedelta(days=MANG_DAYS)
+        if ev.get("huy") or tach:
+            pass  # đã hủy thì im; có mục 🎒 thì chuông nằm ở mục đó
+        elif ev["cat"] == "thi":
             # Alarm 1: 1 hour before exam
             lines.extend([
                 "BEGIN:VALARM",
@@ -281,7 +325,6 @@ def build_ics(occurrences: list, now: datetime) -> str:
                 "END:VALARM",
             ])
         elif ev["cat"] == "day":
-            lead = 30 if "Online" in ev["loc"] else 45
             lines.extend([
                 "BEGIN:VALARM",
                 "ACTION:DISPLAY",
@@ -300,13 +343,32 @@ def build_ics(occurrences: list, now: datetime) -> str:
 
         lines.append("END:VEVENT")
 
+        if tach:  # kêu đúng lúc chuông cũ: mục bắt đầu sau đó 5 phút, chuông trước 5 phút (cùng kiểu chuông đang dùng)
+            m_start = dt_start - timedelta(minutes=lead - 5)
+            m_title = f"🎒 {ev['start']} {ten_ngan(ev)}: {ev['mang']}"
+            m_uid = make_uid(f"MANG|{ev['date']}|{ev['start']}|{ev['title']}")
+            lines.extend([
+                "BEGIN:VEVENT",
+                f"UID:{m_uid}",
+                f"DTSTAMP:{dtstamp}",
+                f"DTSTART;TZID=Asia/Ho_Chi_Minh:{m_start.strftime('%Y%m%dT%H%M%S')}",
+                f"DTEND;TZID=Asia/Ho_Chi_Minh:{(m_start + timedelta(minutes=5)).strftime('%Y%m%dT%H%M%S')}",
+                f"SUMMARY:{ics_escape(m_title)}",
+                "BEGIN:VALARM",
+                "ACTION:DISPLAY",
+                f"DESCRIPTION:{ics_escape(m_title)}",
+                "TRIGGER:-PT5M",
+                "END:VALARM",
+                "END:VEVENT",
+            ])
+
         # Extra day-before reminder event at 08:00 for exams!
-        if ev["cat"] == "thi":
+        if ev["cat"] == "thi" and not ev.get("huy"):
             prev_day = d - timedelta(days=1)
             rem_start = datetime(prev_day.year, prev_day.month, prev_day.day, 8, 0)
             rem_end = rem_start + timedelta(minutes=30)
             mon = re.sub(r"^THI\s+", "", ev["title"], flags=re.IGNORECASE)
-            rem_title = f"Nhắc thi: Mai {ev['start']} thi {mon}"
+            rem_title = f"Nhắc thi: Mai {ev['start']} thi {mon}" + (f", soạn {ev['mang']}" if ev.get("mang") else "")
             rem_uid = make_uid(f"REM|{ev['date']}|{ev['title']}")
             lines.extend([
                 "BEGIN:VEVENT",
@@ -329,7 +391,7 @@ def build_ics(occurrences: list, now: datetime) -> str:
 
 def build_html(occurrences: list, now: datetime) -> str:
     updated_str = now.strftime("%H:%M · %d/%m/%Y")
-    data_json = json.dumps(occurrences, ensure_ascii=False)
+    data_json = json.dumps([{k: v for k, v in e.items() if k != "mang"} for e in occurrences], ensure_ascii=False)
 
     return f"""<!DOCTYPE html>
 <html lang="vi">
