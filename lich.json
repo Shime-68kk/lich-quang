@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-27T18:01+07:00",
+ "cap_nhat": "2026-12-27T23:54+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -713,18 +713,6 @@
   },
   {
    "ngay": "2026-12-30",
-   "bat_dau": "08:30",
-   "ket_thuc": "10:30",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy thử Toán 10 Tân Triều (con chị Kim Nguyễn)",
-   "dia_diem": "Tân Triều (chưa có địa chỉ cụ thể)",
-   "ghi_chu": "Anh chốt sáng T4 lúc gọi điện 26/12",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-30",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
    "loai": "day",
@@ -761,6 +749,18 @@
   },
   {
    "ngay": "2026-12-31",
+   "bat_dau": "16:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "DỰ KIẾN: dạy thử Toán 10 Tân Triều (con chị Kim)",
+   "dia_diem": "Tân Triều (chưa có địa chỉ cụ thể)",
+   "ghi_chu": "GIỜ DỰ KIẾN, chờ chị Kim chọn T5 31/12 16:30 hoặc T7 02/01 8:30 (tin hẹn gửi 28/12 07:45)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2026-12-31",
    "bat_dau": "19:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -792,6 +792,18 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-02",
+   "bat_dau": "08:30",
+   "ket_thuc": "10:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "DỰ KIẾN: dạy thử Toán 10 Tân Triều (con chị Kim)",
+   "dia_diem": "Tân Triều (chưa có địa chỉ cụ thể)",
+   "ghi_chu": "GIỜ DỰ KIẾN, chờ chị Kim chọn T5 31/12 16:30 hoặc T7 02/01 8:30 (tin hẹn gửi 28/12 07:45)",
    "ban": true,
    "huy": false
   },
