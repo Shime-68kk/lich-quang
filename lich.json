@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-27T10:26+07:00",
+ "cap_nhat": "2026-12-27T18:01+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -820,6 +820,30 @@
    "huy": false
   },
   {
+   "ngay": "2027-01-02",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: con chị Duyên Hải, buổi 2 (Toán 9)",
+   "dia_diem": "17 Tố Hữu, phòng 2609",
+   "ghi_chu": "CHƯA CHỐT",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-02",
+   "bat_dau": "18:30",
+   "ket_thuc": "20:30",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ban": false,
+   "huy": false
+  },
+  {
    "ngay": "2027-01-03",
    "bat_dau": "09:00",
    "ket_thuc": "10:30",
@@ -829,6 +853,30 @@
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
    "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-03",
+   "bat_dau": "16:45",
+   "ket_thuc": "18:45",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: con chị Duyên Hải, buổi 1 (Toán 9)",
+   "dia_diem": "17 Tố Hữu, phòng 2609",
+   "ghi_chu": "CHƯA CHỐT",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-03",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 2 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ban": false,
    "huy": false
   },
   {
@@ -1000,6 +1048,30 @@
    "huy": false
   },
   {
+   "ngay": "2027-01-09",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: con chị Duyên Hải, buổi 2 (Toán 9)",
+   "dia_diem": "17 Tố Hữu, phòng 2609",
+   "ghi_chu": "CHƯA CHỐT",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-09",
+   "bat_dau": "18:30",
+   "ket_thuc": "20:30",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ban": false,
+   "huy": false
+  },
+  {
    "ngay": "2027-01-10",
    "bat_dau": "09:00",
    "ket_thuc": "10:30",
@@ -1009,6 +1081,30 @@
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
    "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-10",
+   "bat_dau": "16:45",
+   "ket_thuc": "18:45",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: con chị Duyên Hải, buổi 1 (Toán 9)",
+   "dia_diem": "17 Tố Hữu, phòng 2609",
+   "ghi_chu": "CHƯA CHỐT",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-10",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 2 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ban": false,
    "huy": false
   },
   {
@@ -1252,6 +1348,30 @@
    "huy": false
   },
   {
+   "ngay": "2027-01-16",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: con chị Duyên Hải, buổi 2 (Toán 9)",
+   "dia_diem": "17 Tố Hữu, phòng 2609",
+   "ghi_chu": "CHƯA CHỐT",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-16",
+   "bat_dau": "18:30",
+   "ket_thuc": "20:30",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ban": false,
+   "huy": false
+  },
+  {
    "ngay": "2027-01-17",
    "bat_dau": "09:00",
    "ket_thuc": "10:30",
@@ -1261,6 +1381,30 @@
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
    "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-17",
+   "bat_dau": "16:45",
+   "ket_thuc": "18:45",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: con chị Duyên Hải, buổi 1 (Toán 9)",
+   "dia_diem": "17 Tố Hữu, phòng 2609",
+   "ghi_chu": "CHƯA CHỐT",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-17",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 2 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ban": false,
    "huy": false
   },
   {
