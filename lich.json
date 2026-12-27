@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-27T04:27+07:00",
+ "cap_nhat": "2026-12-27T08:43+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -612,8 +612,8 @@
    "tieu_de": "Dạy thử Trần Nguyễn Hữu Đức (1Study Toán 7)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "Học thử 30 phút, LMS thêm 26/12 20:13, học liệu 07-TH-HT-KNTT-B9",
-   "ban": true,
-   "huy": false
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-28",
