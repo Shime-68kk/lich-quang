@@ -845,6 +845,18 @@
   },
   {
    "ngay": "2027-01-03",
+   "bat_dau": "14:00",
+   "ket_thuc": "16:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (ôn tổng, T2 04/01 thi Toán)",
+   "dia_diem": "Kim Văn Kim Lũ",
+   "ghi_chu": "",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-03",
    "bat_dau": "15:45",
    "ket_thuc": "15:50",
    "loai": "day",
