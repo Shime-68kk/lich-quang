@@ -287,6 +287,9 @@ def build_ics(occurrences: list, now: datetime) -> str:
     ]
 
     for ev in occurrences:
+        # App Lịch iPhone vẫn vẽ STATUS:CANCELLED như lớp thường (28/12) nên buổi hủy không đưa vào .ics; web vẫn gạch mờ
+        if ev.get("huy"):
+            continue
         d = date.fromisoformat(ev["date"])
         h, m = map(int, ev["start"].split(":"))
         dt_start = datetime(d.year, d.month, d.day, h, m)
