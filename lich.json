@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-28T16:55+07:00",
+ "cap_nhat": "2026-12-28T17:23+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -744,18 +744,6 @@
    "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
    "dia_diem": "Kim Văn, Kim Lũ",
    "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2027-01-02",
-   "bat_dau": "09:00",
-   "ket_thuc": "10:00",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "DỰ KIẾN: học thử FUNiX Toán 8 NC #76736",
-   "dia_diem": "Online (Zoom)",
-   "ghi_chu": "Đăng ký 28/12 16:4x, CHỜ FUNiX xác nhận qua mail",
    "ban": true,
    "huy": false
   },
