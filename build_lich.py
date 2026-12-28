@@ -244,6 +244,8 @@ def expand_events(items: list, today: date, horizon_days: int = 35):
                 "mang": mang_gi(ev, cat, ngay, luat),
             })
 
+    # 28/12 anh dặn: bỏ hẳn buổi hủy sắp tới (trung tâm nghỉ, lớp không nhận); buổi hủy đã qua vẫn giữ để đối chiếu
+    occurrences = [o for o in occurrences if not (o["huy"] and o["date"] >= today.isoformat())]
     # Sort chronologically
     occurrences.sort(key=lambda x: (x["date"], x["start"], x["title"]))
     return occurrences

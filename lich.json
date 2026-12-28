@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-28T16:54+07:00",
+ "cap_nhat": "2026-12-28T16:55+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -748,18 +748,6 @@
    "huy": false
   },
   {
-   "ngay": "2027-01-01",
-   "bat_dau": "19:30",
-   "ket_thuc": "20:30",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
-   "dia_diem": "Online (1Study)",
-   "ghi_chu": "Buổi này đã hủy/nghỉ. 19:30–20:30",
-   "ban": false,
-   "huy": true
-  },
-  {
    "ngay": "2027-01-02",
    "bat_dau": "09:00",
    "ket_thuc": "10:00",
@@ -785,18 +773,6 @@
   },
   {
    "ngay": "2027-01-02",
-   "bat_dau": "14:00",
-   "ket_thuc": "15:00",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
-   "dia_diem": "Online (Zoom)",
-   "ghi_chu": "Buổi này đã hủy/nghỉ. 14:00–15:00 (60p)",
-   "ban": false,
-   "huy": true
-  },
-  {
-   "ngay": "2027-01-02",
    "bat_dau": "18:30",
    "ket_thuc": "20:30",
    "loai": "viec",
@@ -806,18 +782,6 @@
    "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
    "ban": false,
    "huy": false
-  },
-  {
-   "ngay": "2027-01-03",
-   "bat_dau": "09:00",
-   "ket_thuc": "10:30",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
-   "dia_diem": "Online (Zoom)",
-   "ghi_chu": "Buổi này đã hủy/nghỉ. 09:00–10:30 (1,5h)",
-   "ban": false,
-   "huy": true
   },
   {
    "ngay": "2027-01-03",
