@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-28T11:47+07:00",
+ "cap_nhat": "2026-12-28T11:50+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -842,6 +842,18 @@
    "ghi_chu": "Buổi này đã hủy/nghỉ. 09:00–10:30 (1,5h)",
    "ban": false,
    "huy": true
+  },
+  {
+   "ngay": "2027-01-03",
+   "bat_dau": "15:45",
+   "ket_thuc": "15:50",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Trả lịch rảnh 1Study về cũ (xoá T7 8h–15h30, sửa CN về 11h–12h)",
+   "dia_diem": "",
+   "ghi_chu": "",
+   "ban": true,
+   "huy": false
   },
   {
    "ngay": "2027-01-03",
