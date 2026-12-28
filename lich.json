@@ -780,8 +780,8 @@
    "tieu_de": "DỰ KIẾN: dạy thử Toán 10 Tân Triều (con chị Kim)",
    "dia_diem": "Tân Triều (chưa có địa chỉ cụ thể)",
    "ghi_chu": "GIỜ DỰ KIẾN, chờ chị Kim chọn T5 31/12 16:30 hoặc T7 02/01 8:30 (tin hẹn gửi 28/12 07:45)",
-   "ban": true,
-   "huy": false
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2027-01-02",
