@@ -839,9 +839,9 @@
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
-   "ghi_chu": "09:00–10:30 (1,5h)",
-   "ban": true,
-   "huy": false
+   "ghi_chu": "Buổi này đã hủy/nghỉ. 09:00–10:30 (1,5h)",
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2027-01-03",
