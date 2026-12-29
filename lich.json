@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-29T12:37+07:00",
+ "cap_nhat": "2026-12-29T17:28+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -712,6 +712,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-01-01",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Chị Thu Hiền đề nghị tối T4 hoặc T6 (29/12 17:21); mình hẹn 19:30",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-01-02",
    "bat_dau": "10:30",
    "ket_thuc": "11:30",
@@ -720,18 +732,6 @@
    "tieu_de": "Lương 1Study: xem bảng tạm tính tháng 12 trên LMS (lọc tháng 12)",
    "dia_diem": "",
    "ghi_chu": "Khớp số buổi? Lớp nào còn Chờ review? Sổ: ~/Desktop/Di-day/bang-luong/S1-SO-LUONG",
-   "ban": false,
-   "huy": false
-  },
-  {
-   "ngay": "2027-01-02",
-   "bat_dau": "18:30",
-   "ket_thuc": "20:30",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
-   "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
    "ban": false,
    "huy": false
   },
@@ -751,12 +751,12 @@
    "ngay": "2027-01-03",
    "bat_dau": "19:00",
    "ket_thuc": "21:00",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 2 (Toán 5)",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
    "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
-   "ban": false,
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
    "huy": false
   },
   {
@@ -929,13 +929,13 @@
   },
   {
    "ngay": "2027-01-09",
-   "bat_dau": "18:30",
-   "ket_thuc": "20:30",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
    "loai": "viec",
    "nhan": "Việc",
    "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
    "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ghi_chu": "CHƯA CHỐT: đã hỏi chị Thu Hiền chiều T7 16h–18h (29/12)",
    "ban": false,
    "huy": false
   },
@@ -955,12 +955,12 @@
    "ngay": "2027-01-10",
    "bat_dau": "19:00",
    "ket_thuc": "21:00",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 2 (Toán 5)",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
    "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
-   "ban": false,
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
    "huy": false
   },
   {
@@ -1205,13 +1205,13 @@
   },
   {
    "ngay": "2027-01-16",
-   "bat_dau": "18:30",
-   "ket_thuc": "20:30",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
    "loai": "viec",
    "nhan": "Việc",
    "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
    "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
+   "ghi_chu": "CHƯA CHỐT: đã hỏi chị Thu Hiền chiều T7 16h–18h (29/12)",
    "ban": false,
    "huy": false
   },
@@ -1231,12 +1231,12 @@
    "ngay": "2027-01-17",
    "bat_dau": "19:00",
    "ket_thuc": "21:00",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 2 (Toán 5)",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
    "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT với chị Thu Hiền",
-   "ban": false,
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
    "huy": false
   },
   {
@@ -1488,6 +1488,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-24",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -1744,6 +1756,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-01-31",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-02-01",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -1908,6 +1932,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-02-07",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -2080,6 +2116,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-02-14",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-02-15",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -2244,6 +2292,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-02-21",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -2488,6 +2548,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-02-28",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-03-01",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -2736,6 +2808,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-03-07",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -3000,6 +3084,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-03-14",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -3244,6 +3340,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-03-21",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-03-22",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -3456,6 +3564,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-03-28",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -3688,6 +3808,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-04-04",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-04-05",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -3900,6 +4032,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-04-11",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -4132,6 +4276,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-04-18",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-04-19",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -4344,6 +4500,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-04-25",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -4564,6 +4732,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-05-02",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-05-03",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -4776,6 +4956,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-05-09",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
@@ -4996,6 +5188,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-05-16",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-05-17",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -5188,6 +5392,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-05-23",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-05-24",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -5368,6 +5584,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-05-30",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-05-31",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -5536,6 +5764,18 @@
    "huy": false
   },
   {
+   "ngay": "2027-06-06",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
    "ngay": "2027-06-07",
    "bat_dau": "14:00",
    "ket_thuc": "15:00",
@@ -5700,6 +5940,18 @@
    "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "09:00–10:30 (1,5h)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-06-13",
+   "bat_dau": "19:00",
+   "ket_thuc": "21:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
    "ban": true,
    "huy": false
   },
