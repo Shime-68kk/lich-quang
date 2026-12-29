@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-29T17:28+07:00",
+ "cap_nhat": "2026-12-29T17:32+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -905,6 +905,18 @@
   },
   {
    "ngay": "2027-01-09",
+   "bat_dau": "07:30",
+   "ket_thuc": "09:30",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT: đã hỏi chị Thu Hiền sáng T7 7h30–9h30 (29/12 17:33)",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-09",
    "bat_dau": "09:00",
    "ket_thuc": "10:00",
    "loai": "viec",
@@ -925,18 +937,6 @@
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
    "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2027-01-09",
-   "bat_dau": "16:00",
-   "ket_thuc": "18:00",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
-   "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT: đã hỏi chị Thu Hiền chiều T7 16h–18h (29/12)",
-   "ban": false,
    "huy": false
   },
   {
@@ -1181,6 +1181,18 @@
   },
   {
    "ngay": "2027-01-16",
+   "bat_dau": "07:30",
+   "ket_thuc": "09:30",
+   "loai": "viec",
+   "nhan": "Việc",
+   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
+   "dia_diem": "17 Tố Hữu",
+   "ghi_chu": "CHƯA CHỐT: đã hỏi chị Thu Hiền sáng T7 7h30–9h30 (29/12 17:33)",
+   "ban": false,
+   "huy": false
+  },
+  {
+   "ngay": "2027-01-16",
    "bat_dau": "10:00",
    "ket_thuc": "11:50",
    "loai": "hoc",
@@ -1201,18 +1213,6 @@
    "dia_diem": "Online (Zoom)",
    "ghi_chu": "14:00–15:00 (60p)",
    "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2027-01-16",
-   "bat_dau": "16:00",
-   "ket_thuc": "18:00",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "DỰ KIẾN: Quốc Trung buổi 1 (Toán 5)",
-   "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "CHƯA CHỐT: đã hỏi chị Thu Hiền chiều T7 16h–18h (29/12)",
-   "ban": false,
    "huy": false
   },
   {
