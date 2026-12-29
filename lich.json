@@ -1,44 +1,8 @@
 {
- "cap_nhat": "2026-12-28T17:23+07:00",
+ "cap_nhat": "2026-12-29T09:20+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
-  {
-   "ngay": "2026-12-14",
-   "bat_dau": "09:00",
-   "ket_thuc": "10:00",
-   "loai": "viec",
-   "nhan": "Việc",
-   "tieu_de": "Nhắn Teacher Management 1Study: ca demo Thanh Vinh 12/12 (ID 758077) vẫn gán cho mình",
-   "dia_diem": "",
-   "ghi_chu": "Ad S1 Vận hành 10:38 13/12: lớp đã lùi cho GV khác dạy; vấn đề vi phạm nhắn giờ hành ch…",
-   "ban": false,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-14",
-   "bat_dau": "17:30",
-   "ket_thuc": "18:30",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
-   "dia_diem": "Online (1Study)",
-   "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-14",
-   "bat_dau": "19:30",
-   "ket_thuc": "21:30",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy Long",
-   "dia_diem": "Mỗ Lao, Hà Đông",
-   "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
-   "ban": true,
-   "huy": false
-  },
   {
    "ngay": "2026-12-15",
    "bat_dau": "16:00",
@@ -665,18 +629,6 @@
   },
   {
    "ngay": "2026-12-29",
-   "bat_dau": "19:00",
-   "ket_thuc": "20:30",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC)",
-   "dia_diem": "Online (Zoom)",
-   "ghi_chu": "19:00–20:30 (1,5h)",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-29",
    "bat_dau": "20:30",
    "ket_thuc": "21:30",
    "loai": "day",
@@ -689,13 +641,13 @@
   },
   {
    "ngay": "2026-12-30",
-   "bat_dau": "14:00",
-   "ket_thuc": "15:00",
+   "bat_dau": "16:00",
+   "ket_thuc": "17:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
-   "ghi_chu": "14:00–15:00 (60p)",
+   "ghi_chu": "16:00–17:00 (60p), dời từ 14h, chị Hằng đồng ý 29/12",
    "ban": true,
    "huy": false
   },
@@ -5844,6 +5796,18 @@
    "tieu_de": "Dạy Vy (em của Long)",
    "dia_diem": "Mỗ Lao, Hà Đông",
    "ghi_chu": "",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-06-17",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
    "ban": true,
    "huy": false
   }
