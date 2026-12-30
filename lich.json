@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-30T15:49+07:00",
+ "cap_nhat": "2026-12-30T20:42+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
@@ -648,6 +648,18 @@
    "tieu_de": "Dạy Quốc Trung (Toán 5)",
    "dia_diem": "17 Tố Hữu",
    "ghi_chu": "Dời từ T6 01/01 19:30–21:30",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2026-12-31",
+   "bat_dau": "16:15",
+   "ket_thuc": "18:15",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Phong (Toán 9)",
+   "dia_diem": "17 Tố Hữu, phòng 2609",
+   "ghi_chu": "Chị Duyên Hải nhờ 30/12 20:38",
    "ban": true,
    "huy": false
   },
