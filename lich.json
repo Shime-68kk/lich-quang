@@ -617,13 +617,13 @@
   },
   {
    "ngay": "2026-12-30",
-   "bat_dau": "16:00",
-   "ket_thuc": "17:00",
+   "bat_dau": "15:00",
+   "ket_thuc": "16:00",
    "loai": "day",
    "nhan": "Dạy học (online)",
    "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
    "dia_diem": "Online (Zoom)",
-   "ghi_chu": "16:00–17:00 (60p), dời từ 14h, chị Hằng đồng ý 29/12",
+   "ghi_chu": "15:00–16:00 (60p), chị Hằng đồng ý 30/12 12:44",
    "ban": true,
    "huy": false
   },
