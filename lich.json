@@ -1,44 +1,8 @@
 {
- "cap_nhat": "2026-12-30T20:42+07:00",
+ "cap_nhat": "2026-12-31T21:59+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
-  {
-   "ngay": "2026-12-16",
-   "bat_dau": "14:00",
-   "ket_thuc": "15:00",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
-   "dia_diem": "Online (Zoom)",
-   "ghi_chu": "14:00–15:00 (60p)",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-16",
-   "bat_dau": "17:30",
-   "ket_thuc": "18:30",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
-   "dia_diem": "Online (1Study)",
-   "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-16",
-   "bat_dau": "19:00",
-   "ket_thuc": "21:00",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy Vy (em của Long)",
-   "dia_diem": "Mỗ Lao, Hà Đông",
-   "ghi_chu": "",
-   "ban": true,
-   "huy": false
-  },
   {
    "ngay": "2026-12-17",
    "bat_dau": "17:30",
@@ -617,6 +581,18 @@
   },
   {
    "ngay": "2026-12-30",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ghi_chu": "Buổi này đã hủy/nghỉ. 14:00–15:00 (60p)",
+   "ban": false,
+   "huy": true
+  },
+  {
+   "ngay": "2026-12-30",
    "bat_dau": "15:00",
    "ket_thuc": "16:00",
    "loai": "day",
@@ -626,6 +602,18 @@
    "ghi_chu": "15:00–16:00 (60p), chị Hằng đồng ý 30/12 12:44",
    "ban": true,
    "huy": false
+  },
+  {
+   "ngay": "2026-12-30",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ghi_chu": "Buổi này đã hủy/nghỉ. HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2026-12-30",
@@ -660,18 +648,6 @@
    "tieu_de": "Dạy Phong (Toán 9)",
    "dia_diem": "17 Tố Hữu, phòng 2609",
    "ghi_chu": "Chị Duyên Hải nhờ 30/12 20:38",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-31",
-   "bat_dau": "19:30",
-   "ket_thuc": "21:30",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy Long",
-   "dia_diem": "Mỗ Lao, Hà Đông",
-   "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
    "ban": true,
    "huy": false
   },
@@ -6060,6 +6036,18 @@
    "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
    "dia_diem": "Online (1Study)",
    "ghi_chu": "19:30–20:30",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-06-19",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ghi_chu": "14:00–15:00 (60p)",
    "ban": true,
    "huy": false
   }
