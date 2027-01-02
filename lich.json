@@ -1,44 +1,8 @@
 {
- "cap_nhat": "2027-01-01T20:52+07:00",
+ "cap_nhat": "2027-01-02T12:27+07:00",
  "mui_gio": "Asia/Ho_Chi_Minh",
  "ghi_chu": "loai: day|thi|hoc|viec. Mỗi dòng là một việc riêng; app tự xếp cạnh nhau nếu trùng giờ. huy=true: buổi đã hủy (vẽ gạch/mờ, ban=false → tính là RẢNH khi tìm giờ cùng rảnh).",
  "su_kien": [
-  {
-   "ngay": "2026-12-18",
-   "bat_dau": "16:00",
-   "ket_thuc": "18:00",
-   "loai": "day",
-   "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
-   "dia_diem": "Kim Văn, Kim Lũ",
-   "ghi_chu": "16:00–18:00, chị Sương đổi lịch 08/12",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-18",
-   "bat_dau": "19:30",
-   "ket_thuc": "20:30",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
-   "dia_diem": "Online (1Study)",
-   "ghi_chu": "19:30–20:30",
-   "ban": true,
-   "huy": false
-  },
-  {
-   "ngay": "2026-12-18",
-   "bat_dau": "20:30",
-   "ket_thuc": "22:00",
-   "loai": "day",
-   "nhan": "Dạy học (online)",
-   "tieu_de": "Dạy Nhật Minh (FUNiX Toán 9 NC — bù T3 15/12)",
-   "dia_diem": "Online (Zoom)",
-   "ghi_chu": "20:30–22:00 (1,5h, bù buổi T3 15/12; ngay sau Tiến Đoàn 19:30–20:30)",
-   "ban": true,
-   "huy": false
-  },
   {
    "ngay": "2026-12-19",
    "bat_dau": "14:00",
@@ -621,11 +585,47 @@
    "ket_thuc": "18:00",
    "loai": "day",
    "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ghi_chu": "Buổi này đã hủy/nghỉ. 16:00–18:00, chị Sương đổi lịch 08/12",
+   "ban": false,
+   "huy": true
+  },
+  {
+   "ngay": "2027-01-01",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy An Nguyên (T3 + T6 chiều)",
+   "dia_diem": "Kim Văn, Kim Lũ",
+   "ghi_chu": "Chị Sương cho nghỉ 01/01 (nhắn 00:24 và 12:10)",
+   "ban": false,
+   "huy": true
+  },
+  {
+   "ngay": "2027-01-01",
+   "bat_dau": "16:00",
+   "ket_thuc": "18:00",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
    "tieu_de": "Dạy Quốc Trung (Toán 5)",
    "dia_diem": "17 Tố Hữu",
    "ghi_chu": "Buổi thêm, chị Thu Hiền OK 14:20",
    "ban": true,
    "huy": false
+  },
+  {
+   "ngay": "2027-01-01",
+   "bat_dau": "19:30",
+   "ket_thuc": "20:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Tiến Đoàn (1Study Toán 10)",
+   "dia_diem": "Online (1Study)",
+   "ghi_chu": "Buổi này đã hủy/nghỉ. 19:30–20:30",
+   "ban": false,
+   "huy": true
   },
   {
    "ngay": "2027-01-02",
@@ -653,13 +653,13 @@
   },
   {
    "ngay": "2027-01-03",
-   "bat_dau": "19:00",
+   "bat_dau": "18:30",
    "ket_thuc": "21:00",
    "loai": "day",
    "nhan": "Dạy học (offline)",
-   "tieu_de": "Dạy Quốc Trung (Toán 5)",
+   "tieu_de": "Dạy Quốc Trung (Toán 5, 2 tiếng rưỡi)",
    "dia_diem": "17 Tố Hữu",
-   "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ghi_chu": "Học sớm 30 phút, chị Thu Hiền OK 02/01 12:27",
    "ban": true,
    "huy": false
   },
@@ -6036,6 +6036,42 @@
    "tieu_de": "Dạy Quốc Trung (Toán 5)",
    "dia_diem": "17 Tố Hữu",
    "ghi_chu": "Cố định, chị Thu Hiền OK 29/12 17:20",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-06-21",
+   "bat_dau": "14:00",
+   "ket_thuc": "15:00",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Hào Nam (FUNiX Toán 6 CB)",
+   "dia_diem": "Online (Zoom)",
+   "ghi_chu": "14:00–15:00 (60p)",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-06-21",
+   "bat_dau": "17:30",
+   "ket_thuc": "18:30",
+   "loai": "day",
+   "nhan": "Dạy học (online)",
+   "tieu_de": "Dạy Trà Giang (1Study Toán 5 NC)",
+   "dia_diem": "Online (1Study)",
+   "ghi_chu": "HV Trần Trà Giang, lớp chuỗi 24 buổi từ 14/12",
+   "ban": true,
+   "huy": false
+  },
+  {
+   "ngay": "2027-06-21",
+   "bat_dau": "19:30",
+   "ket_thuc": "21:30",
+   "loai": "day",
+   "nhan": "Dạy học (offline)",
+   "tieu_de": "Dạy Long",
+   "dia_diem": "Mỗ Lao, Hà Đông",
+   "ghi_chu": "Từ 10/12/2026 cố định T2 + T5 (buổi T6 chuyển hẳn sang T5), 19:30–21:30",
    "ban": true,
    "huy": false
   }
